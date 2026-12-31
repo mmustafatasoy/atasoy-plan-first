@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "atasoy-plan-first": {
+      "command": "/absolute/path/to/.venv/bin/planfirst",
+      "args": ["mcp"]
+    }
+  }
+}

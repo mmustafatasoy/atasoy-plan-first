@@ -1,0 +1,878 @@
+[
+  {
+    "id": "python-venv",
+    "terms": [
+      "python venv",
+      "python sanal ortam",
+      "virtualenv",
+      "virtual environment",
+      "sys.base_prefix",
+      "venv aktif",
+      "venv çalışmıyor",
+      "wrong python interpreter",
+      "yanlış python sürümü"
+    ],
+    "title_tr": "Python sanal ortamı etkin mi?",
+    "title_en": "Which Python virtual environment is active?",
+    "check_tr": "Çıktıyı beklenen sanal ortamın bin/python3 yoluyla karşılaştır. IDE farklı bir yorumlayıcı kullanabilir. Etkinleştirme yapmadan da doğrudan ortamın Python yolu seçilebilir.",
+    "check_en": "Compare the result with the intended environment's bin/python3 path. The IDE may use another interpreter. A direct path to the environment's Python also works without activation.",
+    "commands": [
+      "command -v python3"
+    ],
+    "verify_tr": "Uygulama ile testler aynı hedef sanal ortamı kullansın.",
+    "verify_en": "Confirm the app and tests use the intended virtual environment.",
+    "url": "https://docs.python.org/3/library/venv.html"
+  },
+  {
+    "id": "python-import",
+    "terms": [
+      "modulenotfounderror",
+      "no module named",
+      "python modül bulunamadı",
+      "python modülü bulunamadı",
+      "python import error",
+      "python import hatası",
+      "pip show",
+      "python paket bulunamadı"
+    ],
+    "title_tr": "Python modülü bulunamadı",
+    "title_en": "Python import error after installing a package",
+    "check_tr": "PACKAGE yerine dağıtım adını kullan. İçe aktarılan modülün adı farklı olabilir. Location alanını uygulamanın ortamıyla karşılaştır.",
+    "check_en": "Use the distribution name for PACKAGE. It can differ from the import name. Compare Location with the application environment.",
+    "commands": [
+      "python3 -B -m pip show PACKAGE"
+    ],
+    "verify_tr": "Aynı yorumlayıcıyla çalışan ilgili testte modül hatası kaybolmalı.",
+    "verify_en": "The relevant test should import the module using the same interpreter.",
+    "url": "https://pip.pypa.io/en/stable/cli/pip_show/"
+  },
+  {
+    "id": "pip-check",
+    "terms": [
+      "pip check",
+      "pip dependency conflict",
+      "pip dependency errors",
+      "broken requirements",
+      "pip sürüm çakışması",
+      "pip bağımlılık",
+      "python bağımlılık çakışması",
+      "python dependency conflict"
+    ],
+    "title_tr": "Pip bağımlılık çakışması",
+    "title_en": "Pip dependency conflicts in the installed environment",
+    "check_tr": "Hatalı paketi, beklenen sürüm aralığını ve kurulu sürümü eşleştir. Bu kontrol mevcut ortamın bildirilmiş bağımlılıklarını kapsar.",
+    "check_en": "Compare the required package range with the installed version. This check covers declared dependencies of the current environment.",
+    "commands": [
+      "python3 -B -m pip check"
+    ],
+    "verify_tr": "Aynı ortamda pip check sıfır çıkış kodu vermeli ve ilgili uygulama testi geçmeli.",
+    "verify_en": "Expect pip check to exit 0 in that environment and the relevant application test to pass.",
+    "url": "https://pip.pypa.io/en/stable/cli/pip_check/"
+  },
+  {
+    "id": "git-conflict",
+    "terms": [
+      "git conflict",
+      "git merge",
+      "git çakışma",
+      "git çatışması",
+      "git birleştirme",
+      "merge conflict",
+      "unmerged paths",
+      "git ls-files",
+      "rebase conflict",
+      "birleştirme çakışması"
+    ],
+    "title_tr": "Git birleştirme çakışması",
+    "title_en": "Git merge conflict",
+    "check_tr": "Git indeksinde her yolun birleştirme aşamalarını incele. Aynı dosya birden fazla satırda görünebilir. Benzersiz yolları say.",
+    "check_en": "Review index stages for each path. A file can appear several times, so count distinct paths.",
+    "commands": [
+      "git ls-files --unmerged"
+    ],
+    "verify_tr": "Komut başarıyla tamamlandığında çıktı boş olmalı. Birleştirme sonucunu ayrıca test et.",
+    "verify_en": "Expect a successful command with no output. Test the merged behavior separately.",
+    "url": "https://git-scm.com/docs/git-ls-files"
+  },
+  {
+    "id": "git-ignore",
+    "terms": [
+      "gitignore",
+      "git check-ignore",
+      "git ignored file",
+      "git dosyayı görmüyor",
+      "git dosya görünmüyor",
+      "git dosyayı yok sayıyor",
+      "file ignored by git"
+    ],
+    "title_tr": "Git dosyayı neden yok sayıyor?",
+    "title_en": "File ignored by Git",
+    "check_tr": "FILE yerine proje içindeki yolu yaz. Çıktıda kuralın kaynağını, satırını ve desenini incele. Başındaki ! bir istisna belirtir. İzlenen dosyalar varsayılan olarak atlanır.",
+    "check_en": "Replace FILE with the project path. Inspect the source, line and pattern. A leading ! marks a negation. Tracked files are skipped by default.",
+    "commands": [
+      "git check-ignore --verbose -- FILE"
+    ],
+    "verify_tr": "İzlenmeyen dosya için geçerli son desenin beklenen dahil etme veya hariç tutma sonucunu verdiğini doğrula.",
+    "verify_en": "Confirm the final matching pattern gives the intended inclusion or exclusion for the untracked file.",
+    "url": "https://git-scm.com/docs/git-check-ignore"
+  },
+  {
+    "id": "gradle-jdk",
+    "terms": [
+      "gradle jdk",
+      "gradle java",
+      "java gradle",
+      "gradle sürüm uyuşmazlığı",
+      "unsupported class file major version",
+      "android gradle plugin requires java",
+      "gradle requires jvm",
+      "android studio jdk",
+      "gradle jvm",
+      "java_home"
+    ],
+    "title_tr": "Gradle JDK uyumsuzluğu",
+    "title_en": "Gradle JDK compatibility",
+    "check_tr": "Terminalin Java sürümünü, IDE'nin Gradle JDK seçimini ve Wrapper sürümünü karşılaştır. Terminal çıktısı Gradle'ın kullandığı JVM'i tek başına kanıtlamaz. Uyumluluk tablosunda Gradle çalıştırma sütununa bak.",
+    "check_en": "Compare terminal Java, the IDE Gradle JDK and the wrapper version. The shell alone cannot establish the Gradle JVM. Check the table for running Gradle.",
+    "commands": [
+      "java -version"
+    ],
+    "verify_tr": "Gerçek derleme JVM'i Wrapper sürümüyle uyumlu olmalı. Aynı derlemede sürüm hatası tekrarlanmamalı.",
+    "verify_en": "Confirm the actual build JVM supports the wrapper version and the same build no longer reports the mismatch.",
+    "url": "https://docs.gradle.org/current/userguide/compatibility.html"
+  },
+  {
+    "id": "godot-version",
+    "terms": [
+      "godot",
+      "godot sürüm",
+      "godot version",
+      "godot engine",
+      "godot cli",
+      "godot editor mismatch",
+      "godot editör",
+      "godot export templates"
+    ],
+    "title_tr": "Godot editörü ve komut satırı sürümleri",
+    "title_en": "Godot editor and CLI version mismatch",
+    "check_tr": "Terminal çıktısını editörde görünen tam sürüm ve derleme türüyle karşılaştır. Komut bulunamıyorsa seçilen Godot çalıştırıcısının tam yolunu kullan.",
+    "check_en": "Compare the full CLI version and build type with the editor. If the command is missing, use the intended Godot binary's full path.",
+    "commands": [
+      "godot --version"
+    ],
+    "verify_tr": "Editör ve otomasyonun proje için seçilen aynı Godot sürümünü kullandığını doğrula.",
+    "verify_en": "Confirm editor and automation both use the project's intended Godot version.",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html"
+  },
+  {
+    "id": "node-engine",
+    "terms": [
+      "ebadengine",
+      "unsupported engine",
+      "node sürüm",
+      "node.js sürüm",
+      "node version mismatch",
+      "engines.node",
+      "npm engine",
+      "node --version",
+      "node.js version"
+    ],
+    "title_tr": "Node.js sürüm uyarısı",
+    "title_en": "Node.js version warning from npm",
+    "check_tr": "Uyarıda adı verilen paketin engines.node aralığını aynı terminaldeki Node.js sürümüyle karşılaştır. Uyarı kurulumu durdurmadıysa ilk gerçek hatayı da incele.",
+    "check_en": "Compare the named package's engines.node range with Node.js in the same shell. If the warning did not stop installation, also locate the first actual error.",
+    "commands": [
+      "node --version"
+    ],
+    "verify_tr": "Yerel ortam ve CI belirtilen sürüm aralığını karşılamalı. Aynı paket için uyarı tekrarlanmamalı.",
+    "verify_en": "Check that local and CI versions meet the declared range and the same package warning disappears.",
+    "url": "https://docs.npmjs.com/cli/v11/configuring-npm/package-json/"
+  },
+  {
+    "id": "docker-state",
+    "terms": [
+      "docker ps",
+      "docker container ls",
+      "docker exited",
+      "docker konteyner",
+      "docker container exited",
+      "docker container stopped",
+      "docker restarting",
+      "docker görünmüyor",
+      "docker container missing",
+      "konteyner görünmüyor"
+    ],
+    "title_tr": "Docker konteyneri listede görünmüyor",
+    "title_en": "Docker container missing from docker ps",
+    "check_tr": "Tüm durumları göster. Exited işlemin bittiğini, Restarting yeniden başladığını gösterir. Çıkış kodunu hizmetin beklenen davranışıyla karşılaştır.",
+    "check_en": "Include stopped containers. Exited means the process ended. Restarting signals a restart. Compare the exit code with the workload's intended behavior.",
+    "commands": [
+      "docker container ls --all --format '{{.Names}} {{.Status}}'"
+    ],
+    "verify_tr": "Sürekli hizmet çalışır durumda kalmalı. Tek seferlik iş için beklenen çıkış kodunu kontrol et.",
+    "verify_en": "A long-running service should stay up. For a one-shot job, confirm the expected exit code.",
+    "url": "https://docs.docker.com/reference/cli/docker/container/ls/"
+  },
+  {
+    "id": "android-usb",
+    "terms": [
+      "adb no permissions",
+      "adb usb",
+      "adb cihaz",
+      "adb görmüyor",
+      "adb cihazı görmüyor",
+      "adb device not found",
+      "android usb",
+      "plugdev",
+      "adb permission denied",
+      "adb devices",
+      "no permissions user in plugdev group"
+    ],
+    "title_tr": "Ubuntu üzerinde ADB USB izin sorunu",
+    "title_en": "ADB USB permissions on Ubuntu",
+    "check_tr": "Oturum gruplarında plugdev üyeliğini ve aygıta uygun udev kuralını kontrol et. unauthorized durumunda telefonun USB hata ayıklama onayını ayrıca incele.",
+    "check_en": "Check the current session's plugdev membership and the device's udev rule. For unauthorized, separately check the USB debugging authorization prompt on the phone.",
+    "commands": [
+      "id"
+    ],
+    "verify_tr": "Kendi cihazın Android Studio aygıt listesinde erişilebilir olmalı ve izin uyarısı kaybolmalı.",
+    "verify_en": "Your device should be available in Android Studio without a permissions warning.",
+    "url": "https://developer.android.com/studio/run/device"
+  },
+  {
+    "id": "git-detached",
+    "terms": [
+      "detached head",
+      "git dal adı boş",
+      "git daldan koptu",
+      "git branch show-current",
+      "git not on any branch"
+    ],
+    "title_tr": "Git dal adı boş görünüyor",
+    "title_en": "Git reports a detached HEAD",
+    "check_tr": "Komut başarılı ama çıktı boşsa HEAD bir dal yerine doğrudan bir commit gösterebilir. CI bir etiketi açtıysa bu beklenebilir.",
+    "check_en": "Successful but empty output indicates HEAD points directly to a commit. This can be intentional for a CI tag checkout.",
+    "commands": [
+      "git branch --show-current"
+    ],
+    "verify_tr": "Dal üzerinde çalışacaksan beklediğin dal adı görünmeli. Etiket derlemesinde hedef commit’i doğrula.",
+    "verify_en": "For branch work, expect the intended branch name. For a tag build, verify the target commit.",
+    "url": "https://git-scm.com/docs/git-branch"
+  },
+  {
+    "id": "git-shallow",
+    "terms": [
+      "shallow clone",
+      "sığ klon",
+      "git geçmişi eksik",
+      "git history missing",
+      "fetch-depth",
+      "git is-shallow-repository"
+    ],
+    "title_tr": "Git geçmişinde eski commit’ler eksik",
+    "title_en": "Git history ends too early",
+    "check_tr": "true sonucu klonda geçmiş sınırı olduğunu gösterir. Aranan commit’in gerçekten bu sınırın ötesinde olup olmadığını kontrol et.",
+    "check_en": "A true result means this clone has a history boundary. Check whether the needed commit lies beyond it.",
+    "commands": [
+      "git rev-parse --is-shallow-repository"
+    ],
+    "verify_tr": "Gerekli eski commit veya karşılaştırma tabanı yerel geçmişte bulunabilmeli.",
+    "verify_en": "Confirm the required commit or comparison base is available locally.",
+    "url": "https://git-scm.com/docs/git-rev-parse"
+  },
+  {
+    "id": "git-staged",
+    "terms": [
+      "git staged",
+      "git diff cached",
+      "changes not staged",
+      "git hazırlama alanı",
+      "git commit eksik",
+      "nothing added to commit"
+    ],
+    "title_tr": "Commit’e hangi dosyalar dahil olacak?",
+    "title_en": "Which files are staged for the next commit?",
+    "check_tr": "İlk liste hazırlanan değişiklikleri, ikinci liste henüz hazırlanmayan izlenen dosyaları verir. Aynı yol iki listede de bulunabilir.",
+    "check_en": "The first list shows staged changes. The second shows unstaged changes to tracked files. A path can appear in both.",
+    "commands": [
+      "git diff --no-ext-diff --no-textconv --cached --name-status",
+      "git diff --no-ext-diff --no-textconv --name-status"
+    ],
+    "verify_tr": "İlk listede yalnızca hedef dosyaların bulunduğunu ve ikinci listede bekleyen gerekli bir düzenleme olmadığını doğrula.",
+    "verify_en": "Check that only intended paths are staged and no required edit remains unstaged.",
+    "url": "https://git-scm.com/docs/git-diff"
+  },
+  {
+    "id": "git-eol",
+    "terms": [
+      "git crlf",
+      "git lf",
+      "git satır sonu",
+      "git line endings",
+      "git eol",
+      "lf will be replaced by crlf"
+    ],
+    "title_tr": "Git satır sonlarını değiştiriyor",
+    "title_en": "Git shows unexpected line ending changes",
+    "check_tr": "i/ Git indeksini, w/ çalışma dosyasını, attr/ geçerli satır sonu kuralını gösterir. LF ve CRLF farkı bilinçli olabilir.",
+    "check_en": "Compare i/ for the index, w/ for the working file and attr/ for the line ending policy. LF and CRLF may differ intentionally.",
+    "commands": [
+      "git ls-files --eol -- FILE"
+    ],
+    "verify_tr": "Her iki biçim proje kuralına uymalı. Düzenlemeden sonra ilgisiz satırlar değişmiş görünmemeli.",
+    "verify_en": "Confirm both formats follow project policy and untouched lines no longer appear changed.",
+    "url": "https://git-scm.com/docs/git-ls-files"
+  },
+  {
+    "id": "docker-port",
+    "terms": [
+      "docker port",
+      "docker port yönlendirme",
+      "docker mapped port",
+      "docker published ports",
+      "docker port mapping",
+      "docker dışarıdan erişilmiyor"
+    ],
+    "title_tr": "Docker hizmetine ana makineden erişilemiyor",
+    "title_en": "Docker service is unreachable from the host",
+    "check_tr": "Konteynerin iç portunu yayımlanan ana makine adresi ve portuyla eşleştir. Eşleme, uygulamanın bağlantı kabul ettiğini kanıtlamaz.",
+    "check_en": "Match the internal port to the published host address and port. A mapping alone cannot show whether the app accepts connections.",
+    "commands": [
+      "docker container port CONTAINER"
+    ],
+    "verify_tr": "Yetkili yerel istemci beklenen ana makine portundan hizmete erişebilmeli.",
+    "verify_en": "An authorized local client should reach the service on the expected host port.",
+    "url": "https://docs.docker.com/reference/cli/docker/container/port/"
+  },
+  {
+    "id": "docker-disk",
+    "terms": [
+      "docker system df",
+      "docker disk",
+      "docker storage",
+      "docker cache size",
+      "docker alan kaplıyor",
+      "docker disk usage"
+    ],
+    "title_tr": "Docker disk kullanımının kaynağı",
+    "title_en": "What occupies Docker storage?",
+    "check_tr": "İmaj, konteyner, birim ve derleme önbelleği boyutlarını karşılaştır. Geri kazanılabilir alan değeri otomatik silme izni vermez.",
+    "check_en": "Compare image, container, volume and build cache sizes. The reclaimable estimate does not establish that data is disposable.",
+    "commands": [
+      "docker system df"
+    ],
+    "verify_tr": "En büyük kategoriyi ve ölçümün doğru Docker sunucusuna ait olduğunu doğrula.",
+    "verify_en": "Identify the dominant category and confirm the measurement belongs to the intended daemon.",
+    "url": "https://docs.docker.com/reference/cli/docker/system/df/"
+  },
+  {
+    "id": "docker-arch",
+    "terms": [
+      "docker exec format error",
+      "docker image architecture",
+      "docker imaj mimarisi",
+      "docker platform uyuşmazlığı",
+      "docker platform mismatch",
+      "docker image inspect"
+    ],
+    "title_tr": "Docker imajı hedef mimaride başlamıyor",
+    "title_en": "Docker image may target a different architecture",
+    "check_tr": "Yerel imajın işletim sistemi ve mimarisini hedef Docker sunucusuyla karşılaştır. Eşleşiyorsa giriş betiği biçimini de incele.",
+    "check_en": "Compare the local image OS and architecture with the target daemon. If they match, check the entrypoint file format.",
+    "commands": [
+      "docker image inspect --format '{{.Os}}/{{.Architecture}}' IMAGE"
+    ],
+    "verify_tr": "Seçilen imaj hedef platformu desteklemeli ve başlangıçta biçim hatası tekrarlanmamalı.",
+    "verify_en": "Confirm platform support and a startup without the format error.",
+    "url": "https://docs.docker.com/reference/cli/docker/image/inspect/"
+  },
+  {
+    "id": "docker-context",
+    "terms": [
+      "docker context",
+      "docker bağlamı",
+      "docker wrong host",
+      "docker yanlış sunucu",
+      "docker daemon seçimi",
+      "docker context show"
+    ],
+    "title_tr": "Docker komutları farklı sunucuyu gösteriyor",
+    "title_en": "Docker CLI appears to target another host",
+    "check_tr": "Geçerli bağlam adını beklediğin ortamla karşılaştır. Sorunlu komutta ayrıca hedef sunucu veya bağlam seçeneği kullanılmış mı bak.",
+    "check_en": "Compare the active context name with the intended environment. Check the original command for an explicit host or context override.",
+    "commands": [
+      "docker context show"
+    ],
+    "verify_tr": "Aynı oturumda hedef bağlam ve beklenen kaynak listesi tutarlı olmalı.",
+    "verify_en": "Confirm the context and expected resources agree in the same shell.",
+    "url": "https://docs.docker.com/reference/cli/docker/context/show/"
+  },
+  {
+    "id": "apk-id",
+    "terms": [
+      "apk application id",
+      "apk paket adı",
+      "apk farklı uygulama",
+      "android applicationid",
+      "manifest application-id",
+      "apk separate app"
+    ],
+    "title_tr": "Güncelleme ayrı uygulama olarak görünüyor",
+    "title_en": "APK update appears as a separate app",
+    "check_tr": "Kurulu sürümün APK’sı ile yeni paketin uygulama kimliklerini karşılaştır. Derleme çeşidine eklenen son eke dikkat et.",
+    "check_en": "Compare the application IDs in the installed release artifact and the candidate APK. Look for a build variant suffix.",
+    "commands": [
+      "apkanalyzer manifest application-id OLD_APK",
+      "apkanalyzer manifest application-id NEW_APK"
+    ],
+    "verify_tr": "Güncelleme hedefleniyorsa iki kimlik aynı olmalı. Sürüm ve imza koşullarını ayrıca doğrula.",
+    "verify_en": "An update needs identical IDs. Check version and signing requirements separately.",
+    "url": "https://developer.android.com/tools/apkanalyzer"
+  },
+  {
+    "id": "apk-minsdk",
+    "terms": [
+      "install_failed_older_sdk",
+      "apk min sdk",
+      "apk minsdk",
+      "android minimum sdk",
+      "apk eski android",
+      "manifest min-sdk"
+    ],
+    "title_tr": "APK daha yeni bir Android sürümü gerektiriyor",
+    "title_en": "APK requires a newer Android API level",
+    "check_tr": "Paketin gerektirdiği en düşük API düzeyini cihazın API düzeyiyle karşılaştır. Android sürüm adıyla API numarası farklıdır.",
+    "check_en": "Compare the packaged minimum API level with the device API level. Android release numbers use a different scale.",
+    "commands": [
+      "apkanalyzer manifest min-sdk APK"
+    ],
+    "verify_tr": "Cihaz API düzeyi paket alt sınırını karşılamalı ve eski SDK hatası görülmemeli.",
+    "verify_en": "The device API must meet the minimum and the older SDK error should disappear.",
+    "url": "https://developer.android.com/tools/apkanalyzer"
+  },
+  {
+    "id": "apk-downgrade",
+    "terms": [
+      "install_failed_version_downgrade",
+      "apk versioncode",
+      "apk version code",
+      "apk sürüm kodu",
+      "apk downgrade",
+      "manifest version-code"
+    ],
+    "title_tr": "Yeni APK daha eski sürüm olarak algılanıyor",
+    "title_en": "Android treats a new APK as a downgrade",
+    "check_tr": "Aynı uygulamanın iki paketindeki sayısal sürüm kodlarını karşılaştır. Görünen sürüm adının artması kodu otomatik olarak artırmaz.",
+    "check_en": "Compare numeric version codes for the same application. A higher display version does not itself increase the code.",
+    "commands": [
+      "apkanalyzer manifest version-code OLD_APK",
+      "apkanalyzer manifest version-code NEW_APK"
+    ],
+    "verify_tr": "Yeni dağıtım için sürüm kodu önceki sürümden yüksek olmalı ve sürüm düşürme uyarısı kalkmalı.",
+    "verify_en": "For a new release, expect a higher version code and no downgrade warning.",
+    "url": "https://developer.android.com/studio/publish/versioning"
+  },
+  {
+    "id": "apk-debug",
+    "terms": [
+      "apk debuggable",
+      "manifest debuggable",
+      "android debuggable",
+      "release apk debug",
+      "apk hata ayıklama",
+      "debuggable release"
+    ],
+    "title_tr": "Yayın APK’sında hata ayıklama açık mı?",
+    "title_en": "Is the release APK debuggable?",
+    "check_tr": "Doğrudan dağıtılacak APK’yı kontrol et. Dosya adındaki release ifadesi paketlenen bayrağı göstermez.",
+    "check_en": "Inspect the actual distribution APK. A release filename alone cannot establish the packaged flag.",
+    "commands": [
+      "apkanalyzer manifest debuggable APK"
+    ],
+    "verify_tr": "Üretim paketi false döndürmeli. Sonucu aynı yayın dosyasıyla ilişkilendir.",
+    "verify_en": "Expect false for production and record which release artifact was checked.",
+    "url": "https://developer.android.com/tools/apkanalyzer"
+  },
+  {
+    "id": "godot-root",
+    "terms": [
+      "project.godot",
+      "godot proje kökü",
+      "godot project path",
+      "godot project not found",
+      "godot proje bulunamadı",
+      "godot working directory"
+    ],
+    "title_tr": "Godot proje klasörünü bulamıyor",
+    "title_en": "Godot cannot locate the project directory",
+    "check_tr": "Komutun çalıştığı klasörde proje dosyasını ara. Godot çağrısında --path varsa o dizini esas al.",
+    "check_en": "Look for the project file in the launch directory. If --path is set, check that directory instead.",
+    "commands": [
+      "pwd",
+      "ls -l project.godot"
+    ],
+    "verify_tr": "Seçilen klasör hedef project.godot dosyasını içermeli ve editör doğru projeyi göstermeli.",
+    "verify_en": "The selected directory should contain the intended project.godot and the editor should open that project.",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html"
+  },
+  {
+    "id": "godot-preset",
+    "terms": [
+      "godot preset",
+      "godot export preset",
+      "export_presets.cfg",
+      "godot dışa aktarma profili",
+      "invalid export preset",
+      "godot ön ayar"
+    ],
+    "title_tr": "Godot dışa aktarma profilini tanımıyor",
+    "title_en": "Godot cannot identify the export preset",
+    "check_tr": "Proje kökünde profil adını bul. Dışa aktarma parametresinin büyük harf ve boşluklar dahil bu adla eşleştiğini kontrol et. Kimlik bilgilerini paylaşma.",
+    "check_en": "Find the preset name in the project root. Compare capitalization and spaces with the export argument. Keep credentials private.",
+    "commands": [
+      "grep -n '^name=' export_presets.cfg"
+    ],
+    "verify_tr": "İstenen profil listede bulunmalı ve dışa aktarma profil seçimi aşamasını geçmeli.",
+    "verify_en": "The requested preset should be listed and accepted during export selection.",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html"
+  },
+  {
+    "id": "godot-resource",
+    "terms": [
+      "godot pck",
+      "godot resource not found",
+      "godot failed loading resource",
+      "godot kaynak bulunamadı",
+      "godot dosya adı",
+      "godot case sensitive"
+    ],
+    "title_tr": "Godot kaynağı yalnızca dışa aktarılan oyunda kayıp",
+    "title_en": "Godot resource is missing only after export",
+    "check_tr": "res:// yolundaki her klasörü ve dosya adını gerçek harf biçimiyle karşılaştır. PCK içindeki yollar büyük ve küçük harfe duyarlıdır.",
+    "check_en": "Compare the case of each folder and filename in the res:// path. PCK paths are case-sensitive.",
+    "commands": [
+      "ls -1 ASSET_DIRECTORY"
+    ],
+    "verify_tr": "Dışa aktarılan sürümde ilgili sahne açılmalı ve kaynak hatası tekrarlanmamalı.",
+    "verify_en": "Open the affected scene in the exported build and confirm the resource error is gone.",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/best_practices/project_organization.html"
+  },
+  {
+    "id": "sqlite-tables",
+    "terms": [
+      "sqlite no such table",
+      "sqlite tablo yok",
+      "sqlite tablo bulunamadı",
+      "sqlite tables",
+      "sqlite missing table",
+      "sqlite tablo listesi"
+    ],
+    "title_tr": "SQLite beklenen tabloyu bulamıyor",
+    "title_en": "SQLite reports a missing table",
+    "check_tr": "Güvenilir bir veritabanı kopyasında tablo adlarını listele. Uygulamanın açtığı dosya yolunu ve beklenen şema sürümünü doğrula.",
+    "check_en": "List tables in a trusted database snapshot. Compare the file path used by the app and the expected schema version.",
+    "commands": [
+      "sqlite3 -readonly -init /dev/null DATABASE '.tables'"
+    ],
+    "verify_tr": "Doğru dosyada istenen tablo görünmeli ve aynı okuma sorgusu başarılı olmalı.",
+    "verify_en": "Confirm the intended file lists the table and the original read succeeds.",
+    "url": "https://www.sqlite.org/cli.html"
+  },
+  {
+    "id": "sqlite-indexes",
+    "terms": [
+      "sqlite indexes",
+      "sqlite indeks",
+      "sqlite dizin eksik",
+      "sqlite missing index",
+      "sqlite slow query",
+      "sqlite sorgu yavaş"
+    ],
+    "title_tr": "SQLite tablosunda beklenen indeks var mı?",
+    "title_en": "Inspect available SQLite indexes",
+    "check_tr": "Güvenilir bir kopyada TABLE yerine tablo adını yaz. İndeksin listelenmesi sorgu planının onu kullandığını kanıtlamaz.",
+    "check_en": "Replace TABLE with the table name on a trusted copy. An index listing does not show whether the query planner uses it.",
+    "commands": [
+      "sqlite3 -readonly -init /dev/null DATABASE '.indexes TABLE'"
+    ],
+    "verify_tr": "İndeks adını ve aynı sorgunun yürütme planını kontrol et. Performansı aynı veride ölç.",
+    "verify_en": "Check the index name and query plan, then measure the same workload on the same data.",
+    "url": "https://www.sqlite.org/cli.html"
+  },
+  {
+    "id": "sqlite-health",
+    "terms": [
+      "sqlite quick_check",
+      "sqlite bozuk",
+      "sqlite malformed",
+      "database disk image is malformed",
+      "sqlite corruption",
+      "sqlite bütünlük"
+    ],
+    "title_tr": "SQLite dosyasında yapısal hata şüphesi",
+    "title_en": "Check a potentially malformed SQLite file",
+    "check_tr": "Güvenilir ve tutarlı bir kopyada ilk yapısal hatayı ara. Büyük dosyalarda tarama zaman alabilir. Kaynak dosyayı koru.",
+    "check_en": "Use a trusted, consistent snapshot to look for the first structural error. Large scans may take time. Preserve the original.",
+    "commands": [
+      "sqlite3 -readonly -init /dev/null DATABASE 'PRAGMA quick_check(1)'"
+    ],
+    "verify_tr": "ok temel kontrollerin geçtiğini gösterir. Benzersizlik ve indeks içeriği bu hızlı taramanın kapsamı dışındadır.",
+    "verify_en": "An ok result covers only the quick checks. Uniqueness and index content consistency need separate checks.",
+    "url": "https://www.sqlite.org/pragma.html#pragma_quick_check"
+  },
+  {
+    "id": "pgdump-version",
+    "terms": [
+      "pg_dump version",
+      "pg_dump sürüm",
+      "pg_dump mismatch",
+      "server version mismatch",
+      "pg_dump aborting",
+      "postgres yedekleme sürümü"
+    ],
+    "title_tr": "PostgreSQL yedeği sürüm farkıyla duruyor",
+    "title_en": "PostgreSQL dump stops on a server version mismatch",
+    "check_tr": "Yedekleme ortamındaki pg_dump ana sürümünü hatada belirtilen sunucu ana sürümüyle karşılaştır. Araç kendisinden yeni bir ana sürümü dışa aktaramaz.",
+    "check_en": "Compare the pg_dump major version in the backup job with the server major version in the error. It cannot dump a newer server major version.",
+    "commands": [
+      "pg_dump --version"
+    ],
+    "verify_tr": "Desteklenen sunucu ve araç sürümleriyle sonraki yetkili yedekleme sürüm hatasını geçmeli.",
+    "verify_en": "Confirm that a supported client and server pair passes the version check in the next authorized backup.",
+    "url": "https://www.postgresql.org/docs/current/app-pgdump.html"
+  },
+  {
+    "id": "python-tabs",
+    "terms": [
+      "taberror",
+      "inconsistent use of tabs and spaces",
+      "python girinti",
+      "tabnanny",
+      "python indentation",
+      "python sekme"
+    ],
+    "title_tr": "Python girintisinde sekme ve boşluk karışmış",
+    "title_en": "Python indentation has ambiguous tabs and spaces",
+    "check_tr": "Python kaynak dosyasını çalıştırmadan girintiyi incele. -q sorunlu dosya adını gösterir. Belirtilen dosyadaki blok hizalarını karşılaştır.",
+    "check_en": "Check indentation without running the source file. The -q flag identifies files with whitespace issues. Inspect the affected block alignment.",
+    "commands": [
+      "python3 -I -B -m tabnanny -q FILE"
+    ],
+    "verify_tr": "Dosya okunabilmeli, girinti uyarısı kalmamalı ve ilgili test TabError vermemeli.",
+    "verify_en": "The file should be readable with no indentation warning and the affected test should run without TabError.",
+    "url": "https://docs.python.org/3.12/library/tabnanny.html"
+  },
+  {
+    "id": "python-wheel",
+    "terms": [
+      "badzipfile",
+      "wheel bozuk",
+      "python zipfile",
+      "wheel corrupted",
+      "wheel is invalid",
+      "python bozuk arşiv"
+    ],
+    "title_tr": "Python wheel arşivi okunamıyor",
+    "title_en": "Python wheel archive may be damaged",
+    "check_tr": "Bilinen kaynaktan gelen, boyutu makul yerel wheel dosyasının ZIP yapısını incele. Test dosyaları diske açmaz.",
+    "check_en": "Test the ZIP structure of a trusted, reasonably sized local wheel. This check does not extract files to disk.",
+    "commands": [
+      "python3 -I -B -m zipfile --test WHEEL"
+    ],
+    "verify_tr": "Arşiv okuma hatası olmamalı. Paket uyumluluğunu ve dağıtımın kaynağını ayrıca doğrula.",
+    "verify_en": "Expect no archive read errors. Check package compatibility and provenance separately.",
+    "url": "https://docs.python.org/3/library/zipfile.html#command-line-interface"
+  },
+  {
+    "id": "python-user-site",
+    "terms": [
+      "python user site",
+      "python user-site disabled",
+      "user site-packages",
+      "python kullanıcı dizini",
+      "python kullanıcı paketleri",
+      "python site path"
+    ],
+    "title_tr": "Python kullanıcı paketleri görünmüyor",
+    "title_en": "Python cannot see per-user packages",
+    "check_tr": "Aynı yorumlayıcıda kullanıcı paket dizinine ve çıkış durumuna bak. 0 etkin, 1 kullanıcı tercihiyle kapalı, 2 yönetim veya güvenlik nedeniyle kapalıdır.",
+    "check_en": "Check the user package path and exit status for the same interpreter. 0 means enabled, 1 disabled by user choice, 2 disabled by policy or security.",
+    "commands": [
+      "python3 -B -m site --user-site"
+    ],
+    "verify_tr": "Beklenen ortamın kullanıcı paketi politikası doğrulanmalı. Kapalıysa proje bağımlılıklarını kendi ortamında denetle.",
+    "verify_en": "Confirm the intended user-site policy. If disabled, check dependencies within the project environment.",
+    "url": "https://docs.python.org/3/library/site.html#command-line-interface"
+  },
+  {
+    "id": "node-syntax",
+    "terms": [
+      "node syntaxerror",
+      "node unexpected token",
+      "node --check",
+      "javascript syntax error",
+      "javascript sözdizimi",
+      "node söz dizimi"
+    ],
+    "title_tr": "JavaScript dosyasının sözdizimi geçerli mi?",
+    "title_en": "Check JavaScript syntax without running the app",
+    "check_tr": "Hata veren ortamla aynı Node.js sürümünde ilk ayrıştırma hatasına bak. Önceki satırda eksik ayraç olup olmadığını kontrol et.",
+    "check_en": "Use the same Node.js version as the failing environment. Inspect the first parse error and the preceding line for an unmatched delimiter.",
+    "commands": [
+      "node --check FILE"
+    ],
+    "verify_tr": "Aynı dosya sözdizimi denetiminden geçmeli. Çalışma zamanı davranışını ayrıca test et.",
+    "verify_en": "The same file should pass the syntax check. Verify runtime behavior separately.",
+    "url": "https://nodejs.org/api/cli.html#-c---check"
+  },
+  {
+    "id": "typescript-config",
+    "terms": [
+      "tsc --showconfig",
+      "tsconfig",
+      "typescript config",
+      "typescript ayarları",
+      "tsc yanlış proje",
+      "typescript extends"
+    ],
+    "title_tr": "TypeScript yanlış yapılandırmayı kullanıyor",
+    "title_en": "TypeScript appears to use the wrong configuration",
+    "check_tr": "Yüklü derleyicinin çözdüğü seçenekleri ve dosya listesini incele. Üst yapılandırmadan gelen değerleri proje beklentisiyle karşılaştır.",
+    "check_en": "Inspect the resolved options and file list from the installed compiler. Compare inherited settings with the intended project configuration.",
+    "commands": [
+      "tsc --showConfig --project TSCONFIG"
+    ],
+    "verify_tr": "Hedef dosyalar ve derleyici ayarları, yerel ortam ve CI için aynı proje seçimini yansıtmalı.",
+    "verify_en": "Verify that file inclusion and compiler options reflect the intended project locally and in CI.",
+    "url": "https://www.typescriptlang.org/docs/handbook/compiler-options.html"
+  },
+  {
+    "id": "actions-workflow",
+    "terms": [
+      "github actions görünmüyor",
+      "github actions tetiklenmiyor",
+      "github workflow yok",
+      "workflow not showing",
+      "github workflow missing",
+      "actions not triggered",
+      "github actions başlamıyor"
+    ],
+    "title_tr": "GitHub Actions iş akışı görünmüyor",
+    "title_en": "GitHub Actions workflow is not discovered",
+    "check_tr": "Depo kökünde ilgili commit’in .github/workflows altında .yml veya .yaml dosyasını içerdiğini doğrula. Olay ve dal filtrelerine de bak.",
+    "check_en": "At the repository root check for a committed .yml or .yaml file under .github/workflows. Inspect event and branch filters as well.",
+    "commands": [
+      "git ls-tree -r --name-only HEAD -- .github/workflows"
+    ],
+    "verify_tr": "GitHub hedef dalda akışı tanımalı ve filtrelere uyan olayda bir çalıştırma kaydı görünmeli.",
+    "verify_en": "GitHub should recognize the workflow on the intended branch and record a run for a matching event.",
+    "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax"
+  },
+  {
+    "id": "ci-executable",
+    "terms": [
+      "ci permission denied",
+      "gradlew permission denied",
+      "script executable bit",
+      "git executable bit",
+      "ci çalıştırma izni",
+      "gradlew izin reddedildi",
+      "ci script permission"
+    ],
+    "title_tr": "CI betiği çalıştırma izni alamıyor",
+    "title_en": "CI cannot execute a tracked script",
+    "check_tr": "Git’teki dosya kipini incele. Normal bir betikte 100755 çalıştırılabilir, 100644 çalıştırma biti kapalı demektir. CI dosya sistemi ayrıca kısıtlama uygulayabilir.",
+    "check_en": "Check the committed mode. A normal script with mode 100755 is executable, while 100644 lacks the execute bit. Runner filesystem policy can still restrict execution.",
+    "commands": [
+      "git ls-tree HEAD -- SCRIPT"
+    ],
+    "verify_tr": "Doğrudan çalıştırılacak betik doğru kipte alınmalı ve CI izin hatası vermemeli.",
+    "verify_en": "Confirm the runner checks out the intended executable mode and the permission error disappears.",
+    "url": "https://git-scm.com/docs/git-fast-import"
+  },
+  {
+    "id": "actions-revision",
+    "terms": [
+      "github_sha",
+      "ci wrong commit",
+      "ci yanlış commit",
+      "github actions yanlış sürüm",
+      "actions checkout sha",
+      "pr merge commit"
+    ],
+    "title_tr": "CI beklenmeyen commit’i derliyor",
+    "title_en": "GitHub Actions builds an unexpected commit",
+    "check_tr": "Çalıştırıcıdaki HEAD değerini olayın GITHUB_SHA değeriyle ve varsa checkout ref seçimiyle karşılaştır. Pull request olayı birleşim commit’ini seçebilir.",
+    "check_en": "Compare the runner HEAD with the event GITHUB_SHA and any checkout ref override. A pull request event can point to a merge commit.",
+    "commands": [
+      "git rev-parse --verify HEAD"
+    ],
+    "verify_tr": "Derleme kaydındaki kaynak commit’i, seçilen olay ve checkout hedefiyle tutarlı olmalı.",
+    "verify_en": "The build record should identify the source commit intended by the event and checkout configuration.",
+    "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/variables"
+  },
+  {
+    "id": "cmake-generator",
+    "terms": [
+      "cmake generator",
+      "cmake üreteç",
+      "cmake oluşturucu",
+      "could not create named generator",
+      "cmake ninja",
+      "cmake jeneratör"
+    ],
+    "title_tr": "CMake belirtilen oluşturucuyu tanımıyor",
+    "title_en": "CMake cannot find the selected generator",
+    "check_tr": "Çıktıdaki generators listesini -G ile verilen adla karşılaştır. Oluşturucunun tanınması, ilgili derleme aracının kurulu olduğunu göstermez.",
+    "check_en": "Compare the generators list with the exact name passed to -G. Generator support alone does not establish that the underlying build tool is installed.",
+    "commands": [
+      "cmake -E capabilities"
+    ],
+    "verify_tr": "İstenen oluşturucu bu CMake sürümünde listelenmeli ve yapılandırma ad seçiminde durmamalı.",
+    "verify_en": "Confirm this CMake lists the intended generator and configuration passes generator selection.",
+    "url": "https://cmake.org/cmake/help/latest/manual/cmake.1.html"
+  },
+  {
+    "id": "pkgconfig-module",
+    "terms": [
+      "pkg-config",
+      "pkgconfig",
+      "pkg_config_path",
+      "pkg config module",
+      "pc dosyası bulunamadı",
+      "no package found pkgconfig"
+    ],
+    "title_tr": "pkg-config geliştirme kitaplığını bulamıyor",
+    "title_en": "pkg-config cannot locate dependency metadata",
+    "check_tr": "MODULE yerine projenin aradığı .pc dosyasının uzantısız adını kullan. Başarısızsa kurulu geliştirme dosyalarını ve etkin arama yollarını incele.",
+    "check_en": "Use the required .pc basename without its suffix for MODULE. If lookup fails, inspect development metadata and the effective search paths.",
+    "commands": [
+      "pkg-config --modversion MODULE"
+    ],
+    "verify_tr": "Çıktı projenin beklediği sürüm koşulunu karşılamalı ve yapılandırma aynı modülü bulmalı.",
+    "verify_en": "Verify the reported version meets project requirements and configuration finds the same module.",
+    "url": "https://manpages.ubuntu.com/manpages/noble/man1/pkg-config.1.html"
+  },
+  {
+    "id": "java-modules",
+    "terms": [
+      "java module not found",
+      "java --list-modules",
+      "java.lang.module.findexception",
+      "java modül bulunamadı",
+      "java modülü eksik",
+      "jdk module missing",
+      "java runtime modules"
+    ],
+    "title_tr": "Java çalışma ortamında bir modül bulunamadı",
+    "title_en": "A required Java module is unavailable",
+    "check_tr": "Java 9 ve sonrasında uygulamayla aynı Java çalıştırıcısının gördüğü modülleri incele. Uygulamanın ek modül yolu bu listeden farklı olabilir.",
+    "check_en": "For Java 9 or later inspect modules visible to the same Java launcher. The application may have an additional module path.",
+    "commands": [
+      "java --list-modules"
+    ],
+    "verify_tr": "Beklenen modül çalışma ortamında veya uygulama modül yolunda bulunmalı ve başlatma aşaması geçmeli.",
+    "verify_en": "Confirm the required module is available from the runtime or application module path and startup succeeds.",
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html"
+  }
+]

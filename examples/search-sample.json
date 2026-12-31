@@ -1,0 +1,175 @@
+[
+  {
+    "expected": "wifi",
+    "query": "Ubuntu kurduktan sonra WiFi neden bağlanmıyor?",
+    "lang": "tr",
+    "release_040": [
+      "wifi"
+    ]
+  },
+  {
+    "expected": "package-owner",
+    "query": "Bu komutun hangi Debian paketinden geldiğini nasıl öğrenebilirim?",
+    "lang": "tr",
+    "release_040": []
+  },
+  {
+    "expected": "fstab-entry",
+    "query": "Why is my fstab mount missing after startup?",
+    "lang": "en",
+    "release_040": [
+      "fstab-entry",
+      "service-startup",
+      "block-device"
+    ]
+  },
+  {
+    "expected": "permissions",
+    "query": "Why does my script get permission denied opening this file?",
+    "lang": "en",
+    "release_040": [
+      "permissions",
+      "ci-executable",
+      "android-usb"
+    ]
+  },
+  {
+    "expected": "cmake-generator",
+    "query": "Why does CMake reject Ninja as a generator?",
+    "lang": "en",
+    "release_040": [
+      "cmake-generator"
+    ]
+  },
+  {
+    "expected": "typescript-config",
+    "query": "Why is TypeScript ignoring my tsconfig settings?",
+    "lang": "en",
+    "release_040": [
+      "typescript-config",
+      "ts-paths",
+      "ts-output"
+    ]
+  },
+  {
+    "expected": "actions-workflow",
+    "query": "GitHub Actions sekmesinde yeni iş akışımı neden göremiyorum?",
+    "lang": "tr",
+    "release_040": [
+      "actions-cancel",
+      "actions-workflow",
+      "actions-revision"
+    ]
+  },
+  {
+    "expected": "docker-disk",
+    "query": "Docker ne kadar disk alanı harcıyor, nasıl öğrenirim?",
+    "lang": "tr",
+    "release_040": [
+      "disk-space",
+      "docker-disk"
+    ]
+  },
+  {
+    "expected": "unit-cpu-quota",
+    "query": "Systemd servisimin CPU sınırını nasıl görebilirim?",
+    "lang": "tr",
+    "release_040": [
+      "unit-cpu-quota",
+      "systemd-service",
+      "cpu"
+    ]
+  },
+  {
+    "expected": "glibc-version",
+    "query": "Program GLIBC_2.38 bulunamadı diyor, hangi sürüm kurulu?",
+    "lang": "tr",
+    "release_040": [
+      "command-path",
+      "apt-candidate"
+    ]
+  },
+  {
+    "expected": "trim-support",
+    "query": "Does my external SSD support TRIM over USB?",
+    "lang": "en",
+    "release_040": [
+      "trim-support",
+      "usb"
+    ]
+  },
+  {
+    "expected": "terminal-size",
+    "query": "Why does my terminal report fewer columns after resizing?",
+    "lang": "en",
+    "release_040": []
+  },
+  {
+    "expected": "node-format",
+    "query": "Why is Node treating my module as CommonJS?",
+    "lang": "en",
+    "release_040": [
+      "node-format",
+      "node-relative"
+    ]
+  },
+  {
+    "expected": "maven-tests",
+    "query": "Why does Maven skip my new test class?",
+    "lang": "en",
+    "release_040": [
+      "maven-tests",
+      "pytest-skip",
+      "maven-scope"
+    ]
+  },
+  {
+    "expected": "gcc-target",
+    "query": "GCC hangi mimariye derleme yapıyor, nasıl bakarım?",
+    "lang": "tr",
+    "release_040": []
+  },
+  {
+    "expected": "sqlite-query",
+    "query": "SQLite neden indeks yerine bütün tabloyu okuyor?",
+    "lang": "tr",
+    "release_040": [
+      "sqlite-indexes",
+      "sqlite-tables"
+    ]
+  },
+  {
+    "expected": "a11y-image",
+    "query": "Ekran okuyucu resmin dosya adını okuyor, ne yapmalıyım?",
+    "lang": "tr",
+    "release_040": [
+      "a11y-image",
+      "a11y-live"
+    ]
+  },
+  {
+    "expected": "web-sticky",
+    "query": "Sayfayı kaydırınca sticky menü neden yukarıda kalmıyor?",
+    "lang": "tr",
+    "release_040": []
+  },
+  {
+    "expected": "android-duplicates",
+    "query": "Why does Android show duplicate class errors after adding dependencies?",
+    "lang": "en",
+    "release_040": [
+      "android-duplicates",
+      "gradle-jdk",
+      "android-r8"
+    ]
+  },
+  {
+    "expected": "godot-saves",
+    "query": "Why do my Godot saves disappear after relaunch?",
+    "lang": "en",
+    "release_040": [
+      "godot-saves",
+      "godot-version"
+    ]
+  }
+]

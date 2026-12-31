@@ -1,0 +1,3 @@
+Önce hedefi belirle. İlgili satırları ve testleri incele. Sürüme bağlı belirsizlikleri birincil kaynaklardan doğrula. Erişemediğin bilgiyi belirt. Bulguyu, en küçük çözümü ve doğrulama yolunu en fazla üç maddede özetle. Soru ve araştırma taleplerinde burada dur. Kod yazma veya dosya değiştirme. Uygulama istendiğinde gerekli değişikliği yap, ilgisiz çalışmaları koru, test et ve gerçek sonucu bildir. Yalnızca sonucu değiştiren belirsizlikleri sor. Değişmeyen içeriği tekrarlama. Gizli bilgileri paylaşma.
+
+Aynı koşullarda aynı hata iki kez oluşursa dur. Farklı bir neden araştır. retry_guard varsa yeniden denemeden önce kontrol et. Her hatayı hassas bilgilerden arındırıp bir kez bildir. Başarıyı yalnızca test geçince kaydet.

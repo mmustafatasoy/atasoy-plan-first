@@ -1,0 +1,27 @@
+{
+  "web": {
+    "tr": ["HTML ve web tasarımı", "Ziyaretçinin tek ana eylemini seç. Dar ekranda önce başlık, örnek ve eylemi sırala. Yükleniyor, boş sonuç ve hata durumlarını çiz.", "320 ve 1280 pikselde ana eyleme ulaş. Klavyeyle ilerlerken odak görünür kalsın ve içerik yatay taşmasın."],
+    "en": ["HTML and web design", "Pick one visitor action. Put the headline, example and action first on narrow screens. Sketch loading, empty and error states.", "Complete the action at 320 and 1280 pixels. Check visible keyboard focus and horizontal overflow."],
+    "guides": ["web-viewport","a11y-focus"]
+  },
+  "game": {
+    "tr": ["Oyun tasarımı", "Oyuncunun ilk tercihine, harcadığı kaynağa ve aldığı geri bildirime karar ver. Tek sahnede bir kazanma ve bir kaybetme yolu çiz.", "Yeni oyuncu ilk döngüyü yardımsız tamamlasın. Aynı sahneyi tekrar ölç ve kayıt yüklenince kaynağın korunduğunu doğrula."],
+    "en": ["Game design", "Define the first player choice, its resource cost and immediate feedback. Sketch one win and one loss path in a single scene.", "Observe a new player completing the loop unaided. Profile the same scene twice and check the resource amount after loading."],
+    "guides": ["godot-frame","godot-saves"]
+  },
+  "android": {
+    "tr": ["Android", "Hedef cihazı ve en küçük ekranı seç. Dokunma, geri dönme ve uygulamayı duraklatma adımlarını çiz.", "Küçük ekranda düğmelere eriş. Ekranı döndürüp uygulamaya dönünce işlemin tekrarlanmadığını ve seçimin korunduğunu doğrula."],
+    "en": ["Android", "Choose a target device and the smallest supported screen. Map touch, back navigation and interruption states.", "Reach every control on the small screen. Rotate and resume, checking that selection survives and the action only happens once."],
+    "guides": ["android-insets","android-rotation"]
+  },
+  "linux": {
+    "tr": ["Linux ve Ubuntu", "Dağıtım, hizmet adı ve son başarılı çalışma zamanını kaydet. Hizmetin kaynak sınırlarını ve yedek kapsamını belgeyle karşılaştır.", "Kaynak kullanımını aynı yükte yeniden ölç. Ayrı bir test dizinindeki geri yükleme örneğini kaynakla karşılaştır."],
+    "en": ["Linux and Ubuntu", "Identify the distribution, service and last working run. Compare resource limits and backup coverage with the deployment notes.", "Measure resource use under the same load. Compare a restore sample in an isolated test directory with its source."],
+    "guides": ["unit-memory","backup-compare"]
+  },
+  "ci": {
+    "tr": ["Sürekli entegrasyon", "Başarı koşulunu tekrarlanabilir bir örnekle göster. Değişen dosyaların etkilediği en küçük test grubunu seç.", "Test listesinin boş olmadığını doğrula. Temiz ve önbellekli koşularda aynı sonucun alındığını kontrol et."],
+    "en": ["Continuous integration", "Define a repeatable acceptance example. Choose the smallest set of tests affected by the files in scope.", "Verify that tests are actually collected. Compare results with a cold and a warm cache."],
+    "guides": ["pytest-discovery","actions-cache"]
+  }
+}

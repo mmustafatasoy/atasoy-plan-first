@@ -1,0 +1,888 @@
+{
+  "dns": [
+    "dns yanıtı",
+    "dns cevap vermiyor",
+    "domain çözülmüyor",
+    "alan adı açılmıyor",
+    "domain açılmıyor",
+    "ip works domain fails",
+    "dns lookup failed",
+    "alan adları açılmıyor",
+    "alan adını bulamıyor",
+    "ad çözümlemesi başarısız",
+    "hostname çözümlenemedi",
+    "resolve hostnames",
+    "resolve hostname",
+    "resolve domain names",
+    "name lookup fails",
+    "cannot resolve host",
+    "site ip açılıyor",
+    "alan adları çözülmüyor",
+    "dns yanıt vermiyor",
+    "dns isim çözülemiyor",
+    "site ip giriliyor",
+    "alan adı ip",
+    "alan adı çalışmıyor"
+  ],
+  "inodes": [
+    "inode sayısı",
+    "inode tükendi",
+    "inode kalmamış",
+    "inode kullanım oranı",
+    "free inodes",
+    "inode limit",
+    "boş yer dosya oluşturamıyorum",
+    "boş alan dosya açamıyorum",
+    "yer var dosya oluşturamıyor",
+    "cannot create files with space left",
+    "free space cannot create files",
+    "inode usage",
+    "yeterli alan var dosya oluşturamıyorum"
+  ],
+  "thermal-readings": [
+    "işlemci kaç derece",
+    "işlemcim ısınıyor",
+    "cpu derece",
+    "işlemcim dereceyi",
+    "cpu dereceyi",
+    "sıcaklık ölçümü",
+    "cpu overheating",
+    "processor too hot",
+    "işlemci çok sıcak",
+    "bilgisayar ısındı",
+    "işlemci ısınıyor"
+  ],
+  "docker-port": [
+    "port eşlemesi",
+    "port eşlemesini",
+    "docker portu",
+    "container port forwarding",
+    "published container port",
+    "docker dışarıdan açılmıyor",
+    "docker port eşleme"
+  ],
+  "godot-audio": [
+    "godot ses çıkmıyor",
+    "godot ses kanalı",
+    "godot ses kanalına",
+    "godot muted",
+    "godot audio missing",
+    "godot müzik yok",
+    "godot ses çalışmıyor"
+  ],
+  "backup-compare": [
+    "yedeği karşılaştır",
+    "yedek karşılaştırma",
+    "yedeğin orijinaliyle",
+    "dosyalar birebir",
+    "identical files",
+    "verify backup contents"
+  ],
+  "thread-count": [
+    "kaç iş parçacığı",
+    "thread sayısı",
+    "thread sayısını",
+    "iş parçacıklarını say",
+    "how many threads"
+  ],
+  "android-rotation": [
+    "ekranı yatay çevirince",
+    "android form sıfırlanıyor",
+    "ekran dönünce kayboluyor",
+    "ekran döndüğünde sıfırlanıyor",
+    "rotate screen loses state",
+    "android yatay çevirince",
+    "telefonu yatay çevirince",
+    "ekran dönüşü form",
+    "form lost rotation",
+    "orientation change lost state",
+    "android screen rotation",
+    "ekranı çevirince form",
+    "döndürünce veri gidiyor",
+    "form siliniyor android",
+    "android yatay form",
+    "android döndürünce",
+    "android ekranı çevirince"
+  ],
+  "sql-join": [
+    "join satırlar çoğalıyor",
+    "join kayıtlar çoğalıyor",
+    "join mükerrer satırlar",
+    "join duplicates rows",
+    "duplicate rows after join",
+    "left join drops rows",
+    "left join loses rows"
+  ],
+  "android-anr": [
+    "android uygulama yanıt vermiyor",
+    "android donuyor",
+    "android app freezes",
+    "android yanıt vermiyor",
+    "uygulama donuyor android",
+    "android uygulama yanıt",
+    "uygulama cevap vermiyor"
+  ],
+  "android-launch": [
+    "android açılış gecikmesi",
+    "slow app launch android"
+  ],
+  "godot-frame": [
+    "godot performans düşüyor",
+    "godot kare atlıyor",
+    "godot stutter",
+    "godot takılma",
+    "godot kare hızı düşüyor",
+    "godot tek kare",
+    "godot anlık takılma",
+    "godot kare takılıp",
+    "godot sahnede kasıyor",
+    "godot performans ölçümü"
+  ],
+  "web-viewport": [
+    "site mobilde küçük",
+    "telefon ekranında site küçücük",
+    "mobile site tiny"
+  ],
+  "web-flex": [
+    "flex taşma",
+    "flex item overflow"
+  ],
+  "a11y-focus": [
+    "odak halkası görünmüyor",
+    "tab tuşu odak",
+    "focus ring missing"
+  ],
+  "godot-ui": [
+    "godot hud",
+    "godot layout",
+    "godot ekran oranı",
+    "godot arayüz ekran",
+    "godot düğme konum"
+  ],
+  "godot-nav": [
+    "godot navigation",
+    "godot gezinme",
+    "npc takılıyor",
+    "godot yol bulamıyor",
+    "godot karakter yürümüyor"
+  ],
+  "npm-lock": [
+    "npm package files out of sync",
+    "npm ci lockfile",
+    "npm ci package lock"
+  ],
+  "disk-space": [
+    "filesystem full",
+    "filesystem is full",
+    "partition full",
+    "file system full",
+    "disk is full",
+    "running out of space",
+    "diskte boş alan kalmadı",
+    "yer kalmadı",
+    "disk boş yer",
+    "diskim doldu",
+    "depolama doldu",
+    "yer kalmamış",
+    "disk alanı az",
+    "disk doluluk oranı"
+  ],
+  "git-detached": [
+    "not on a branch",
+    "not on any branch",
+    "git detached",
+    "detached at",
+    "git eski commit",
+    "git dalda değilim",
+    "git branch checkout",
+    "git branch after checkout",
+    "git checkout detached",
+    "checkout commit daldan",
+    "git dalda değil",
+    "git yanlış dal",
+    "git dal yok"
+  ],
+  "web-box": [
+    "sağa taşıyor",
+    "sayfa yana kayıyor",
+    "yatay taşma",
+    "mobilde sağa kayıyor",
+    "horizontal overflow",
+    "overflowing card width",
+    "page scrolls sideways",
+    "sayfa sağa taşıyor",
+    "yatay kaydırma",
+    "mobilde taşıyor",
+    "telefon sayfa sağa taşıyor"
+  ],
+  "web-layers": [
+    "z index",
+    "z-index sorunu",
+    "z-index ineffective",
+    "dropdown underneath",
+    "dropdown hidden behind",
+    "menü altta kalıyor",
+    "açılır menü arkada",
+    "menü aşağıda kalıyor",
+    "üst üste katman",
+    "açılır liste arkada",
+    "menü görünmüyor z index"
+  ],
+  "godot-no-collision": [
+    "godot duvara geçiyor",
+    "godot içinden geçiyor",
+    "duvarın içinden",
+    "çarpışma maskesi",
+    "collision layers",
+    "godot through walls",
+    "godot passes through",
+    "godot duvar geçiyor",
+    "karakter duvar içinden",
+    "godot karakter duvar"
+  ],
+  "godot-delta": [
+    "godot twice fast",
+    "godot hz fast",
+    "speed depends on fps",
+    "godot high refresh rate",
+    "godot faster higher fps",
+    "godot hızlanıyor",
+    "fps arttıkça hızlanıyor",
+    "godot yüksek fps hızlanıyor",
+    "godot hız değişiyor",
+    "godot kare hız",
+    "godot hızlı gidiyor"
+  ],
+  "git-ignore": [
+    "git görmüyor",
+    "ignored by git",
+    "untracked file not showing",
+    "git dosya görmüyor",
+    "git durum görünmüyor",
+    "git dosyamı görmüyor"
+  ],
+  "apk-minsdk": [
+    "android sürümü yetersiz",
+    "requires newer sdk",
+    "minimum android version",
+    "android eski cihaz kurulmadı",
+    "apk minimum sürüm"
+  ],
+  "godot-saves": [
+    "godot kayıt kayboluyor",
+    "godot kayıt silindi",
+    "godot save missing",
+    "godot save disappears",
+    "godot kayıt yüklenmiyor",
+    "godot ilerleme siliniyor",
+    "godot oyunu kaydetmiyor",
+    "godot kayıt dosyası",
+    "godot kayıt yok",
+    "godot ilerleme kayıp"
+  ],
+  "android-abi": [
+    "apk mimari uyumsuz",
+    "apk cpu incompatible",
+    "apk işlemci mimari",
+    "android abi uyuşmuyor"
+  ],
+  "web-grid": [
+    "grid overflow",
+    "grid sütun taşıyor",
+    "grid cuts off last column",
+    "grid taşma",
+    "grid son kolon"
+  ],
+  "web-sticky": [
+    "sticky header not sticking",
+    "position sticky bozuk",
+    "sticky menü",
+    "sticky sabit",
+    "sticky yukarıda",
+    "menü yapışmıyor",
+    "üst menü sabit",
+    "sticky sayfa kaydırma"
+  ],
+  "python-import": [
+    "python paketi bulamıyor",
+    "python kütüphane bulunamadı",
+    "cannot import module",
+    "python modül bulamıyor",
+    "python modül yok",
+    "python paket görmüyor",
+    "python modülü göremiyor"
+  ],
+  "systemd-service": [
+    "systemctl failed",
+    "ubuntu servis çalışmıyor",
+    "service not running",
+    "systemd failed unit",
+    "servis hata veriyor",
+    "systemd başlamıyor"
+  ],
+  "port-conflict": [
+    "portu kim kullanıyor",
+    "which process uses port",
+    "port is busy",
+    "port meşgul",
+    "portu kullanan uygulama",
+    "porta kim bağlı"
+  ],
+  "audio-output": [
+    "ses gelmiyor",
+    "speaker not working"
+  ],
+  "battery-state": [
+    "battery capacity",
+    "pil kapasitesi",
+    "batarya sağlığı",
+    "pil durumu",
+    "batarya ömrü",
+    "pil ömrü"
+  ],
+  "apt-lock": [
+    "apt kilidi",
+    "dpkg kilitlenmiş",
+    "apt lock held",
+    "güncelleme kilit",
+    "güncellemesi kilit",
+    "paket yöneticisi kilit",
+    "package update locked",
+    "ubuntu update lock",
+    "ubuntu paket kilit",
+    "güncelleme kilit bekliyor",
+    "apt kilit bekliyor",
+    "paket güncelleme kilidi",
+    "apt kilidi açılamıyor"
+  ],
+  "docker-disk": [
+    "docker storage full",
+    "docker alan kaplıyor",
+    "docker disk alanı",
+    "docker diskte ne kadar",
+    "docker ne kadar alan",
+    "docker disk alan",
+    "docker disk kaplıyor",
+    "docker disk kullanımı"
+  ],
+  "sqlite-health": [
+    "sqlite bozuk",
+    "database disk image malformed"
+  ],
+  "gradle-jdk": [
+    "gradle java version",
+    "gradle requires java",
+    "gradle java uyumsuzluğu",
+    "gradle java sürümü",
+    "gradle java uyumsuz",
+    "gradle java istiyor",
+    "gradle jdk istiyor",
+    "gradle java sürümü düşük"
+  ],
+  "android-insets": [
+    "android çentik",
+    "android gezinme çubuğu kapatıyor",
+    "navigation bar covers button"
+  ],
+  "godot-missing-input": [
+    "godot tuş çalışmıyor",
+    "godot input not working",
+    "godot yön tuşları"
+  ],
+  "git-conflict": [
+    "git conflicts",
+    "git dalları birleştirirken çakışma",
+    "git birleştirme hatası",
+    "git çatışma",
+    "git dallar çakıştı"
+  ],
+  "web-font": [
+    "font yüklenmiyor",
+    "webfont missing",
+    "web font not loading",
+    "yazı tipi yüklenmiyor",
+    "yazı karakteri görünmüyor"
+  ],
+  "package-owner": [
+    "hangi debian paketi",
+    "komut hangi pakette",
+    "hangi paket kurdu",
+    "paket dosya sahibi",
+    "paketinden geldiğini",
+    "komut paket sahibi",
+    "program kime ait",
+    "dosya hangi paketten"
+  ],
+  "actions-workflow": [
+    "github iş akışı",
+    "github actions iş akışı",
+    "github iş akışı görünmüyor",
+    "github actions sekmesi"
+  ],
+  "sqlite-query": [
+    "sqlite indeks tablo",
+    "sqlite tüm tabloyu",
+    "sqlite bütün tabloyu",
+    "sqlite neden tarıyor",
+    "sqlite indeks kullanmıyor",
+    "sqlite indeks yerine"
+  ],
+  "glibc-version": [
+    "glibc sürüm kurulu",
+    "glibc hangi sürüm",
+    "glibc bulunamadı",
+    "glibc sürüm",
+    "glibc kurulu"
+  ],
+  "terminal-size": [
+    "terminal columns",
+    "terminal resizing",
+    "terminal resize",
+    "uçbirim sütun",
+    "terminal sütunları",
+    "terminal genişlik"
+  ],
+  "android-usb": [
+    "adb cihaz görünmüyor",
+    "adb telefonu görmüyor",
+    "usb hata ayıklama cihaz"
+  ],
+  "unit-cpu-quota": [
+    "servis işlemci sınırı",
+    "sistem hizmeti işlemci kotası",
+    "systemd işlemci sınırı"
+  ],
+  "wifi": [
+    "wifi bağlanmıyor",
+    "wifi kopuyor",
+    "kablosuz kopuyor",
+    "kablosuz bağlantı yok"
+  ],
+  "a11y-image": [
+    "ekran okuyucu dosya adı",
+    "görseller için alternatif metin"
+  ],
+  "boot-time": [
+    "ubuntu geç açılıyor",
+    "bilgisayar açılışı uzun",
+    "açılış uzun sürüyor",
+    "geç açılan servis"
+  ],
+  "memory": [
+    "bellek az",
+    "bellek yetmiyor"
+  ],
+  "gcc-target": [
+    "gcc hangi mimari",
+    "gcc mimari derleme",
+    "gcc hangi hedef",
+    "hedef işlemci gcc"
+  ],
+  "mount-readonly": [
+    "sadece okunabilir",
+    "sadece okunur",
+    "disk yazamıyorum",
+    "disk salt okunur",
+    "değişiklik kaydedemiyorum disk"
+  ],
+  "sparse-size": [
+    "görünen gerçek boyut",
+    "disk boyut kaplıyor",
+    "sanal disk boyutu",
+    "gerçek boyut dosya",
+    "görünen boyut disk"
+  ],
+  "command-path": [
+    "bash nereden",
+    "program eskisi",
+    "hangi komut çalışıyor",
+    "komut nereden",
+    "terminal eskisi",
+    "komutun yolu",
+    "komut var bulunamadı"
+  ],
+  "cpu-affinity": [
+    "işlemci sabitleme",
+    "yalnızca çekirdek",
+    "izin verilmiş çekirdek",
+    "çekirdekte çalışıyor",
+    "çekirdek işlem çalışıyor"
+  ],
+  "hidden-glob": [
+    "nokta başlayan",
+    "başında nokta",
+    "gizli dosyalar",
+    "gizli dosya görünmüyor",
+    "yıldızla listeledim",
+    "noktalı dosya"
+  ],
+  "backup-tree": [
+    "yedek klasör karşılaştırma",
+    "yedek klasör eksik",
+    "yedek geri klasör",
+    "yedek dizin karşılaştır",
+    "yedek alt klasör boş",
+    "yedek aslıyla"
+  ],
+  "java-main": [
+    "jar sınıf",
+    "java jar hangi",
+    "jar başlangıç",
+    "jar hangi sınıf",
+    "jar bulamıyor",
+    "java jar başlangıç"
+  ],
+  "git-sparse": [
+    "git sadece klasör",
+    "git klasör çekince",
+    "git belli klasör",
+    "github klasör eksik",
+    "git eksik dizin",
+    "git tek klasör"
+  ],
+  "git-tag": [
+    "git etiket",
+    "sürüm etiket",
+    "etiket hangi commit",
+    "git sürüm etiket"
+  ],
+  "python-extras": [
+    "python ek kurulum",
+    "python ek özellik",
+    "python ek destek",
+    "python ekstra bağımlılık",
+    "ek paket python",
+    "python isteğe bağlı paket"
+  ],
+  "actions-revision": [
+    "github hangi commit",
+    "github eski kod",
+    "github commit derlenmiş",
+    "git hangi sürüm derlendi",
+    "ci eski kod",
+    "ci yanlış sürüm"
+  ],
+  "pip-check": [
+    "pip sürüm kabul",
+    "pip bağımlılıklar",
+    "pip sürüm sorun",
+    "pip kütüphane sürüm",
+    "pip paket çakışması",
+    "pip yükselttim"
+  ],
+  "godot-resource": [
+    "godot apk resim",
+    "godot apk eksik",
+    "godot sahne apk",
+    "godot apk dosya",
+    "godot oyunda resim",
+    "godot paketlenmiyor"
+  ],
+  "web-container": [
+    "kart alan",
+    "kart genişlik",
+    "kart sütun",
+    "kart kapsayıcı",
+    "kart dar",
+    "kart kendi boyut"
+  ],
+  "git-reflog": [
+    "git geri alma",
+    "commit kayboldu"
+  ],
+  "git-stash": [
+    "git saklanan değişiklik",
+    "git değişiklik sakla"
+  ],
+  "apk-downgrade": [
+    "apk eski sürüm",
+    "apk düşük sürüm",
+    "android güncelleme eski sürüm",
+    "android eski sürüm sayıyor"
+  ],
+  "godot-pause": [
+    "godot oyun durunca",
+    "godot duraklatma",
+    "godot menü donuyor"
+  ],
+  "godot-click": [
+    "godot tıklama",
+    "godot buton basılmıyor",
+    "godot tıklanmıyor",
+    "godot dokunma çalışmıyor"
+  ],
+  "python-venv": [
+    "python farklı ortam",
+    "python yanlış sürüm"
+  ],
+  "node-engine": [
+    "node sürüm uyumsuz",
+    "node sürüm istiyor",
+    "node sürümü desteklenmiyor",
+    "node versiyonu desteklenmiyor",
+    "npm node sürüm",
+    "node uyumsuzluğu"
+  ],
+  "swap": [
+    "takas bellek",
+    "swap kullanılıyor"
+  ],
+  "locale-missing": [
+    "türkçe karakter bozuk terminal",
+    "türkçe locale"
+  ],
+  "os-version": [
+    "ubuntu sürüm nasıl öğrenirim",
+    "ubuntu kaçıncı sürüm"
+  ],
+  "vm-detection": [
+    "kvm",
+    "konteyner mi",
+    "sanal sunucu türü",
+    "virtualization"
+  ],
+  "default-route": [
+    "ağ geçidi",
+    "ağ geçidini",
+    "iki ağ kartı",
+    "varsayılan yol",
+    "internet çıkış yolu"
+  ],
+  "user-quota": [
+    "kota dolu",
+    "kullanıcı kota",
+    "kota sınırı",
+    "hesap kotası"
+  ],
+  "node-syntax": [
+    "js parantez",
+    "js parantezi",
+    "js sözdizimi",
+    "node js eksik",
+    "node parantez"
+  ],
+  "ci-executable": [
+    "github actions izin",
+    "çalıştırma biti",
+    "git çalıştırma izni",
+    "ci betik izin",
+    "github izin yok"
+  ],
+  "unit-memory": [
+    "systemd ram",
+    "systemd bellek sınırı",
+    "hizmet bellek sınırı",
+    "systemd servis ram",
+    "servis ram sınırı"
+  ],
+  "cpu-frequency": [
+    "işlemci ghz",
+    "cpu ghz",
+    "düşük ghz",
+    "cpu frekansı",
+    "güç tasarrufu işlemci"
+  ],
+  "fifo-file": [
+    "fifo",
+    "adlandırılmış boru",
+    "fifo cat",
+    "fifo dosya",
+    "boru okuma"
+  ],
+  "dpkg-multiarch": [
+    "dpkg mimarileri",
+    "i386 deb",
+    "dpkg yabancı mimari",
+    "i386 kuramıyorum",
+    "multiarch"
+  ],
+  "resource-pressure": [
+    "işlemci bellek disk",
+    "cpu ram disk",
+    "disk bekleme süresi",
+    "bellek baskısı",
+    "bellek sıkışması"
+  ],
+  "memory-hotplug": [
+    "ram ekledim",
+    "bellek ekledim",
+    "ram algılanmadı",
+    "linux yeni ram",
+    "ram artırdım"
+  ],
+  "python-requires": [
+    "python en az sürüm",
+    "python hangi sürüm",
+    "python sürüm istiyor",
+    "python minimum sürüm",
+    "python sürüm gerekiyor"
+  ],
+  "sqlite-columns": [
+    "sqlite hesaplanan",
+    "sqlite hesaplanan alan",
+    "sqlite görünmeyen sütun",
+    "sqlite sütun listesi"
+  ],
+  "rust-borrow": [
+    "rust ödünç",
+    "rust liste erişim",
+    "ödünç aldın",
+    "rust değiştirilebilir referans",
+    "rust erişim"
+  ],
+  "godot-jump": [
+    "godot zıplama",
+    "zemin algısı",
+    "zemin algısını",
+    "godot karakter zıplama",
+    "godot zıplama tuşu",
+    "godot yerde"
+  ],
+  "adjacent-duplicates": [
+    "uniq",
+    "uniq tekrar",
+    "tekrar eden satır",
+    "uniq tekrarları"
+  ],
+  "ts-paths": [
+    "typescript importlar",
+    "typescript node modül",
+    "typescript node bulunamadı",
+    "typescript yolları"
+  ],
+  "a11y-live": [
+    "okuyucu haber vermiyor",
+    "ekran okuyucu güncelleme",
+    "ekran okuyucu sayı",
+    "canlı bildirim",
+    "ekran okuyucu değişiklik"
+  ],
+  "web-cascade": [
+    "css çizilmiş",
+    "css kural",
+    "css rengi",
+    "css hangi kural",
+    "css üstü çizili"
+  ],
+  "godot-jitter": [
+    "godot ışınlayınca",
+    "godot eski konumdan",
+    "godot ışınlanınca",
+    "godot kayıp geliyor"
+  ],
+  "godot-area": [
+    "area2d",
+    "godot area2d",
+    "area2d sinyal",
+    "godot area2d sinyal",
+    "alan sinyali"
+  ],
+  "broken-symlink": [
+    "bozuk bağlantı",
+    "kırık sembolik bağ",
+    "hedef dosya kayıp"
+  ],
+  "file-limit": [
+    "çok fazla dosya açık",
+    "dosya açma sınırı",
+    "dosya tanıtıcı sınırı"
+  ],
+  "io-latency": [
+    "disk gecikme",
+    "disk çok yavaş",
+    "disk bekliyor"
+  ],
+  "kernel-module": [
+    "sürücü modülü",
+    "modül yüklenmemiş"
+  ],
+  "service-startup": [
+    "açılışta başlamıyor",
+    "servis açılışta çalışmıyor"
+  ],
+  "ethernet-speed": [
+    "ethernet düşük hız",
+    "kablolu hız",
+    "ethernet bağlantı hızı"
+  ],
+  "docker-state": [
+    "docker durmuş",
+    "konteyner kapandı",
+    "docker kapanıyor"
+  ],
+  "git-shallow": [
+    "git geçmiş eksik",
+    "git az commit",
+    "git eski kayıtlar yok"
+  ],
+  "git-root": [
+    "git hangi dizin",
+    "git kök klasör",
+    "git dizini"
+  ],
+  "python-wheel": [
+    "python wheel kurulmuyor",
+    "pip wheel platform",
+    "pip uygun wheel"
+  ],
+  "godot-camera": [
+    "godot kamera takip",
+    "godot kamera hareket etmiyor"
+  ],
+  "godot-signals": [
+    "godot iki kere",
+    "godot çift sinyal",
+    "sinyal iki kez"
+  ],
+  "web-label": [
+    "etiket giriş",
+    "form etiket"
+  ],
+  "android-dark": [
+    "gece modu",
+    "koyu tema"
+  ],
+  "android-locale": [
+    "android dil değişmiyor"
+  ],
+  "gradle-wrapper": [
+    "gradle sürümü farklı",
+    "gradle wrapper çalışmıyor"
+  ],
+  "pip-resolve": [
+    "pip paket çözülemiyor"
+  ],
+  "pytest-discovery": [
+    "pytest testleri bulmuyor",
+    "pytest test yok",
+    "pytest sıfır test"
+  ],
+  "node-exports": [
+    "node paket dışa aktarma"
+  ],
+  "file-times": [
+    "dosya tarihleri",
+    "son düzenleme zamanı",
+    "oluşturulma tarihi"
+  ],
+  "calendar-schedule": [
+    "systemd takvim",
+    "zamanlayıcı ne zaman"
+  ],
+  "web-vh": [
+    "mobil yükseklik",
+    "telefon tarayıcı çubuğu",
+    "tam ekran yükseklik"
+  ],
+  "uptime-since": [
+    "sistem kaç saattir"
+  ],
+  "a11y-dialog": [
+    "diyalog klavye",
+    "pencere odak"
+  ],
+  "git-staged": [
+    "git değişiklikler görünmüyor",
+    "git eklenen değişiklikler"
+  ]
+}

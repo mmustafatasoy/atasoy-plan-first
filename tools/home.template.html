@@ -1,0 +1,114 @@
+<!doctype html><html lang="tr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atasoy Plan First · 0.5.0</title>
+<meta name="description" content="Research before coding. 1,000 bilingual diagnostic guides, local context search, optional MCP and reproducible token trials.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; frame-src 'self' about:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f8f1;color:#183b31;font:16px/1.45 system-ui,-apple-system,sans-serif}
+.main,header,footer{width:min(92%,1150px);margin:auto}header,nav,footer,.row,.links,.brand,.toolbar,.copyline{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer,.row,.toolbar,.copyline{justify-content:space-between}
+header{padding:21px 0;border-bottom:1px solid #d2dbcd}.brand{font-size:1.23rem;letter-spacing:-.045em;font-weight:800;gap:9px}.brand svg{width:38px;height:38px}
+a,button{color:inherit;text-decoration:none;font:650 .93rem/1.33 system-ui;cursor:pointer;border:0;background:transparent}
+button{border:1px solid #becfc2;min-height:45px;padding:11px 17px;border-radius:12px;background:#fff}button:hover,a:hover{color:#0f7749}
+nav{gap:27px}nav a:hover{text-decoration:underline;text-underline-offset:6px}button:focus-visible,a:focus-visible{outline:3px solid #cb632b;outline-offset:3px}
+.hero{padding:68px 0 56px;display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:5%}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(3.6rem,6.1vw,5.5rem);line-height:1;letter-spacing:-.076em;margin:16px 0 21px;font-weight:740}h1 em{font-family:Georgia,serif;color:#267251;font-weight:500}
+.lead{font-size:clamp(1rem,1.6vw,1.18rem);line-height:1.55;max-width:45ch;color:#455b4d}.eyebrow,.mono{font:600 .77rem/1.4 ui-monospace,monospace;letter-spacing:.055em}
+.eyebrow{color:#37674c}.links{margin-top:26px}.links button{padding:15px 20px}.go,#close{color:#fff;background:#164e39;border-color:#164e39}.go:hover,#close:hover{background:#236746;color:white}
+.poster{position:relative;isolation:isolate;overflow:hidden;color:#f9f9eb;border-radius:26px;background:#153e32;box-shadow:0 13px 26px #274d3613;padding:28px}
+.poster:before{position:absolute;content:"";inset:0;z-index:-1;background:radial-gradient(#ffffff24 1px,transparent 1px);background-size:15px 15px;mask-image:linear-gradient(210deg,#000,transparent 70%)}
+.pill{display:inline-block;background:#d4f795;color:#143d31;padding:6px 10px;border-radius:40px;font-weight:730;font-size:.76rem}.poster .mono{color:#ccdecb}
+.query{font-size:1.23rem;letter-spacing:-.03em;margin:21px 0 15px;font-weight:620}
+.terminal{background:#102f27;color:#fcfae0;padding:17px 19px;border:1px solid #426a54;border-radius:13px;font:500 clamp(.88rem,1.37vw,1rem)/1.75 ui-monospace,monospace}
+.terminal .prompt{color:#d6fe95}.trace{border-left:2px solid #6e9362;padding:3px 0 3px 14px;color:#e3eed8;margin:17px 0 20px;font-size:.94rem}
+.poster button{background:#d9fa99;color:#173a2c;border:0;width:100%;text-align:left;display:flex;justify-content:space-between}.poster button:hover{background:#f1ffc9}
+.cloth{padding:20px 0;border-block:1px solid #d2dbcd;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.cloth div{padding:2px 8%;border-right:1px solid #dde1d6}.cloth div:first-child{padding-left:0}.cloth div:last-child{border:0}
+.cloth b{font-size:clamp(1.45rem,3.4vw,2.4rem);font-weight:680;letter-spacing:-.06em}.cloth span{display:block;font-size:.9rem;color:#55695d}
+section{padding:42px 0 0}.section-h{font-size:clamp(1.75rem,3.6vw,2.85rem);letter-spacing:-.055em;line-height:1.15}.note{margin:9px 0 22px;max-width:77ch;line-height:1.55;color:#43594f}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}article{padding:20px;border-radius:19px;border:1px solid #d7e0d3;background:white;display:flex;flex-direction:column}article p{color:#536354;line-height:1.5;font-size:.95rem;margin:9px 0 20px}article button{margin-top:auto}
+.art{height:142px;border-radius:12px;position:relative;overflow:hidden;display:grid;place-items:center}.art svg{width:100%;height:100%}.art b{font:italic 650 4rem/1 Georgia;color:#fffce9;letter-spacing:-.07em;transform:rotate(-8deg)}
+.sea{background:radial-gradient(circle at 75% 28%,#ffeac0 0 32px,transparent 33px),linear-gradient(10deg,#235944 0 30%,#879a69 30.2% 45%,#e76c47 45.2%)}
+.fruit{background:linear-gradient(#b3dfc8,#f4e8ac)}.space{background:radial-gradient(ellipse at 35% 75%,#254f41, #0d2b2c)}h3{margin-top:18px;font-size:1.35rem;letter-spacing:-.04em;line-height:1.26}
+.bench{background:#e6eed9;border-radius:21px;padding:27px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.bench .note{margin-bottom:14px}
+.bar{background:#ccd6c0;border-radius:6px;overflow:hidden;height:18px;margin:7px 0 17px}.bar div{background:#235b44;height:100%;border-radius:6px}.bar .b{background:#b95128;width:20.282%}
+.copyline{background:white;border:1px solid #d6dfd1;border-radius:14px;padding:11px 13px;margin-top:10px;flex-wrap:nowrap}code{font:500 .93rem/1.5 ui-monospace,monospace;overflow-wrap:anywhere}
+#status{min-height:1.5rem;font-size:.88rem;margin-top:6px}footer{margin-top:30px;padding:25px 0 35px;border-top:1px solid #d2dbcd;font-size:.9rem;color:#436050}
+#preview{position:fixed;inset:0;display:flex;flex-direction:column;background:#f7f8f1;z-index:10}.toolbar{padding:10px 4%;border-bottom:1px solid #cadaac}.toolbar strong{font-size:1rem;letter-spacing:-.025em}iframe{width:100%;flex:1;min-height:0;border:none}body.open{overflow:hidden}[hidden]{display:none!important}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:27px;padding:35px 0}h1{font-size:clamp(3.5rem,10vw,5.5rem)}nav a{display:none}.cards,.bench{grid-template-columns:1fr}.bench{gap:20px}.art{height:160px}.poster{padding:22px}.cloth{grid-template-columns:1fr 1fr;row-gap:16px}.cloth div:nth-child(odd){padding-left:0}.cloth div:nth-child(even){border:none}.cloth span{font-size:.82rem}}
+@media(max-width:455px){header{padding:14px 0}.brand{font-size:1.06rem}.brand svg{width:32px}.links{gap:8px}.links button{font-size:.84rem;padding:13px}.hero{padding-top:30px}.bench,article{padding:17px}.copyline code{font-size:.8rem}.copyline button{font-size:.83rem;padding:9px}h1{font-size:clamp(2.7rem,12.1vw,3.55rem)}.toolbar{flex-wrap:nowrap}.terminal{padding:12px}.poster{padding:17px}.cloth b{font-size:1.65rem}}
+</style></head>
+<body>
+<div id="base"><header><div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#174d3e"/><path d="M8 25 17 9h6l-9 16zm11 0 5-9 5 9z" fill="#d4f68c"/></svg>Atasoy Plan First</div>
+<nav><a href="#measure" data-en="Benchmark">Ölçüm</a><a href="#examples" data-en="Templates">Şablonlar</a><a href="#install" data-en="Quick start">Kurulum</a><button id="lang">EN</button></nav></header>
+<main class="main"><div class="hero"><div><div class="eyebrow" data-en="v0.5.0  /  OPEN SOURCE  /  MIT">v0.5.0  /  AÇIK KAYNAK  /  MIT</div>
+<h1><span data-en="First, check.">Önce incele.</span><br><em data-en="Then code.">Sonra kodla.</em></h1>
+<p class="lead" data-en="Give your coding assistant one useful check and the lines that matter. Search 1,000 bilingual guides on your device.">Kod asistanına önce bir kontrol adımı ve ilgili satırları ver. Türkçe ve İngilizce 1.000 rehberde cihazından ara.</p>
+<div class="links"><button class="go" data-open="guide" data-en="Explore guides">Rehberleri aç</button><button data-open="tokens" data-en="See token trials">Token ölçümünü gör</button></div></div>
+<div class="poster"><div class="row"><span class="mono">ENOSPC / 01</span><span class="pill" data-en="Example">Örnek</span></div>
+<div class="query" data-en="Free space, but I can’t save a file.">Yer var ama dosya kaydedemiyorum.</div>
+<div class="terminal"><div><span class="prompt">$</span> df -h .</div><div><span data-en="Available">Boş alan</span> &nbsp; 8.0G</div>
+<div><span class="prompt">$</span> df -i .</div><div><span data-en="Free inodes">Boş inode</span> &nbsp; 0</div></div>
+<div class="trace" data-en="Check the inode limit on the target filesystem before removing large files.">Büyük dosyaları silmeden önce hedef dosya sistemindeki inode sınırını kontrol et.</div>
+<button data-open="guide" data-case="yes"><span data-en="Try four different readings">Dört ölçüm durumunu karşılaştır</span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20"><path fill="none" stroke="currentColor" stroke-width="2" d="M4 16 16 4M4 4h12v12"/></svg></button></div></div>
+<div class="cloth"><div><b>1 000</b><span data-en="Bilingual guides">İki dilli rehber</span></div><div><b>8</b><span data-en="Topic packs">Konu paketi</span></div><div><b>13</b><span data-en="Offline policy checks">Yerel ayar kontrolü</span></div><div><b>3</b><span data-en="Starter projects">Başlangıç şablonu</span></div></div>
+<section id="lookup"><h2 class="section-h" data-en="Try a problem in Turkish">Türkçe bir soruyla dene</h2>
+<p class="note" data-en="In an internal sample of 50 Turkish questions, the target guide appeared in the first three results 34 times, up from 27. The first result was correct 27 times, up from 26.">50 soruluk iç denemede doğru rehber 0.4.0 sürümünde 27 kez, 0.5.0 sürümünde 34 kez ilk üçte çıktı. İlk sırada doğru sonuç sayısı 26’dan 27’ye yükseldi.</p>
+<div class="links"><button data-open="guide" data-search="ubuntu güncelleme kilit bekliyor">Ubuntu güncelleme kilit bekliyor</button><button data-open="guide" data-search="Gradle JDK hatası">Gradle JDK hatası</button><button data-open="guide" data-search="DNS çalışmıyor">DNS çalışmıyor</button></div></section>
+<section id="measure"><div class="bench"><div><h2 class="section-h" data-en="What did it save?">Ne kadar azaldı?</h2>
+<p class="note" data-en="12 single-line lookups with local Qwen2.5-Coder 0.5B. Both methods answered 9 correctly. On four short-file questions, usage rose from 915 to 1,007 tokens.">Yerel Qwen2.5-Coder 0.5B ile 12 tek satırlık bilgi sorusu. İki yöntemde de 9 doğru cevap alındı. Dört kısa dosya sorusunda toplam tüketim 915’ten 1.007 tokena çıktı.</p>
+<button data-open="tokens" data-en="Inspect the experiment">Deneyi incele</button></div>
+<div><div class="row"><span data-en="Full file">Tam dosya</span><b>14 392</b></div><div class="bar"><div></div></div>
+<div class="row"><span data-en="Matching lines + rules">İlgili satırlar + kurallar</span><b>2 919</b></div><div class="bar"><div class="b"></div></div>
+<span class="mono" data-en="79.72% FEWER TOKENS IN THIS TRIAL">BU DENEYDE %79,72 DAHA AZ TOKEN</span></div></div></section>
+<section id="examples"><h2 class="section-h" data-en="Start with a working example">Çalışan bir örnekle başla</h2>
+<p class="note" data-en="Try a sample here, then create a new project from the command line.">Örneği burada dene. Ardından komut satırından kendi proje klasörünü oluştur.</p>
+<div class="cards">
+<article><div class="art sea"><b>kıyı</b></div><h3 data-en="Studio portfolio">Stüdyo portföyü</h3><p data-en="A responsive HTML page with bilingual copy and project filters.">İki dilli metin ve proje filtreleriyle mobil uyumlu bir HTML sayfası.</p><button data-open="studio" data-en="Open portfolio">Portföyü aç</button></article>
+<article><div class="art fruit"><svg viewBox="0 0 270 140" aria-hidden="true"><ellipse cx="135" cy="140" rx="165" ry="42" fill="#86ad55"/><g fill="#d84524"><circle cx="117" cy="66" r="31"/><circle cx="152" cy="66" r="31"/></g><path d="M135 51q-7-16 2-34" fill="none" stroke="#734927" stroke-width="6"/><ellipse cx="155" cy="24" rx="20" ry="9" transform="rotate(-27 155 24)" fill="#3e7937"/><ellipse cx="104" cy="55" rx="6" ry="11" fill="#ffc888"/><path d="M73 99h124l-13 33H86z" fill="#c9812e"/><path d="M70 100h130" stroke="#76451d" stroke-width="10"/></svg></div>
+<h3 data-en="Apple Orchard">Elma Bahçesi</h3><p data-en="Catch apples with touch or arrow keys. Run directly in a browser.">Sepeti dokunarak ya da yön tuşlarıyla hareket ettir. Doğrudan tarayıcıda oyna.</p><button data-open="orchard" data-en="Play">Oyna</button></article>
+<article><div class="art space"><svg viewBox="0 0 270 140" aria-hidden="true"><g fill="none" stroke="#5d9581" stroke-width="2"><circle cx="135" cy="70" r="42"/><circle cx="135" cy="70" r="62"/></g><circle cx="135" cy="70" r="22" fill="#315849"/><circle cx="177" cy="70" r="7" fill="#9df9bb"/><path d="M85 22l9 9-9 9-9-9z" fill="#f8c962"/></svg></div>
+<h3 data-en="Orbit · Godot 4">Yörünge · Godot 4</h3><p data-en="Switch between two rings to catch gold. Includes source and a headless test.">İki yörünge arasında geçiş yaparak altınları topla. Kaynak dosyaları ve otomatik testi pakette.</p><button id="godot" data-en="Show setup ↓">Kurulumu göster ↓</button></article>
+</div></section>
+<section id="install"><h2 class="section-h" data-en="Run locally">Yerelde çalıştır</h2><p class="note" data-en="In the extracted project root, run with Python 3.10+. The core requires no API key. Open the orbit folder in Godot 4. The last command checks sample HTTPS settings offline.">Arşivden çıkan proje klasöründe Python 3.10 veya üstüyle başla. Temel araç API anahtarı istemez. orbit klasöründeki projeyi Godot 4 ile aç. Son komut, örnek HTTPS ayarlarını siteye bağlanmadan inceler.</p>
+<p class="note"><a href="https://github.com/mmustafatasoy/atasoy-plan-first/archive/refs/heads/main.zip" data-en="↓ Download source ZIP">↓ Kaynak kodunu ZIP olarak indir</a> · <a href="https://github.com/mmustafatasoy/atasoy-plan-first" data-en="View on GitHub ↗">GitHub’da aç ↗</a></p><div id="codes"></div><div id="status" role="status"></div></section></main>
+<footer><span>Atasoy Yazılım · MIT · v0.5.0</span><a href="https://github.com/mmustafatasoy/atasoy-plan-first" id="stars" data-en="Found this useful? A GitHub star helps others discover it.">İşine yaradıysa GitHub’da yıldız vererek projeyi destekleyebilirsin.</a></footer></div>
+<div id="preview" hidden><div class="toolbar"><button id="close" data-en="← Back">← Geri</button><strong id="title"></strong></div><iframe id="view" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" title="Atasoy Plan First"></iframe></div>
+<script>
+'use strict';
+const pages=__PAGES__;
+const by=id=>document.getElementById(id),labels=[...document.querySelectorAll('[data-en]')];
+for(const e of labels)e.dataset.tr=e.textContent;
+let tr=true,active=null;
+const t=(a,b)=>tr?a:b;
+function localize(){
+ document.documentElement.lang=t('tr','en');by('lang').textContent=t('EN','TR');
+ for(const e of labels)e.textContent=e.dataset[document.documentElement.lang];
+ by('codes').replaceChildren();by('status').textContent='';
+ for(const s of ['python3 -m planfirst plan "Ubuntu DNS" --lang '+t('tr','en'),'python3 -m planfirst template studio --out site','python3 -m planfirst template orchard --out orchard','python3 -m planfirst template godot --out orbit','python3 -m planfirst defense --owned-domain shop.example.com --settings examples/https-expanded.json --lang '+t('tr','en')]){
+  const row=document.createElement('div'),code=document.createElement('code'),btn=document.createElement('button');
+  row.className='copyline';code.textContent=s;btn.textContent=t('Kopyala','Copy');
+  btn.onclick=async()=>{try{await navigator.clipboard.writeText(s);by('status').textContent=t('Komut kopyalandı.','Command copied.')}catch{const r=document.createRange();r.selectNodeContents(code);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);by('status').textContent=t('Komutu seçtim. Cihazının kopyalama seçeneğini kullan.','Command selected. Copy using the device menu.')}};
+  row.append(code,btn);by('codes').append(row)
+ }
+}
+by('lang').onclick=()=>{tr=!tr;localize()};
+by('godot').onclick=()=>{by('codes').children[3].querySelector('button').focus();by('install').scrollIntoView()};
+function closePage(){
+ if(!active)return;by('view').srcdoc='';by('preview').hidden=true;by('base').inert=false;
+ document.body.classList.remove('open');active.focus({preventScroll:true});active=null
+}
+function openPage(button){
+ active=button;const key=button.dataset.open;
+ const esc="addEventListener('keydown',e=>{if(e.key==='Escape')parent.postMessage('planfirst-close','*')});";
+ const lookup=button.dataset.search?"document.getElementById('query').value="+JSON.stringify(button.dataset.search)+";document.getElementById('query').dispatchEvent(new Event('input'));":"";
+ const startup=esc+(tr?'':"document.getElementById('lang').click();")+(button.dataset.case?"document.getElementById('diagnosis').click();scenario=2;showCase();":"")+lookup;
+ by('title').textContent=button.innerText.trim();
+ by('view').srcdoc=pages[key].replace('</body>','<script>'+startup+'<\/script></body>');
+ by('base').inert=true;by('preview').hidden=false;document.body.classList.add('open');by('close').focus()
+}
+for(const btn of document.querySelectorAll('[data-open]'))btn.onclick=()=>openPage(btn);
+addEventListener('message',e=>{if(active&&e.source===by('view').contentWindow&&e.data==='planfirst-close')closePage()});
+by('close').onclick=closePage;addEventListener('keydown',e=>{if(e.key==='Escape')closePage()});
+if(location.hostname.endsWith('.github.io'))tr=navigator.language.startsWith('tr');
+localize();
+</script></body></html>

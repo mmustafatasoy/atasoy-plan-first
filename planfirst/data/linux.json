@@ -1,0 +1,1453 @@
+[
+  {
+    "id": "apt-lock",
+    "terms": [
+      "apt kilitli",
+      "apt kilidi",
+      "dpkg kilidi",
+      "apt lock",
+      "dpkg lock",
+      "lock-frontend",
+      "could not get lock",
+      "unable to acquire the dpkg frontend lock",
+      "apt locked",
+      "apt kilit hatası"
+    ],
+    "title_tr": "APT kilidi alınamıyor",
+    "title_en": "APT lock unavailable",
+    "check_tr": "Hata iletisindeki PID ile görünen işlemi karşılaştır. Yetki sınırlıysa boş çıktı kesin sonuç vermez. Kilit dosyasını silme.",
+    "check_en": "Compare the PID in the error with any visible holder. Limited permissions can hide processes. Leave lock files intact.",
+    "commands": [
+      "fuser /var/lib/dpkg/lock-frontend /var/lib/dpkg/lock"
+    ],
+    "verify_tr": "Paket işlemi bittiğinde kilidin serbest kaldığını kontrol et.",
+    "verify_en": "Confirm the lock is released after the package job finishes.",
+    "url": "https://wiki.debian.org/Teams/Dpkg/FAQ"
+  },
+  {
+    "id": "apt-candidate",
+    "terms": [
+      "apt-cache policy",
+      "paket bulunamadı",
+      "paket bulunamıyor",
+      "unable to locate package",
+      "has no installation candidate",
+      "apt paket yok",
+      "no installation candidate",
+      "aday sürüm yok"
+    ],
+    "title_tr": "APT paket adayı bulunamadı",
+    "title_en": "APT has no installation candidate",
+    "check_tr": "Aday sürümü ve kaynak önceliklerini karşılaştır. Yerel dizin eskiyse güncel depodan farklı olabilir.",
+    "check_en": "Compare the candidate and repository priorities. A stale local index may differ from the repository.",
+    "commands": [
+      "apt-cache policy PACKAGE"
+    ],
+    "verify_tr": "Beklenen kaynaktan uyumlu bir aday sürüm listelenmeli.",
+    "verify_en": "A compatible candidate from the expected source should appear.",
+    "url": "https://manpages.debian.org/trixie/apt/apt-cache.8.en.html"
+  },
+  {
+    "id": "dpkg-audit",
+    "terms": [
+      "dpkg --audit",
+      "dpkg was interrupted",
+      "yarım kalan kurulum",
+      "yarım kalmış paket",
+      "dpkg kesintiye",
+      "bozuk paketler",
+      "partially installed",
+      "half-configured",
+      "dpkg hatası"
+    ],
+    "title_tr": "Yarım kalan paket kurulumu",
+    "title_en": "Incomplete package installation",
+    "check_tr": "Raporlanan paketlerde bekleyen yapılandırmayı eksik dosya kayıtlarından ayır.",
+    "check_en": "Distinguish pending configuration from missing package metadata in the audit report.",
+    "commands": [
+      "dpkg --audit"
+    ],
+    "verify_tr": "Denetim başarıyla bitmeli ve aynı paket için sorun bildirmemeli.",
+    "verify_en": "The audit should finish successfully without reporting the same package.",
+    "url": "https://manpages.debian.org/trixie/dpkg/dpkg.1.en.html"
+  },
+  {
+    "id": "package-status",
+    "terms": [
+      "dpkg-query",
+      "paket kurulu mu",
+      "kurulu paket sürümü",
+      "installed package version",
+      "is package installed",
+      "paket sürümü nedir"
+    ],
+    "title_tr": "Kurulu paket durumunu doğrulama",
+    "title_en": "Confirm installed package state",
+    "check_tr": "Status ve Version alanlarına bak. Sadece yapılandırma dosyaları kaldığında paket çalışır durumda sayılmaz.",
+    "check_en": "Read Status and Version. Residual configuration files alone do not indicate an installed program.",
+    "commands": [
+      "dpkg-query -s PACKAGE"
+    ],
+    "verify_tr": "Durum installed olmalı ve sürüm uygulamanın gereksinimini karşılamalı.",
+    "verify_en": "The status should be installed and the version should meet the application requirement.",
+    "url": "https://manpages.debian.org/trixie/dpkg/dpkg-query.1.en.html"
+  },
+  {
+    "id": "dns",
+    "terms": [
+      "dns",
+      "dns çalışmıyor",
+      "dns çözümlenemiyor",
+      "isim çözümleme",
+      "alan adı çözülmüyor",
+      "ad çözümleme",
+      "isim çözümlenemiyor",
+      "temporary failure in name resolution",
+      "name or service not known",
+      "resolvectl",
+      "systemd-resolved",
+      "servfail",
+      "nxdomain",
+      "dns resolution"
+    ],
+    "title_tr": "DNS çözümleme hatası",
+    "title_en": "DNS resolution failure",
+    "check_tr": "systemd-resolved kullanılıyorsa etkin bağlantının DNS sunucusunu ve yönlendirme alanlarını denetle. Bu çıktı tek başına uzak sunucuyu doğrulamaz.",
+    "check_en": "On systemd-resolved hosts, inspect DNS servers and routing domains for the active link. This alone does not test upstream responses.",
+    "commands": [
+      "resolvectl status"
+    ],
+    "verify_tr": "Etkilenen uygulama aynı ağda beklenen alan adını doğru adrese çözebilmeli.",
+    "verify_en": "The affected application should resolve its intended name to the expected address on the same network.",
+    "url": "https://manpages.debian.org/trixie/systemd-resolved/resolvectl.1.en.html"
+  },
+  {
+    "id": "ip-address",
+    "terms": [
+      "ip adresi yok",
+      "ip alamıyor",
+      "ip alamıyorum",
+      "ip adresi alamıyor",
+      "dhcp",
+      "no ip address",
+      "ip address show",
+      "ip addr",
+      "ip a",
+      "ip adresim"
+    ],
+    "title_tr": "Ağ arayüzünde IP adresi yok",
+    "title_en": "Missing interface address",
+    "check_tr": "Beklenen arayüzde doğru ağ önekiyle bir adres var mı bak. Sadece yerel bağlantı adresi yönlendirilmiş erişimi kanıtlamaz.",
+    "check_en": "Look for an address with the expected prefix on the intended interface. A link-local address alone does not establish routed connectivity.",
+    "commands": [
+      "ip address show"
+    ],
+    "verify_tr": "Arayüz, gereken IP ailesinde beklenen alt ağdan adres almalı.",
+    "verify_en": "The intended interface should have an address on the expected subnet in the required IP family.",
+    "url": "https://manpages.debian.org/trixie/iproute2/ip-address.8.en.html"
+  },
+  {
+    "id": "default-route",
+    "terms": [
+      "network is unreachable",
+      "ağa ulaşılamıyor",
+      "no route to host",
+      "varsayılan ağ geçidi",
+      "default gateway",
+      "default route",
+      "ip route",
+      "internet yok",
+      "internete bağlanmıyor",
+      "internet çalışmıyor"
+    ],
+    "title_tr": "Varsayılan rota eksik veya yanlış",
+    "title_en": "Missing or unexpected default route",
+    "check_tr": "Uygulamanın IP ailesindeki çıkış arayüzünü ve metrikleri karşılaştır. Özel yönlendirme tabloları ayrıca değerlendirilir.",
+    "check_en": "Compare outgoing interfaces and metrics for the address family in use. Policy routing can involve other tables.",
+    "commands": [
+      "ip route show default",
+      "ip -6 route show default"
+    ],
+    "verify_tr": "Gereken ağ için seçilen geçit ve arayüz ağ tasarımıyla uyuşmalı.",
+    "verify_en": "The selected gateway and interface should match the design for that network.",
+    "url": "https://manpages.debian.org/trixie/iproute2/ip-route.8.en.html"
+  },
+  {
+    "id": "port-conflict",
+    "terms": [
+      "port kullanımda",
+      "port dolu",
+      "port çakışması",
+      "address already in use",
+      "eaddrinuse",
+      "bind failed",
+      "port already in use",
+      "port dinleniyor mu",
+      "port açık mı",
+      "portu kullanıyor",
+      "ss -lntu",
+      "port in use",
+      "port 80",
+      "port 443"
+    ],
+    "title_tr": "Yerel port çakışması",
+    "title_en": "Local port conflict",
+    "check_tr": "Yerel adres, port ve protokolü servis ayarıyla karşılaştır. Tüm arayüzlerde dinleyen soket aynı portu engelleyebilir.",
+    "check_en": "Compare local address, port and protocol with the service settings. A wildcard listener may conflict with a more specific bind.",
+    "commands": [
+      "ss -lntu"
+    ],
+    "verify_tr": "İstenen servis beklenen adrese bağlanmalı ve yeni bir port çakışması oluşmamalı.",
+    "verify_en": "The intended service should bind to its expected address without another conflict.",
+    "url": "https://manpages.debian.org/trixie/iproute2/ss.8.en.html"
+  },
+  {
+    "id": "wifi",
+    "terms": [
+      "wifi",
+      "wi-fi",
+      "kablosuz ağ",
+      "kablosuz bağlantı",
+      "wireless network",
+      "nmcli",
+      "networkmanager",
+      "wlan"
+    ],
+    "title_tr": "Kablosuz bağlantı kurulamıyor",
+    "title_en": "Wireless connection unavailable",
+    "check_tr": "NetworkManager kullanılıyorsa radyo durumunu ve aygıtın yönetilip yönetilmediğini kontrol et.",
+    "check_en": "On NetworkManager systems, check whether the radio is enabled and whether the device is managed.",
+    "commands": [
+      "nmcli radio wifi",
+      "nmcli -f DEVICE,TYPE,STATE device status"
+    ],
+    "verify_tr": "Kablosuz aygıt bağlı görünmeli ve beklenen ağdan adres almalı.",
+    "verify_en": "The wireless device should be connected and have an address on the intended network.",
+    "url": "https://manpages.debian.org/trixie/network-manager/nmcli.1.en.html"
+  },
+  {
+    "id": "systemd-service",
+    "terms": [
+      "systemd",
+      "systemctl",
+      "servis başlamıyor",
+      "servis çalışmıyor",
+      "servis açılmıyor",
+      "hizmet başlamıyor",
+      "service failed",
+      "failed to start",
+      "systemd service",
+      "service not running",
+      "unit failed",
+      "start request repeated too quickly",
+      "servis çöktü"
+    ],
+    "title_tr": "Systemd hizmeti başlamıyor",
+    "title_en": "Systemd service fails to start",
+    "check_tr": "LoadState ile birimin bulunup bulunmadığını, Result ile çalıştırma sonucunu ayır. Tek seferlik hizmetler başarıyla durabilir.",
+    "check_en": "Use LoadState to check discovery and Result to check execution. A successful oneshot service can become inactive.",
+    "commands": [
+      "systemctl show UNIT -p LoadState -p ActiveState -p SubState -p Result -p ExecMainStatus"
+    ],
+    "verify_tr": "Hizmet türüne uygun son durum ve başarılı çıkış beklenir.",
+    "verify_en": "Expect a successful result and the final state appropriate to the service type.",
+    "url": "https://manpages.debian.org/trixie/systemd/systemctl.1.en.html"
+  },
+  {
+    "id": "service-startup",
+    "terms": [
+      "servis açılışta başlamıyor",
+      "açılışta çalışmıyor",
+      "açılışta servis",
+      "boot service disabled",
+      "service not starting on boot",
+      "systemctl is-enabled",
+      "service disabled",
+      "service masked",
+      "unit is masked"
+    ],
+    "title_tr": "Hizmet açılışta devreye girmiyor",
+    "title_en": "Service missing at boot",
+    "check_tr": "Açılış ayarıyla anlık durumu ayrı değerlendir. Statik birim bağımlılıkla başlayabilir, maskelenmiş birim başlatılamaz.",
+    "check_en": "Separate enablement from current activity. Dependencies can start static units. Masking blocks activation.",
+    "commands": [
+      "systemctl is-enabled UNIT",
+      "systemctl is-active UNIT"
+    ],
+    "verify_tr": "Sonraki olağan açılışta hizmetin beklenen tetikleyiciyle çalıştığını doğrula.",
+    "verify_en": "At the next normal boot, confirm the expected trigger starts the service.",
+    "url": "https://manpages.debian.org/trixie/systemd/systemctl.1.en.html"
+  },
+  {
+    "id": "boot-time",
+    "terms": [
+      "açılış yavaş",
+      "yavaş açılıyor",
+      "geç açılıyor",
+      "slow boot",
+      "boot time",
+      "systemd-analyze",
+      "uzun açılış",
+      "açılış süresi",
+      "boot slow"
+    ],
+    "title_tr": "Yavaş sistem açılışı",
+    "title_en": "Slow system startup",
+    "check_tr": "Çekirdek ve kullanıcı alanı sürelerini ayır. Paralel çalışan birimlerin sürelerini toplama.",
+    "check_en": "Separate kernel and userspace time. Parallel unit durations cannot simply be added.",
+    "commands": [
+      "systemd-analyze time",
+      "systemd-analyze critical-chain"
+    ],
+    "verify_tr": "Benzer açılışlarda aynı hedefin hazır olma süresini karşılaştır.",
+    "verify_en": "Compare time to the same target across comparable boots.",
+    "url": "https://manpages.debian.org/trixie/systemd/systemd-analyze.1.en.html"
+  },
+  {
+    "id": "journal",
+    "terms": [
+      "journalctl",
+      "sistem günlükleri",
+      "journal kayıtları",
+      "hata günlükleri",
+      "boot logs",
+      "journal logs",
+      "system logs",
+      "önceki açılış",
+      "önceki boot",
+      "systemd günlükleri"
+    ],
+    "title_tr": "Açılış günlüklerinde hata arama",
+    "title_en": "Find boot errors in the system journal",
+    "check_tr": "BOOT yerine mevcut açılış için 0, listelenen önceki açılış için -1 kullan. İlk ilgili hatayı sonraki belirtilerden ayır. Paylaşmadan önce özel bilgileri temizle.",
+    "check_en": "Use 0 for the current boot or -1 for a retained previous boot. Separate the first relevant error from later symptoms. Redact private data before sharing.",
+    "commands": [
+      "journalctl --list-boots --no-pager -n 5",
+      "journalctl -b BOOT -p err -n 20 --no-pager"
+    ],
+    "verify_tr": "Aynı işlem tekrarlandığında ilgili hata aynı zaman aralığında görülmemeli.",
+    "verify_en": "Repeating the operation should produce no matching error in its time window.",
+    "url": "https://manpages.debian.org/trixie/systemd/journalctl.1.en.html"
+  },
+  {
+    "id": "journal-size",
+    "terms": [
+      "journalctl --disk-usage",
+      "journal disk usage",
+      "loglar çok yer kaplıyor",
+      "journal büyüyor",
+      "günlük boyutu",
+      "journal size",
+      "var log journal",
+      "journal disk dolu"
+    ],
+    "title_tr": "Sistem günlükleri çok yer kaplıyor",
+    "title_en": "Journal storage growth",
+    "check_tr": "Ölçüme etkin ve arşivlenmiş günlükler dahildir. Tüm disk kullanımını tek başına açıklamayabilir.",
+    "check_en": "The total includes live and archived journals. Other files may account for the remaining disk use.",
+    "commands": [
+      "journalctl --disk-usage"
+    ],
+    "verify_tr": "Aynı yük altında iki ölçüm arasındaki büyüme saklama bütçesine uymalı.",
+    "verify_en": "Growth between two readings under similar load should fit the retention budget.",
+    "url": "https://manpages.debian.org/trixie/systemd/journalctl.1.en.html"
+  },
+  {
+    "id": "systemd-timer",
+    "terms": [
+      "systemd timer",
+      "systemctl list-timers",
+      "zamanlayıcı çalışmıyor",
+      "timer missed",
+      "timer not firing",
+      "zamanlanmış servis",
+      "timer unit"
+    ],
+    "title_tr": "Zamanlayıcı beklenen saatte çalışmıyor",
+    "title_en": "Timer missed its schedule",
+    "check_tr": "Son ve sonraki tetikleme zamanlarını kontrol et. Zamanlayıcının tetiklenmesi hizmetin başarılı olduğunu kanıtlamaz.",
+    "check_en": "Check the last and next trigger times. A timer firing does not prove its service succeeded.",
+    "commands": [
+      "systemctl list-timers --all --no-pager TIMER",
+      "systemctl show SERVICE -p Result"
+    ],
+    "verify_tr": "Beklenen aralıkta tetikleme ve ilgili hizmette başarı sonucu görülmeli.",
+    "verify_en": "The timer should fire in the expected window and its service should succeed.",
+    "url": "https://manpages.debian.org/trixie/systemd/systemctl.1.en.html"
+  },
+  {
+    "id": "clock",
+    "terms": [
+      "saat yanlış",
+      "saat geri",
+      "saat ileri",
+      "saat dilimi",
+      "saat senkronizasyonu",
+      "sistem saati",
+      "time zone",
+      "timezone",
+      "ntp",
+      "timedatectl",
+      "clock skew",
+      "clock drift",
+      "wrong time"
+    ],
+    "title_tr": "Sistem saati veya saat dilimi hatası",
+    "title_en": "Incorrect time or time zone",
+    "check_tr": "Yerel saati UTC ve saat dilimiyle karşılaştır. Zaman hizmetinin etkin olması saatin eşitlendiği anlamına gelmez.",
+    "check_en": "Compare local time with UTC and the time zone. An enabled time service alone does not prove synchronization.",
+    "commands": [
+      "timedatectl status"
+    ],
+    "verify_tr": "Saat güvenilir bir referansla uyuşmalı ve gerekli ise eşitleme doğrulanmalı.",
+    "verify_en": "Time should match a trusted reference and synchronization should be confirmed where required.",
+    "url": "https://manpages.debian.org/trixie/systemd/timedatectl.1.en.html"
+  },
+  {
+    "id": "disk-space",
+    "terms": [
+      "disk dolu",
+      "disk doldu",
+      "disk alanı",
+      "diskte yer yok",
+      "diskte boş yer",
+      "disk full",
+      "no space left on device",
+      "enospc",
+      "disk space",
+      "df -h",
+      "disk kapasitesi",
+      "depolama alanı"
+    ],
+    "title_tr": "Diskte kullanılabilir alan kalmadı",
+    "title_en": "File system out of space",
+    "check_tr": "PATH yerine etkilenen mevcut dizini yaz. Avail değerini kontrol et. Alan varsa inode ve kota durumunu ayrı incele.",
+    "check_en": "Use an existing affected directory for PATH. Check Avail. If space remains, consider inodes and quotas separately.",
+    "commands": [
+      "df -h -- PATH",
+      "df -i -- PATH"
+    ],
+    "verify_tr": "Doğru dosya sisteminde işlem için yeterli alan ve boş inode bulunmalı.",
+    "verify_en": "The correct file system should have enough space and free inodes for the operation.",
+    "url": "https://manpages.debian.org/trixie/coreutils/df.1.en.html"
+  },
+  {
+    "id": "inodes",
+    "terms": [
+      "inode",
+      "inodes",
+      "inode dolu",
+      "inode exhaustion",
+      "ifree",
+      "df -i",
+      "alan var ama dosya oluşturulamıyor",
+      "free space but no files",
+      "disk boş ama dolu"
+    ],
+    "title_tr": "Boş alan varken inode tükenmesi",
+    "title_en": "Inode exhaustion despite free space",
+    "check_tr": "Mevcut dizinde IFree sıfırsa bayt kapasitesi dolmadan dosya sayısı sınırına ulaşılmış olabilir. Bazı dosya sistemleri sabit sınır bildirmez.",
+    "check_en": "Zero IFree on the affected path may indicate a file-count limit even with bytes available. Some file systems report no fixed limit.",
+    "commands": [
+      "df -i -- PATH",
+      "df -h -- PATH"
+    ],
+    "verify_tr": "İlgili dosya sisteminde yeni dosyalara yetecek inode kapasitesi görünmeli.",
+    "verify_en": "The affected file system should show sufficient inode capacity for new files.",
+    "url": "https://manpages.debian.org/trixie/coreutils/df.1.en.html"
+  },
+  {
+    "id": "mount-readonly",
+    "terms": [
+      "read-only file system",
+      "salt okunur",
+      "read only filesystem",
+      "erofs",
+      "findmnt",
+      "dosya sistemi yazılamıyor",
+      "bağlama noktası"
+    ],
+    "title_tr": "Dosya sistemi salt okunur",
+    "title_en": "Read-only file system",
+    "check_tr": "Etkilenen dizinin hangi bağlama noktasında olduğunu ve ro seçeneğini denetle. rw görünse de dosya izinleri erişimi sınırlayabilir.",
+    "check_en": "Identify the mount covering the affected path and check for ro. With rw, file permissions can still limit access.",
+    "commands": [
+      "findmnt -n -o TARGET,FSTYPE,VFS-OPTIONS --target PATH"
+    ],
+    "verify_tr": "Bağlama seçenekleri dizinin tasarlanan erişim biçimiyle uyuşmalı.",
+    "verify_en": "Mount options should match the directory’s intended access policy.",
+    "url": "https://manpages.debian.org/trixie/util-linux/findmnt.8.en.html"
+  },
+  {
+    "id": "block-device",
+    "terms": [
+      "lsblk",
+      "disk görünmüyor",
+      "disk algılanmıyor",
+      "disk not detected",
+      "missing partition",
+      "disk bölümü",
+      "disk takılı",
+      "disk bağlanmıyor",
+      "diski görmüyor",
+      "mount point"
+    ],
+    "title_tr": "Disk veya bölüm görünmüyor",
+    "title_en": "Disk or partition missing",
+    "check_tr": "Disk, bölüm ve bağlama noktasını ayrı denetle. Aygıt listelenirken dosya sistemi bağlı olmayabilir.",
+    "check_en": "Distinguish the disk, partition and mount point. An enumerated device may still be unmounted.",
+    "commands": [
+      "lsblk -o NAME,TYPE,SIZE,FSTYPE,MOUNTPOINTS"
+    ],
+    "verify_tr": "Beklenen aygıt doğru kapasiteyle görünmeli ve gerekiyorsa hedef dizine bağlı olmalı.",
+    "verify_en": "The device should show the intended capacity and mount point when a mount is expected.",
+    "url": "https://manpages.debian.org/trixie/util-linux/lsblk.8.en.html"
+  },
+  {
+    "id": "permissions",
+    "terms": [
+      "permission denied",
+      "erişim engellendi",
+      "erişim reddedildi",
+      "izin verilmedi",
+      "dosya izinleri",
+      "izin hatası",
+      "yetki hatası",
+      "eacces",
+      "file permissions",
+      "namei -l",
+      "yazma izni"
+    ],
+    "title_tr": "Dosya yolunda izin hatası",
+    "title_en": "Path permission failure",
+    "check_tr": "Gerçek uygulama kullanıcısının her üst dizinde geçiş iznini ve hedefte gerekli izinleri kontrol et. ACL kuralları da etkili olabilir.",
+    "check_en": "Check traversal permission through each parent and required access at the target for the actual application user. ACLs may also apply.",
+    "commands": [
+      "id",
+      "namei -l -- PATH"
+    ],
+    "verify_tr": "Beklenen kullanıcı gerekli işlemi yapabilmeli ve ilgisiz erişimler kapalı kalmalı.",
+    "verify_en": "The intended user should have the required access while unrelated access stays restricted.",
+    "url": "https://manpages.debian.org/trixie/util-linux/namei.1.en.html"
+  },
+  {
+    "id": "memory",
+    "terms": [
+      "ram",
+      "bellek",
+      "memory pressure",
+      "low memory",
+      "out of memory",
+      "oom",
+      "ram dolu",
+      "ram kullanımı",
+      "yüksek bellek",
+      "free -h",
+      "memory usage",
+      "yetersiz bellek",
+      "bellek yetersiz"
+    ],
+    "title_tr": "Kullanılabilir RAM azalıyor",
+    "title_en": "Low available RAM",
+    "check_tr": "Free yerine available değerini temel al. Düşük kullanılabilir bellekle sürekli takas trafiğini birlikte değerlendir.",
+    "check_en": "Start with available memory. Evaluate sustained swap activity alongside low availability rather than relying on the free column alone.",
+    "commands": [
+      "free -h",
+      "vmstat 1 4"
+    ],
+    "verify_tr": "Benzer yükte yeterli bellek kalmalı ve sürekli takas baskısı görülmemeli.",
+    "verify_en": "Comparable load should leave adequate memory without sustained swap pressure.",
+    "url": "https://manpages.debian.org/trixie/procps/free.1.en.html"
+  },
+  {
+    "id": "swap",
+    "terms": [
+      "swap",
+      "swap dolu",
+      "swap kullanımı",
+      "swap usage",
+      "takas alanı",
+      "takas belleği",
+      "swap thrashing",
+      "swap in",
+      "swap out",
+      "swapping"
+    ],
+    "title_tr": "Yoğun takas trafiği",
+    "title_en": "Heavy swap activity",
+    "check_tr": "İlk satırdan sonraki si ve so değerlerini karşılaştır. Takas alanının kullanılmış olması tek başına güncel baskı göstermez.",
+    "check_en": "Inspect si and so after the first row. Occupied swap alone does not show current memory pressure.",
+    "commands": [
+      "vmstat 1 5",
+      "free -h"
+    ],
+    "verify_tr": "Aynı iş yükünde sürekli takas trafiği ve eşlik eden gecikme azalmış olmalı.",
+    "verify_en": "Under the same workload, sustained swap traffic and associated latency should subside.",
+    "url": "https://manpages.debian.org/trixie/procps/vmstat.8.en.html"
+  },
+  {
+    "id": "cpu",
+    "terms": [
+      "cpu",
+      "yüksek cpu",
+      "cpu kullanımı",
+      "cpu yüzde 100",
+      "işlemci kullanımı",
+      "işlemci yükü",
+      "işlemci yüksek",
+      "high cpu",
+      "cpu usage",
+      "vmstat",
+      "cpu 100"
+    ],
+    "title_tr": "Yüksek işlemci kullanımı",
+    "title_en": "High CPU utilization",
+    "check_tr": "İlk satırdan sonra us ve sy işlemci işini, wa beklemeyi, id boş kapasiteyi gösterir. Birden çok örneği birlikte değerlendir.",
+    "check_en": "After the first row, compare user and kernel work in us and sy with wait in wa and idle time in id over several samples.",
+    "commands": [
+      "vmstat 1 5"
+    ],
+    "verify_tr": "Aynı yükte çalıştırma kuyruğu ve yanıt süresi beklenen düzeye dönmeli.",
+    "verify_en": "The run queue and response time should return to their expected ranges at similar load.",
+    "url": "https://manpages.debian.org/trixie/procps/vmstat.8.en.html"
+  },
+  {
+    "id": "load-average",
+    "terms": [
+      "load average",
+      "high load",
+      "yük ortalaması",
+      "sistem yükü",
+      "uptime",
+      "sunucu yavaş",
+      "yüksek yük",
+      "sistem yavaş",
+      "system slow"
+    ],
+    "title_tr": "Yük ortalaması yüksek",
+    "title_en": "Elevated load average",
+    "check_tr": "1, 5 ve 15 dakikalık değerleri erişilebilir işlemci sayısıyla karşılaştır. Kesilemeyen beklemeler de yükü artırabilir.",
+    "check_en": "Compare 1, 5 and 15 minute averages with available processors. Uninterruptible waits can also raise load.",
+    "commands": [
+      "uptime",
+      "nproc",
+      "vmstat 1 4"
+    ],
+    "verify_tr": "Benzer iş yükünde gecikmeler ve uzun süreli kuyruk büyümesi normale dönmeli.",
+    "verify_en": "Latency and persistent queue growth should settle under comparable demand.",
+    "url": "https://manpages.debian.org/trixie/procps/uptime.1.en.html"
+  },
+  {
+    "id": "pci-driver",
+    "terms": [
+      "lspci",
+      "pci driver",
+      "pci aygıtı",
+      "sürücü yüklü mü",
+      "ekran kartı görünmüyor",
+      "gpu not detected",
+      "gpu driver",
+      "driver in use",
+      "ekran kartı sürücüsü",
+      "ağ kartı görünmüyor",
+      "pci sürücüsü"
+    ],
+    "title_tr": "PCI aygıtının sürücüsü belirsiz",
+    "title_en": "Check the driver bound to a PCI device",
+    "check_tr": "Aygıt kimliğini bul. Kernel modules olası sürücüleri, Kernel driver in use etkin sürücüyü gösterir.",
+    "check_en": "Locate the device ID. Kernel modules lists candidates while Kernel driver in use identifies the bound driver.",
+    "commands": [
+      "lspci -nnk"
+    ],
+    "verify_tr": "Beklenen aygıtla uyumlu etkin sürücü görünmeli ve uygulama aygıtı algılamalı.",
+    "verify_en": "A compatible driver should be bound and the application should detect the device.",
+    "url": "https://manpages.debian.org/trixie/pciutils/lspci.8.en.html"
+  },
+  {
+    "id": "usb",
+    "terms": [
+      "usb",
+      "lsusb",
+      "usb algılanmıyor",
+      "usb aygıtı",
+      "usb görmüyor",
+      "usb not detected",
+      "usb device missing",
+      "usb görünmüyor"
+    ],
+    "title_tr": "USB aygıtı algılanmıyor",
+    "title_en": "USB device not detected",
+    "check_tr": "Aygıtın üretici ve ürün kimliğini bağlantı ağacındaki sürücüyle karşılaştır. Listelenmesi uygulama erişimini tek başına göstermez.",
+    "check_en": "Match the vendor and product IDs to the device tree and driver. Enumeration alone does not guarantee application access.",
+    "commands": [
+      "lsusb",
+      "lsusb -t"
+    ],
+    "verify_tr": "Aygıt aynı bağlantıda kararlı görünmeli ve hedef uygulama tarafından algılanmalı.",
+    "verify_en": "The device should remain visible on that connection and be recognized by the application.",
+    "url": "https://manpages.debian.org/trixie/usbutils/lsusb.8.en.html"
+  },
+  {
+    "id": "os-version",
+    "terms": [
+      "ubuntu sürümü",
+      "ubuntu versiyonu",
+      "linux sürümü",
+      "hangi ubuntu",
+      "ubuntu version",
+      "os-release",
+      "distribution version",
+      "dağıtım sürümü",
+      "kernel sürümü",
+      "çekirdek sürümü",
+      "kernel version",
+      "uname -r"
+    ],
+    "title_tr": "Dağıtım ve çekirdek sürümünü ayırma",
+    "title_en": "Distinguish distribution and kernel versions",
+    "check_tr": "Dağıtım için ID ve VERSION_ID alanlarını, çalışan çekirdek için uname sonucunu kullan. Konteyner ana makinenin çekirdeğini paylaşabilir.",
+    "check_en": "Use ID and VERSION_ID for the distribution and uname for the running kernel. Containers may share the host kernel.",
+    "commands": [
+      "cat /etc/os-release",
+      "uname -r"
+    ],
+    "verify_tr": "Başvurulan talimatlar doğru dağıtım sürümü ve gerekiyorsa çalışan çekirdekle eşleşmeli.",
+    "verify_en": "Check that instructions apply to the distribution release and, if relevant, the running kernel.",
+    "url": "https://manpages.debian.org/trixie/systemd/os-release.5.en.html"
+  },
+  {
+    "id": "cpu-architecture",
+    "terms": [
+      "lscpu",
+      "arm64",
+      "amd64",
+      "aarch64",
+      "işlemci mimarisi",
+      "cpu architecture",
+      "architecture mismatch",
+      "exec format error",
+      "mimari uyumsuzluğu",
+      "işlemci çekirdeği",
+      "çekirdek sayısı"
+    ],
+    "title_tr": "İşlemci mimarisi ve ikili dosya uyumu",
+    "title_en": "CPU architecture and binary compatibility",
+    "check_tr": "Mimariyi ve desteklenen çalışma kiplerini uygulama gereksinimleriyle karşılaştır. Sanal makine fiziksel donanımın bir bölümünü gösterebilir.",
+    "check_en": "Compare the architecture and supported modes with application requirements. A virtual machine may expose only part of its host hardware.",
+    "commands": [
+      "lscpu",
+      "uname -m"
+    ],
+    "verify_tr": "Seçilen derleme işlemci mimarisini ve işletim sisteminin uygulama arayüzünü desteklemeli.",
+    "verify_en": "The selected build should support the CPU architecture and the operating system ABI.",
+    "url": "https://manpages.debian.org/trixie/util-linux/lscpu.1.en.html"
+  },
+  {
+    "id": "apt-hold",
+    "terms": [
+      "apt-mark showhold",
+      "package held back",
+      "held packages",
+      "paket güncellenmiyor",
+      "paket bekletiliyor",
+      "paket sabitlenmiş",
+      "packages have been kept back"
+    ],
+    "title_tr": "Güncellenmeyen paket bekletiliyor mu?",
+    "title_en": "Is an upgrade blocked by a package hold?",
+    "check_tr": "Paket listelenirse açık bir bekletme kuralı var. Boş liste bağımlılık sorunlarını veya aşamalı güncellemeleri dışlamaz.",
+    "check_en": "A matching entry confirms an explicit hold. An empty list leaves dependency issues or phased updates possible.",
+    "commands": [
+      "apt-mark showhold PACKAGE"
+    ],
+    "verify_tr": "Bekletme durumu planlanan güncelleme politikasıyla uyuşmalı.",
+    "verify_en": "The hold state should match the intended upgrade policy.",
+    "url": "https://manpages.debian.org/trixie/apt/apt-mark.8.en.html"
+  },
+  {
+    "id": "package-owner",
+    "terms": [
+      "dpkg-query -S",
+      "which package owns",
+      "which package installed",
+      "paketin dosyası",
+      "hangi pakete ait",
+      "dosyayı hangi paket"
+    ],
+    "title_tr": "Dosyayı hangi paket sağladı?",
+    "title_en": "Identify the package that shipped a file",
+    "check_tr": "Tam yolu sorgula. Kurulum betiklerinin ürettiği dosyalar paket listesinde görünmeyebilir.",
+    "check_en": "Look up the absolute path. Files generated by maintainer scripts may be absent from package lists.",
+    "commands": [
+      "dpkg-query -S PATH"
+    ],
+    "verify_tr": "Eşleşen paket kaydı istenen tam yolu göstermeli.",
+    "verify_en": "The matching package record should contain the exact path.",
+    "url": "https://manpages.debian.org/trixie/dpkg/dpkg-query.1.en.html"
+  },
+  {
+    "id": "broken-symlink",
+    "terms": [
+      "broken symlink",
+      "dangling symlink",
+      "too many levels of symbolic links",
+      "bozuk sembolik bağlantı",
+      "sembolik link kırık",
+      "sembolik bağlantı döngüsü",
+      "readlink -e"
+    ],
+    "title_tr": "Sembolik bağlantının hedefi bulunamıyor",
+    "title_en": "A symbolic link cannot resolve its target",
+    "check_tr": "İlk çıktı kayıtlı hedefi gösterir. İkinci sorgu başarısızsa eksik bileşen, erişim sorunu veya döngü araştır.",
+    "check_en": "The first output shows the recorded target. Failure of the second points to a missing component, access issue or loop.",
+    "commands": [
+      "readlink -- PATH",
+      "readlink -e -- PATH"
+    ],
+    "verify_tr": "Tam yol beklenen mevcut hedefe çözümlenmeli.",
+    "verify_en": "The full path should resolve to the expected existing target.",
+    "url": "https://manpages.debian.org/trixie/coreutils/readlink.1.en.html"
+  },
+  {
+    "id": "sparse-size",
+    "terms": [
+      "sparse file",
+      "apparent size",
+      "du and ls disagree",
+      "du ile ls farklı",
+      "seyrek dosya",
+      "dosya boyutu farklı",
+      "du --apparent-size"
+    ],
+    "title_tr": "Dosyanın görünen boyutu ile disk kullanımı farklı",
+    "title_en": "Apparent file size differs from allocated space",
+    "check_tr": "Aynı normal dosyada ikinci sayı çok daha büyükse seyrek alanlar olasıdır. Dosya sistemi sıkıştırması da fark yaratabilir.",
+    "check_en": "A much larger second value for the same regular file suggests sparse regions. File system compression can also affect allocation.",
+    "commands": [
+      "du -B1 -- FILE",
+      "du -B1 --apparent-size -- FILE"
+    ],
+    "verify_tr": "Kapasite hesabında ayrılan alan ile mantıksal boyut ayrı gösterilmeli.",
+    "verify_en": "Capacity estimates should distinguish allocation from logical size.",
+    "url": "https://manpages.debian.org/trixie/coreutils/du.1.en.html"
+  },
+  {
+    "id": "user-quota",
+    "terms": [
+      "disk quota exceeded",
+      "edquot",
+      "kota aşıldı",
+      "disk kotası",
+      "kullanıcı kotası",
+      "quota exceeded",
+      "quota -ls"
+    ],
+    "title_tr": "Disk boşken kullanıcı kotası aşılıyor",
+    "title_en": "User quota reached despite free space",
+    "check_tr": "Yerel dosya sistemindeki kullanıcı blok ve dosya sınırlarını, varsa ek süreyle birlikte incele. Grup kotası ayrı olabilir.",
+    "check_en": "Compare local user block and file use with limits and any grace period. Group quotas are separate.",
+    "commands": [
+      "quota -ls"
+    ],
+    "verify_tr": "Kullanım hem dosya sayısı hem alan sınırları içinde kalmalı.",
+    "verify_en": "Usage should stay within both file count and space limits.",
+    "url": "https://manpages.debian.org/trixie/quota/quota.1.en.html"
+  },
+  {
+    "id": "fstab-entry",
+    "terms": [
+      "fstab",
+      "mount missing after reboot",
+      "startup mount missing",
+      "açılışta bağlanmıyor",
+      "açılışta disk yok",
+      "fstab kaydı"
+    ],
+    "title_tr": "Kalıcı bağlama kaydı etkin bağlamayla uyuşmuyor",
+    "title_en": "Persistent mount differs from the active mount",
+    "check_tr": "Aynı tam bağlama noktası için kayıt ve çalışma durumunu karşılaştır. Yapılandırma satırı tek başına etkin bağlama göstermez.",
+    "check_en": "Compare the configured and live entries for the exact mount point. A configuration entry alone does not establish an active mount.",
+    "commands": [
+      "findmnt --fstab --mountpoint PATH -o TARGET,FSTYPE",
+      "findmnt --mountpoint PATH -o TARGET,FSTYPE"
+    ],
+    "verify_tr": "Beklenen hedef ve dosya sistemi türü olağan açılış sonrasında uyuşmalı.",
+    "verify_en": "The intended target and file system type should match after a normal boot.",
+    "url": "https://manpages.debian.org/trixie/util-linux/findmnt.8.en.html"
+  },
+  {
+    "id": "immutable-file",
+    "terms": [
+      "immutable file",
+      "immutable flag",
+      "lsattr -d",
+      "dosya silinemiyor",
+      "değiştirilemez dosya",
+      "dosya değiştirilemiyor",
+      "değişmezlik bayrağı"
+    ],
+    "title_tr": "Yazma izni olan dosya değiştirilemiyor",
+    "title_en": "Writable file resists changes",
+    "check_tr": "Desteklenen dosya sistemlerinde i değişikliği engeller, a yalnızca sona eklemeye izin verir. Öznitelik okuma hatasını boş sonuç sayma.",
+    "check_en": "On supported file systems, i blocks modification and a permits appends only. Failure to read attributes is inconclusive.",
+    "commands": [
+      "lsattr -d PATH"
+    ],
+    "verify_tr": "Dosya öznitelikleri koruma politikası ve beklenen işlemle uyumlu olmalı.",
+    "verify_en": "File attributes should agree with retention policy and the intended operation.",
+    "url": "https://manpages.debian.org/trixie/e2fsprogs/chattr.1.en.html"
+  },
+  {
+    "id": "locale-missing",
+    "terms": [
+      "cannot set locale",
+      "locale not supported",
+      "locale -a",
+      "unsupported locale setting",
+      "yerel ayar hatası",
+      "dil paketi hatası",
+      "yerel ayar bulunamadı"
+    ],
+    "title_tr": "Seçilen yerel ayar kullanılamıyor",
+    "title_en": "Requested locale is unavailable",
+    "check_tr": "Hata veren kategorinin etkin değerini kurulu yerel ayarlarla karşılaştır. LC_ALL diğer kategori seçimlerini geçersiz kılabilir.",
+    "check_en": "Compare the failing category with installed locales. LC_ALL can override the individual categories.",
+    "commands": [
+      "locale",
+      "locale -a"
+    ],
+    "verify_tr": "Aynı oturumda istenen dil ve karakter kodlaması uyarısız seçilebilmeli.",
+    "verify_en": "The same session should select the intended language and encoding without warnings.",
+    "url": "https://manpages.debian.org/trixie/manpages/locale.1.en.html"
+  },
+  {
+    "id": "keyboard-layout",
+    "terms": [
+      "klavye düzeni",
+      "klavye dili",
+      "yanlış tuşlar",
+      "keyboard layout",
+      "wrong keymap",
+      "localectl status",
+      "console keymap"
+    ],
+    "title_tr": "Konsolda tuşlar yanlış karakter üretiyor",
+    "title_en": "Unexpected keyboard characters on the console",
+    "check_tr": "Sanal konsol tuş haritasını X11 düzeniyle karşılaştır. Masaüstünde ayrıca kullanıcı seçimi olabilir.",
+    "check_en": "Compare the virtual console keymap with the X11 layout. A desktop session may override system defaults.",
+    "commands": [
+      "localectl status"
+    ],
+    "verify_tr": "Sorunlu oturumda ayırt edici tuşlar beklenen karakterleri üretmeli.",
+    "verify_en": "Distinctive keys should produce the intended characters in the affected session.",
+    "url": "https://manpages.debian.org/trixie/systemd/localectl.1.en.html"
+  },
+  {
+    "id": "audio-output",
+    "terms": [
+      "no sound",
+      "speaker muted",
+      "wpctl get-volume",
+      "ses çıkmıyor",
+      "hoparlörden ses gelmiyor",
+      "ses yok",
+      "pipewire volume",
+      "speakers silent"
+    ],
+    "title_tr": "PipeWire hoparlöründen ses gelmiyor",
+    "title_en": "Silent PipeWire output",
+    "check_tr": "WirePlumber çalışıyorsa varsayılan çıkışın ses düzeyini ve sessiz durumunu kontrol et. Uygulama farklı çıkış kullanabilir.",
+    "check_en": "With WirePlumber running, inspect default output volume and mute state. The application may use a different output.",
+    "commands": [
+      "wpctl get-volume @DEFAULT_AUDIO_SINK@"
+    ],
+    "verify_tr": "Uygulamanın seçili çıkışında beklenen ses normal düzeyde duyulmalı.",
+    "verify_en": "Expected audio should be audible at a normal level on the application's selected output.",
+    "url": "https://pipewire.pages.freedesktop.org/wireplumber/man/wpctl.html"
+  },
+  {
+    "id": "microphone-muted",
+    "terms": [
+      "microphone muted",
+      "microphone not working",
+      "mic muted",
+      "mikrofon çalışmıyor",
+      "mikrofon sessiz",
+      "mikrofon ses almıyor",
+      "pactl get-source-mute"
+    ],
+    "title_tr": "Mikrofonun varsayılan girişi sessiz",
+    "title_en": "Muted default microphone input",
+    "check_tr": "PulseAudio uyumlu oturumda kaynağın mikrofon olduğuna bak. Monitör kaynağı hoparlör sesini temsil edebilir.",
+    "check_en": "In a PulseAudio-compatible session, check that the source is a microphone. A monitor source can represent speaker playback.",
+    "commands": [
+      "pactl get-default-source",
+      "pactl get-source-mute @DEFAULT_SOURCE@"
+    ],
+    "verify_tr": "Seçili mikrofon sessize alınmamış olmalı ve konuşurken giriş göstergesi hareket etmeli.",
+    "verify_en": "The intended microphone should be unmuted and the input meter should react to speech.",
+    "url": "https://manpages.debian.org/trixie/pulseaudio-utils/pactl.1.en.html"
+  },
+  {
+    "id": "radio-block",
+    "terms": [
+      "rfkill",
+      "bluetooth disabled",
+      "bluetooth blocked",
+      "bluetooth açılmıyor",
+      "bluetooth engellendi",
+      "uçak modu",
+      "hard blocked",
+      "soft blocked"
+    ],
+    "title_tr": "Bluetooth radyo engeli",
+    "title_en": "Bluetooth radio blocked",
+    "check_tr": "Yazılım engeli ile fiziksel engeli ayrı oku. Hiç aygıt listelenmemesi engel olmadığı anlamına gelmez.",
+    "check_en": "Read soft and hard block states separately. No listed adapter leaves the radio state unknown.",
+    "commands": [
+      "rfkill list bluetooth"
+    ],
+    "verify_tr": "Kullanılması amaçlanan bağdaştırıcı görünmeli ve iki engel de kapalı olmalı.",
+    "verify_en": "The intended adapter should appear with neither block set.",
+    "url": "https://manpages.debian.org/trixie/rfkill/rfkill.8.en.html"
+  },
+  {
+    "id": "thermal-readings",
+    "terms": [
+      "lm-sensors",
+      "cpu sıcaklığı",
+      "işlemci sıcaklığı",
+      "bilgisayar ısınıyor",
+      "aşırı ısınıyor",
+      "cpu temperature",
+      "thermal throttling",
+      "laptop overheating"
+    ],
+    "title_tr": "Yük altında sıcaklık artıyor",
+    "title_en": "Temperatures rise under load",
+    "check_tr": "Doğru sensörü ve bildirilen eşikleri belirle. Tek bir anlık ölçüm performans düşüşünün ısıdan kaynaklandığını kanıtlamaz.",
+    "check_en": "Identify the correct sensor and reported thresholds. A single sample cannot establish heat as the cause of a slowdown.",
+    "commands": [
+      "sensors"
+    ],
+    "verify_tr": "Benzer normal kullanımda ölçümlerin ve uyarıların seyrini cihazın teknik değerleriyle karşılaştır.",
+    "verify_en": "Compare readings and alarms under similar normal use with the device specifications.",
+    "url": "https://manpages.debian.org/trixie/lm-sensors/sensors.1.en.html"
+  },
+  {
+    "id": "battery-state",
+    "terms": [
+      "battery not charging",
+      "battery discharging",
+      "battery stuck",
+      "upower",
+      "pil dolmuyor",
+      "pil şarj olmuyor",
+      "batarya dolmuyor",
+      "şarj olmuyor"
+    ],
+    "title_tr": "Adaptör takılıyken pil dolmuyor",
+    "title_en": "Battery does not charge when plugged in",
+    "check_tr": "İlk listeden pil nesnesinin yolunu seç. Durum ve yüzdedeki değişimi cihazın şarj sınırıyla karşılaştır.",
+    "check_en": "Select the battery object path from the first list. Compare state and percentage changes with the device's charge limit.",
+    "commands": [
+      "upower --enumerate",
+      "upower --show-info BATTERY_PATH"
+    ],
+    "verify_tr": "Pil, üreticinin öngördüğü şarj aralığında beklenen yönde değişmeli.",
+    "verify_en": "The reported charge should follow the expected trend within the device's charging range.",
+    "url": "https://manpages.debian.org/trixie/upower/upower.1.en.html"
+  },
+  {
+    "id": "monitor-mode",
+    "terms": [
+      "xrandr",
+      "external monitor",
+      "second monitor",
+      "wrong resolution",
+      "harici monitör",
+      "ikinci ekran",
+      "ekran çözünürlüğü",
+      "yenileme hızı"
+    ],
+    "title_tr": "X11 ekranı beklenen görüntü kipinde çalışmıyor",
+    "title_en": "Unexpected display mode under X11",
+    "check_tr": "X11'de bağlı çıkışı ve etkin kipi desteklenen kiplerle karşılaştır. Wayland altında bu görünüm eksik olabilir.",
+    "check_en": "On X11, compare the connected output and active mode with advertised modes. Under Wayland the view can be incomplete.",
+    "commands": [
+      "xrandr --current"
+    ],
+    "verify_tr": "İlgili çıkışta desteklenen çözünürlük ve yenileme hızı etkin olmalı.",
+    "verify_en": "The intended output should use the expected supported resolution and refresh rate.",
+    "url": "https://manpages.debian.org/trixie/x11-xserver-utils/xrandr.1.en.html"
+  },
+  {
+    "id": "print-queue",
+    "terms": [
+      "printer paused",
+      "printer unavailable",
+      "printer not printing",
+      "print queue",
+      "yazıcı yazdırmıyor",
+      "yazıcı duraklatıldı",
+      "yazdırma kuyruğu",
+      "lpstat"
+    ],
+    "title_tr": "Yerel yazıcı kuyruğu ilerlemiyor",
+    "title_en": "Local print queue stalls",
+    "check_tr": "Yerel CUPS kuyruğunun iş kabul etmesiyle yazıcının işleri işlemesini ayrı kontrol et.",
+    "check_en": "Check whether the local CUPS queue accepts jobs separately from whether printing is enabled.",
+    "commands": [
+      "lpstat -h localhost -p PRINTER",
+      "lpstat -h localhost -a PRINTER"
+    ],
+    "verify_tr": "Beklenen kuyruk yeni iş kabul etmeli ve yetkili işlerin ilerlediği görünmeli.",
+    "verify_en": "The intended queue should accept work and authorized jobs should progress.",
+    "url": "https://manpages.debian.org/trixie/cups-client/lpstat.1.en.html"
+  },
+  {
+    "id": "display-session",
+    "terms": [
+      "wayland or x11",
+      "x11 or wayland",
+      "wayland mı",
+      "x11 mi",
+      "oturum türü",
+      "display session type",
+      "loginctl show-session",
+      "xorg mu"
+    ],
+    "title_tr": "Masaüstü oturumunun görüntü sistemi belirsiz",
+    "title_en": "Identify the desktop session type",
+    "check_tr": "Sorun yaşanan masaüstünün terminalinden bak. SSH oturumunun türü yerel ekran oturumundan farklı olabilir.",
+    "check_en": "Check from a terminal in the affected desktop. An SSH session may report a different type from the local display.",
+    "commands": [
+      "loginctl show-session self -p Type -p Remote"
+    ],
+    "verify_tr": "Tanı adımları gerçek masaüstünün x11 veya wayland türüne uymalı.",
+    "verify_en": "Diagnostic steps should match the actual x11 or wayland desktop session.",
+    "url": "https://manpages.debian.org/trixie/systemd/loginctl.1.en.html"
+  },
+  {
+    "id": "sleep-inhibitor",
+    "terms": [
+      "does not suspend",
+      "sleep blocked",
+      "suspend inhibitor",
+      "systemd-inhibit",
+      "uykuya geçmiyor",
+      "uyku engeli",
+      "askıya alınmıyor"
+    ],
+    "title_tr": "Bilgisayar uykuya geçmiyor",
+    "title_en": "System fails to enter sleep",
+    "check_tr": "Sleep etkili kilitleri incele. Geciktirme kilidini sürekli engelleme ile karıştırma. Listeyi paylaşmadan önce kullanıcı verilerini çıkar.",
+    "check_en": "Look for locks covering sleep. A delay differs from a block. Remove user details before sharing output.",
+    "commands": [
+      "systemd-inhibit --list --no-pager"
+    ],
+    "verify_tr": "Geçici engel olağan şekilde sona erdiğinde uyku davranışı oturum politikasına uymalı.",
+    "verify_en": "Once the temporary inhibitor ends normally, sleep behavior should match session policy.",
+    "url": "https://manpages.debian.org/trixie/systemd/systemd-inhibit.1.en.html"
+  },
+  {
+    "id": "md-raid",
+    "terms": [
+      "mdstat",
+      "raid degraded",
+      "degraded raid array",
+      "raid dizisi",
+      "raid bozuldu",
+      "raid eşitleme",
+      "raid resync",
+      "mdadm status"
+    ],
+    "title_tr": "Yazılımsal RAID üyesi eksik görünüyor",
+    "title_en": "Software RAID member appears absent",
+    "check_tr": "Linux MD dizisinde etkin üye sayısını beklenen sayıyla karşılaştır. Kurtarma veya eşitleme durumunu ayrıca not et.",
+    "check_en": "Compare active and expected member counts for the Linux MD array. Note recovery or resynchronization separately.",
+    "commands": [
+      "cat /proc/mdstat"
+    ],
+    "verify_tr": "Beklenen tüm üyeler etkin görünmeli ve beklenmeyen yeniden eşitleme döngüsü olmamalı.",
+    "verify_en": "All expected members should be active without repeated unexpected resyncs.",
+    "url": "https://manpages.debian.org/trixie/mdadm/md.4.en.html"
+  },
+  {
+    "id": "link-counters",
+    "terms": [
+      "packet drops",
+      "dropped packets",
+      "rx errors",
+      "tx errors",
+      "paket kaybı",
+      "ağ hataları",
+      "düşen paketler",
+      "ip -s link"
+    ],
+    "title_tr": "Ağ arayüzünün hata sayaçları artıyor",
+    "title_en": "Network interface error counters increase",
+    "check_tr": "Normal trafik sırasında iki ölçümde RX ve TX hatalarının farkına bak. Eski toplamlar güncel kaybı kanıtlamaz.",
+    "check_en": "Compare changes in RX and TX errors across two samples during normal traffic. Historical totals alone do not prove ongoing loss.",
+    "commands": [
+      "ip -s link show dev INTERFACE"
+    ],
+    "verify_tr": "Benzer trafikte hata ve düşen paket oranları normal düzeyde kalmalı.",
+    "verify_en": "Error and drop rates should remain at baseline under comparable traffic.",
+    "url": "https://manpages.debian.org/trixie/iproute2/ip.8.en.html"
+  },
+  {
+    "id": "ethernet-speed",
+    "terms": [
+      "ethtool",
+      "ethernet yavaş",
+      "ethernet hızı",
+      "bağlantı hızı",
+      "kablolu ağ yavaş",
+      "link speed",
+      "duplex mismatch",
+      "slow ethernet",
+      "100 mbps"
+    ],
+    "title_tr": "Ethernet beklenenden düşük hızda bağlanıyor",
+    "title_en": "Ethernet negotiates a lower speed than expected",
+    "check_tr": "Bağlantı açıkken etkin hız ve çift yön durumunu iki ucun ilan ettiği kiplerle karşılaştır. Bazı sürücüler tüm alanları sağlamaz.",
+    "check_en": "With the link up, compare speed and duplex against modes advertised by both ends. Some drivers omit fields.",
+    "commands": [
+      "ethtool INTERFACE"
+    ],
+    "verify_tr": "Aynı bağlantı iki ucun desteklediği beklenen hız ve çift yön kipini göstermeli.",
+    "verify_en": "The link should report the intended speed and duplex supported by both ends.",
+    "url": "https://manpages.debian.org/trixie/ethtool/ethtool.8.en.html"
+  },
+  {
+    "id": "file-limit",
+    "terms": [
+      "too many open files",
+      "emfile",
+      "open file limit",
+      "nofile limit",
+      "açık dosya sınırı",
+      "çok fazla açık dosya",
+      "dosya tanıtıcısı sınırı",
+      "prlimit --nofile"
+    ],
+    "title_tr": "Sürecin açık dosya sınırı",
+    "title_en": "Process file descriptor ceiling",
+    "check_tr": "Etkilenen süreçteki yumuşak sınırı uygulamanın açık tanıtıcı sayısıyla karşılaştır. Sınır bilgisi tek başına sızıntı kanıtı değildir.",
+    "check_en": "Compare the process soft limit with the application's descriptor count. A limit alone does not establish a leak.",
+    "commands": [
+      "prlimit --pid PID --nofile"
+    ],
+    "verify_tr": "Aynı yük altında tanıtıcı sayısı sınıra dayanmadan dengelenmeli.",
+    "verify_en": "Descriptor use should level off below the limit at the same load.",
+    "url": "https://manpages.debian.org/trixie/util-linux/prlimit.1.en.html"
+  },
+  {
+    "id": "zombie-process",
+    "terms": [
+      "zombie process",
+      "zombie processes",
+      "defunct process",
+      "zombi süreç",
+      "zombi işlem",
+      "defunct görünüyor",
+      "process state z"
+    ],
+    "title_tr": "Sonlanmış süreç listeden kaybolmuyor",
+    "title_en": "Terminated process stays in the process table",
+    "check_tr": "STAT başındaki Z, üst sürecin henüz toplamadığı sonlanmış bir alt süreci gösterir. Üst süreci PPID ile belirle.",
+    "check_en": "An initial Z in STAT marks a terminated child whose status has not been collected. PPID identifies the parent.",
+    "commands": [
+      "ps -p PID -o pid,ppid,stat,comm"
+    ],
+    "verify_tr": "Olağan iş tamamlandığında aynı üst süreç altında kalıcı zombi birikmemeli.",
+    "verify_en": "Persistent zombies should not accumulate under that parent after normal work completes.",
+    "url": "https://manpages.debian.org/trixie/procps/ps.1.en.html"
+  },
+  {
+    "id": "io-latency",
+    "terms": [
+      "iostat",
+      "high iowait",
+      "disk latency",
+      "disk io",
+      "disk yavaş",
+      "disk gecikmesi",
+      "disk kuyruğu",
+      "yüksek iowait",
+      "slow disk"
+    ],
+    "title_tr": "Disk işlemleri beklenenden uzun sürüyor",
+    "title_en": "Storage requests are slow",
+    "check_tr": "Etkilenen aygıtta await değerini kuyruk uzunluğu ve istek hızıyla birlikte yorumla. Tek başına kullanım yüzdesi darboğazı göstermez.",
+    "check_en": "Read await with queue depth and request rate for the affected device. Utilization alone cannot establish a bottleneck.",
+    "commands": [
+      "iostat -x -y 1 3"
+    ],
+    "verify_tr": "Benzer iş yükünde istek gecikmesi ile kuyruk normal aralığa dönmeli.",
+    "verify_en": "Request latency and queue depth should return to baseline at similar demand.",
+    "url": "https://manpages.debian.org/trixie/sysstat/iostat.1.en.html"
+  },
+  {
+    "id": "kernel-module",
+    "terms": [
+      "module not found in directory",
+      "kernel module missing",
+      "kernel module not found",
+      "modinfo",
+      "çekirdek modülü",
+      "modül bulunamadı",
+      "kernel modülü"
+    ],
+    "title_tr": "Çalışan çekirdeğe uygun modül bulunamıyor",
+    "title_en": "Kernel module missing for the running release",
+    "check_tr": "Sorgulanan modülün çalışan sürüm için dosya veya yerleşik modül olarak tanınıp tanınmadığına bak. Tanınması yüklendiğini göstermez.",
+    "check_en": "Check whether the running release recognizes the module as a file or built-in. Discovery does not establish that it is loaded.",
+    "commands": [
+      "uname -r",
+      "modinfo -F filename MODULE"
+    ],
+    "verify_tr": "Beklenen çekirdek sürümü modülü tanımalı ve hedef aygıt işlevini yerine getirmeli.",
+    "verify_en": "The intended kernel should recognize the module and the device should function.",
+    "url": "https://manpages.debian.org/trixie/kmod/modinfo.8.en.html"
+  },
+  {
+    "id": "vm-detection",
+    "terms": [
+      "systemd-detect-virt",
+      "virtual machine detection",
+      "running in a vm",
+      "virtualization detected",
+      "sanal makine mi",
+      "sanal sunucu mu",
+      "sanallaştırma türü",
+      "hypervisor type"
+    ],
+    "title_tr": "Sistemin sanallaştırma türü belirsiz",
+    "title_en": "Determine the virtualization environment",
+    "check_tr": "Çıktı tanınan tam sanallaştırma teknolojisini belirtir. none algılama yapılamadığını gösterir, fiziksel donanımı kesinleştirmez.",
+    "check_en": "The result names a recognized VM technology. A result of none does not prove bare metal.",
+    "commands": [
+      "systemd-detect-virt --vm"
+    ],
+    "verify_tr": "Sonucu altyapı sağlayıcısının veya makine yöneticisinin bilgisiyle karşılaştır.",
+    "verify_en": "Compare the result with the host inventory or provider record.",
+    "url": "https://manpages.debian.org/trixie/systemd/systemd-detect-virt.1.en.html"
+  },
+  {
+    "id": "command-path",
+    "terms": [
+      "command not found",
+      "komut bulunamadı",
+      "yanlış komut çalışıyor",
+      "wrong executable",
+      "bash type",
+      "path sırası",
+      "komut yolu"
+    ],
+    "title_tr": "Bash komutu beklenen programı bulamıyor",
+    "title_en": "Bash resolves the wrong program",
+    "check_tr": "İlk sorguda takma ad veya işlev var mı denetle. İkinci sorgu PATH üzerindeki çalıştırılabilir adayları listeler.",
+    "check_en": "Check the first result for an alias or function. The second lists executable candidates in PATH order.",
+    "commands": [
+      "type -t COMMAND",
+      "type -aP COMMAND"
+    ],
+    "verify_tr": "Aynı kabukta komut adı doğru türdeki beklenen programa çözümlenmeli.",
+    "verify_en": "In the same shell, the command should resolve to the intended program and type.",
+    "url": "https://manpages.debian.org/trixie/bash/bash-builtins.7.en.html"
+  },
+  {
+    "id": "script-line-endings",
+    "terms": [
+      "bad interpreter",
+      "crlf line endings",
+      "windows line endings",
+      "satır sonları",
+      "betik çalışmıyor",
+      "dos satır sonu",
+      "carriage return",
+      "env bash r"
+    ],
+    "title_tr": "Windows'tan taşınan betikte yorumlayıcı hatası",
+    "title_en": "Interpreter error after moving a script from Windows",
+    "check_tr": "CRLF işaretini ara. İlk satırdaki fazladan satır başı karakteri yorumlayıcı adını değiştirebilir. Betiği çalıştırmak gerekmez.",
+    "check_en": "Look for CRLF line endings. A stray carriage return may alter the interpreter name in the first line. No script execution is needed.",
+    "commands": [
+      "file -b -- SCRIPT"
+    ],
+    "verify_tr": "Beklenen yorumlayıcı satırı fazladan satır başı karakteri olmadan okunabilmeli.",
+    "verify_en": "The intended interpreter line should contain no stray carriage return.",
+    "url": "https://manpages.debian.org/trixie/file/file.1.en.html"
+  },
+  {
+    "id": "terminal-echo",
+    "terms": [
+      "terminal echo",
+      "terminalde yazı görünmüyor",
+      "yazdığım görünmüyor",
+      "terminal yazmıyor",
+      "stty -a",
+      "invisible typing",
+      "typed characters invisible",
+      "terminal not echoing"
+    ],
+    "title_tr": "Terminalde yazılan karakterler görünmüyor",
+    "title_en": "Typed terminal characters are invisible",
+    "check_tr": "Normal kabuk isteminde echo ile -echo durumunu ayır. Parola isteminde karakterlerin gizlenmesi olağandır.",
+    "check_en": "At a normal shell prompt distinguish echo from -echo. Hidden typing at a password prompt is expected.",
+    "commands": [
+      "stty -a"
+    ],
+    "verify_tr": "Normal istemde yazı görünmeli ve parola girişleri gizli kalmalı.",
+    "verify_en": "Ordinary typing should be visible while password input remains hidden.",
+    "url": "https://manpages.debian.org/trixie/coreutils/stty.1.en.html"
+  },
+  {
+    "id": "file-contention",
+    "terms": [
+      "lslocks",
+      "file lock contention",
+      "blocked on file lock",
+      "waiting for file lock",
+      "dosya kilidi",
+      "kilit bekleyen süreç",
+      "dosya kilitli"
+    ],
+    "title_tr": "İşlem dosya kilidinde bekliyor",
+    "title_en": "Process waits for a file lock",
+    "check_tr": "Yerel dosya kilidinde bekleyen PID ile engelleyen işlemi ilişkilendir. Uygulamanın kendi kilit mekanizması burada görünmeyebilir.",
+    "check_en": "Match a waiting PID to the blocker for the local file. Application-specific lock mechanisms may be absent.",
+    "commands": [
+      "lslocks -o PID,TYPE,MODE,BLOCKER,PATH"
+    ],
+    "verify_tr": "Kilit normal şekilde bırakıldığında bekleyen işlem ilerlemeli.",
+    "verify_en": "The waiting operation should progress after the lock is released normally.",
+    "url": "https://manpages.debian.org/trixie/util-linux/lslocks.8.en.html"
+  },
+  {
+    "id": "default-acl",
+    "terms": [
+      "default acl",
+      "acl inheritance",
+      "inherited permissions",
+      "getfacl -d",
+      "varsayılan acl",
+      "kalıtılan izinler",
+      "miras alınan izinler",
+      "yeni dosya izinleri"
+    ],
+    "title_tr": "Yeni dosyalar beklenmeyen erişim kuralları alıyor",
+    "title_en": "Unexpected inherited access on new files",
+    "check_tr": "Üst dizinin varsayılan ACL kaydını bu dizinde oluşturulmuş dosyanın etkin izinleriyle karşılaştır. Oluşturma kipi hakları daraltabilir.",
+    "check_en": "Compare the parent default ACL with effective permissions on a file created there. The requested creation mode can restrict rights.",
+    "commands": [
+      "getfacl -d DIRECTORY",
+      "getfacl FILE"
+    ],
+    "verify_tr": "Olağan şekilde oluşturulan dosyaların etkin izinleri paylaşım politikasına uymalı.",
+    "verify_en": "Effective access on normally created files should match the sharing policy.",
+    "url": "https://manpages.debian.org/trixie/acl/getfacl.1.en.html"
+  }
+]

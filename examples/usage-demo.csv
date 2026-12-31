@@ -1,0 +1,17 @@
+model,task,run,mode,total_tokens,success
+Demo-A,Python,1,baseline,6300,1
+Demo-A,Python,1,planfirst,4200,1
+Demo-A,Python,2,baseline,5800,1
+Demo-A,Python,2,planfirst,4400,1
+Demo-A,Python,3,baseline,6200,1
+Demo-A,Python,3,planfirst,4500,1
+Demo-B,Godot,1,baseline,3100,1
+Demo-B,Godot,1,planfirst,3750,1
+Demo-B,Godot,2,baseline,4200,1
+Demo-B,Godot,2,planfirst,2700,0
+Demo-B,Godot,3,baseline,3620,1
+Demo-B,Godot,3,planfirst,3580,1
+Demo-A,Android,1,baseline,5200,1
+Demo-A,Android,1,planfirst,5500,1
+Demo-A,Android,2,baseline,5600,1
+Demo-A,Android,2,planfirst,5900,1

@@ -1,0 +1,36 @@
+name: "Search feedback · Arama geri bildirimi"
+description: "Report a missing or confusing guide. Eksik veya karışan bir rehber bildir."
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use a fictional example. Omit credentials, domains, raw logs and personal data.
+        Örnek veriler kullan. Şifre, alan adı, ham günlük ve kişisel bilgi paylaşma.
+  - type: input
+    id: query
+    attributes:
+      label: "Search phrase · Arama cümlesi"
+      placeholder: "Ubuntu güncelleme kilit bekliyor"
+    validations:
+      required: true
+  - type: input
+    id: expected
+    attributes:
+      label: "Expected topic or ID · Beklenen konu veya kimlik"
+    validations:
+      required: true
+  - type: input
+    id: result
+    attributes:
+      label: "Observed result and version · Çıkan sonuç ve sürüm"
+    validations:
+      required: true
+  - type: dropdown
+    id: client
+    attributes:
+      label: "Interface · Arayüz"
+      options:
+        - HTML
+        - CLI
+        - MCP
+        - "Other · Diğer"

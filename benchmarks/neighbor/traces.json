@@ -1,0 +1,473 @@
+{
+  "focus": false,
+  "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+  "sha256": "1d9614638d18024d0fbb36575a15f1302a3adf044df10345688ec4f6e1c4ff32",
+  "llama_cpp_python": "0.3.38",
+  "settings": {
+    "n_ctx": 6144,
+    "n_threads": 4,
+    "n_threads_batch": 4,
+    "n_gpu_layers": 0,
+    "seed": 42
+  },
+  "temperature": 0,
+  "max_tokens": 24,
+  "runs": [
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Limits",
+      "run": 1,
+      "mode": "baseline",
+      "total_tokens": 2211,
+      "success": 1,
+      "file": "context.py",
+      "needle": "MAX_OUTPUT =",
+      "question": "What is the integer value of MAX_OUTPUT?",
+      "expected": "12000",
+      "answer": "12000",
+      "usage": {
+        "prompt_tokens": 2206,
+        "completion_tokens": 5,
+        "total_tokens": 2211
+      },
+      "input_sha256": "689e235c39b977ef41773fdc2e1e612b9661971df3e8824d965b99bb18a72bbe"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Limits",
+      "run": 1,
+      "mode": "planfirst",
+      "total_tokens": 258,
+      "success": 1,
+      "file": "context.py",
+      "needle": "MAX_OUTPUT =",
+      "question": "What is the integer value of MAX_OUTPUT?",
+      "expected": "12000",
+      "answer": "12_000",
+      "usage": {
+        "prompt_tokens": 252,
+        "completion_tokens": 6,
+        "total_tokens": 258
+      },
+      "input_sha256": "a1af3d8028783b34d15e5523cbc763f83c6299efaeb305393f2d455577d94bb7"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Limits",
+      "run": 2,
+      "mode": "planfirst",
+      "total_tokens": 261,
+      "success": 0,
+      "file": "guard.py",
+      "needle": "LIMIT =",
+      "question": "What is the integer value of LIMIT?",
+      "expected": "2",
+      "answer": "24",
+      "usage": {
+        "prompt_tokens": 259,
+        "completion_tokens": 2,
+        "total_tokens": 261
+      },
+      "input_sha256": "543a40cd46b5c8f463687f94e609cf36f369d6869e97eaa797912c35908c6ab6"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Limits",
+      "run": 2,
+      "mode": "baseline",
+      "total_tokens": 1583,
+      "success": 1,
+      "file": "guard.py",
+      "needle": "LIMIT =",
+      "question": "What is the integer value of LIMIT?",
+      "expected": "2",
+      "answer": "2",
+      "usage": {
+        "prompt_tokens": 1582,
+        "completion_tokens": 1,
+        "total_tokens": 1583
+      },
+      "input_sha256": "cf3f3337c0cbb117bf29db3eaf131b8e4fc1f0a0afdb1bafbe50740f0ad7ef1e"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Limits",
+      "run": 3,
+      "mode": "baseline",
+      "total_tokens": 1253,
+      "success": 1,
+      "file": "memory.py",
+      "needle": "MAX_NOTES =",
+      "question": "What is the integer value of MAX_NOTES?",
+      "expected": "256",
+      "answer": "256",
+      "usage": {
+        "prompt_tokens": 1250,
+        "completion_tokens": 3,
+        "total_tokens": 1253
+      },
+      "input_sha256": "96184527ce6470df3beb42b0e856cfb6e1555765e74c6b09537e2cbef0dbd9d7"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Limits",
+      "run": 3,
+      "mode": "planfirst",
+      "total_tokens": 300,
+      "success": 1,
+      "file": "memory.py",
+      "needle": "MAX_NOTES =",
+      "question": "What is the integer value of MAX_NOTES?",
+      "expected": "256",
+      "answer": "256",
+      "usage": {
+        "prompt_tokens": 297,
+        "completion_tokens": 3,
+        "total_tokens": 300
+      },
+      "input_sha256": "c24456aa58311e7ca1f67cdb2742fef161ae465da2378d742671169c497ff813"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Limits",
+      "run": 4,
+      "mode": "planfirst",
+      "total_tokens": 271,
+      "success": 1,
+      "file": "docs.py",
+      "needle": "MAX_PASSAGES =",
+      "question": "What is the integer value of MAX_PASSAGES?",
+      "expected": "150000",
+      "answer": "150000",
+      "usage": {
+        "prompt_tokens": 265,
+        "completion_tokens": 6,
+        "total_tokens": 271
+      },
+      "input_sha256": "aabea5a6680cffe54d73e01326f707f7a8b6d426c1f7e55a1449abc6a4fc1a12"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Limits",
+      "run": 4,
+      "mode": "baseline",
+      "total_tokens": 1240,
+      "success": 1,
+      "file": "docs.py",
+      "needle": "MAX_PASSAGES =",
+      "question": "What is the integer value of MAX_PASSAGES?",
+      "expected": "150000",
+      "answer": "150000",
+      "usage": {
+        "prompt_tokens": 1234,
+        "completion_tokens": 6,
+        "total_tokens": 1240
+      },
+      "input_sha256": "1958ec74e2b08494953102f532577a0eeeec07cdbdb97ff57159ba76c55ae430"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Source",
+      "run": 5,
+      "mode": "baseline",
+      "total_tokens": 1585,
+      "success": 1,
+      "file": "guard.py",
+      "needle": "MAX_ROWS =",
+      "question": "What integer is assigned to MAX_ROWS?",
+      "expected": "512",
+      "answer": "512",
+      "usage": {
+        "prompt_tokens": 1582,
+        "completion_tokens": 3,
+        "total_tokens": 1585
+      },
+      "input_sha256": "882147602819e4008a5899b3229a8edc34008f5015a871a2844e438bc19f3cff"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Source",
+      "run": 5,
+      "mode": "planfirst",
+      "total_tokens": 273,
+      "success": 1,
+      "file": "guard.py",
+      "needle": "MAX_ROWS =",
+      "question": "What integer is assigned to MAX_ROWS?",
+      "expected": "512",
+      "answer": "512",
+      "usage": {
+        "prompt_tokens": 270,
+        "completion_tokens": 3,
+        "total_tokens": 273
+      },
+      "input_sha256": "bbda4babc502fa1fca9ab068b42b5a0a5c170a3d08062ebb06cf58c293ed949d"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Source",
+      "run": 6,
+      "mode": "planfirst",
+      "total_tokens": 267,
+      "success": 1,
+      "file": "usage.py",
+      "needle": "MAX_ROWS =",
+      "question": "What is the integer value of MAX_ROWS?",
+      "expected": "20000",
+      "answer": "20_000",
+      "usage": {
+        "prompt_tokens": 261,
+        "completion_tokens": 6,
+        "total_tokens": 267
+      },
+      "input_sha256": "ae5296855d424043400a8d738fdf7265958da21174eb8a93067bb0cb79f69f9c"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Source",
+      "run": 6,
+      "mode": "baseline",
+      "total_tokens": 1231,
+      "success": 1,
+      "file": "usage.py",
+      "needle": "MAX_ROWS =",
+      "question": "What is the integer value of MAX_ROWS?",
+      "expected": "20000",
+      "answer": "20000",
+      "usage": {
+        "prompt_tokens": 1226,
+        "completion_tokens": 5,
+        "total_tokens": 1231
+      },
+      "input_sha256": "0806c2b997fe55bf93eeba7b79c398eca8763bb3aceecadf8f7ef2a79df1828f"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Source",
+      "run": 7,
+      "mode": "baseline",
+      "total_tokens": 2208,
+      "success": 1,
+      "file": "context.py",
+      "needle": "MAX_DEPTH =",
+      "question": "What is the integer value of MAX_DEPTH?",
+      "expected": "20",
+      "answer": "20",
+      "usage": {
+        "prompt_tokens": 2206,
+        "completion_tokens": 2,
+        "total_tokens": 2208
+      },
+      "input_sha256": "2cb52dd6808b6168f736fc83e3d602c00ad68e051072d53e4d3f4e8ab3a840a7"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Source",
+      "run": 7,
+      "mode": "planfirst",
+      "total_tokens": 262,
+      "success": 1,
+      "file": "context.py",
+      "needle": "MAX_DEPTH =",
+      "question": "What is the integer value of MAX_DEPTH?",
+      "expected": "20",
+      "answer": "20",
+      "usage": {
+        "prompt_tokens": 260,
+        "completion_tokens": 2,
+        "total_tokens": 262
+      },
+      "input_sha256": "8664ace1a45bb5009bfa28d03b7b135db6eca80608033d3478cfd91dd5c92063"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Source",
+      "run": 8,
+      "mode": "planfirst",
+      "total_tokens": 352,
+      "success": 0,
+      "file": "local.py",
+      "needle": "_STATUS =",
+      "question": "Which filesystem path is passed to Path for _STATUS?",
+      "expected": "/var/lib/dpkg/status",
+      "answer": "local.py:15: _STATUS = Path(\"/usr/share/doc\")",
+      "usage": {
+        "prompt_tokens": 337,
+        "completion_tokens": 15,
+        "total_tokens": 352
+      },
+      "input_sha256": "4556313a95d432f8103d5b0ad72a18da6cb5b796b4d28b9d0b8e076bf8c90f7e"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Source",
+      "run": 8,
+      "mode": "baseline",
+      "total_tokens": 2166,
+      "success": 0,
+      "file": "local.py",
+      "needle": "_STATUS =",
+      "question": "Which filesystem path is passed to Path for _STATUS?",
+      "expected": "/var/lib/dpkg/status",
+      "answer": "local_search",
+      "usage": {
+        "prompt_tokens": 2164,
+        "completion_tokens": 2,
+        "total_tokens": 2166
+      },
+      "input_sha256": "78bea66548d0bf685c47af7e3060862f7ba9ba4193936e82429a40fce4f32a2e"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Short",
+      "run": 9,
+      "mode": "baseline",
+      "total_tokens": 93,
+      "success": 1,
+      "file": "__init__.py",
+      "needle": "__version__ =",
+      "question": "What is the literal version string assigned to __version__?",
+      "expected": "0.5.0",
+      "answer": "0.5.0",
+      "usage": {
+        "prompt_tokens": 88,
+        "completion_tokens": 5,
+        "total_tokens": 93
+      },
+      "input_sha256": "f434757f43351ca9047892e3cff54099dc1771743a9880d7bf6730592c64e911"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Short",
+      "run": 9,
+      "mode": "planfirst",
+      "total_tokens": 260,
+      "success": 1,
+      "file": "__init__.py",
+      "needle": "__version__ =",
+      "question": "What is the literal version string assigned to __version__?",
+      "expected": "0.5.0",
+      "answer": "0.5.0",
+      "usage": {
+        "prompt_tokens": 255,
+        "completion_tokens": 5,
+        "total_tokens": 260
+      },
+      "input_sha256": "99bcb7cbca60da232441d47856365d693189742e48a1d66f7db77fb9c5b8360a"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Short",
+      "run": 10,
+      "mode": "planfirst",
+      "total_tokens": 243,
+      "success": 1,
+      "file": "__main__.py",
+      "needle": "from .cli",
+      "question": "What function name is imported from .cli?",
+      "expected": "main",
+      "answer": "main",
+      "usage": {
+        "prompt_tokens": 242,
+        "completion_tokens": 1,
+        "total_tokens": 243
+      },
+      "input_sha256": "425a62507ade101c22875db883d70f9033caa7a8a25e9c7f2c262b7677b2f226"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Short",
+      "run": 10,
+      "mode": "baseline",
+      "total_tokens": 76,
+      "success": 1,
+      "file": "__main__.py",
+      "needle": "from .cli",
+      "question": "What function name is imported from .cli?",
+      "expected": "main",
+      "answer": "main",
+      "usage": {
+        "prompt_tokens": 75,
+        "completion_tokens": 1,
+        "total_tokens": 76
+      },
+      "input_sha256": "f3d828252b239237a17c51cffd1277abdc7e231d482654ee98fcb60dc0a7c78f"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Short",
+      "run": 11,
+      "mode": "baseline",
+      "total_tokens": 373,
+      "success": 0,
+      "file": "manuals.py",
+      "needle": "RELEASES =",
+      "question": "What slug does RELEASES map 22.04 to?",
+      "expected": "jammy",
+      "answer": "22.04",
+      "usage": {
+        "prompt_tokens": 368,
+        "completion_tokens": 5,
+        "total_tokens": 373
+      },
+      "input_sha256": "6d1af5caed635755fbf984a2f0cbc143ea8270465a984cc000e2a5bb3159db96"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Short",
+      "run": 11,
+      "mode": "planfirst",
+      "total_tokens": 281,
+      "success": 0,
+      "file": "manuals.py",
+      "needle": "RELEASES =",
+      "question": "What slug does RELEASES map 22.04 to?",
+      "expected": "jammy",
+      "answer": "22.04",
+      "usage": {
+        "prompt_tokens": 276,
+        "completion_tokens": 5,
+        "total_tokens": 281
+      },
+      "input_sha256": "92a98fb24731ba941af194f92f1c82cd85ce462e2c6002e0369f235eb76371bf"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Short",
+      "run": 12,
+      "mode": "planfirst",
+      "total_tokens": 281,
+      "success": 0,
+      "file": "manuals.py",
+      "needle": "RELEASES =",
+      "question": "What slug does RELEASES map 24.04 to?",
+      "expected": "noble",
+      "answer": "24.04",
+      "usage": {
+        "prompt_tokens": 276,
+        "completion_tokens": 5,
+        "total_tokens": 281
+      },
+      "input_sha256": "a28ec869ff65d1f9b42323ae6129a7646fd44806c6bdc9ba0fcfee16be090626"
+    },
+    {
+      "model": "Qwen2.5-Coder-0.5B-Instruct-Q4_K_M",
+      "task": "Short",
+      "run": 12,
+      "mode": "baseline",
+      "total_tokens": 373,
+      "success": 0,
+      "file": "manuals.py",
+      "needle": "RELEASES =",
+      "question": "What slug does RELEASES map 24.04 to?",
+      "expected": "noble",
+      "answer": "24.04",
+      "usage": {
+        "prompt_tokens": 368,
+        "completion_tokens": 5,
+        "total_tokens": 373
+      },
+      "input_sha256": "7c590d76a885171a33ef9f670664305cbf3643fded100e3c9642d14af0919fa4"
+    }
+  ]
+}

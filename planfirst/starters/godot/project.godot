@@ -1,0 +1,17 @@
+; Open with Godot 4.x
+config_version=5
+[application]
+config/name="Yörünge • Orbit"
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=720
+window/size/viewport_height=1080
+window/size/window_width_override=480
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/handheld/orientation=1
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.048,0.115,0.137,1)

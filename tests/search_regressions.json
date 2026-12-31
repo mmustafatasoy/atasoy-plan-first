@@ -1,0 +1,138 @@
+[
+  {
+    "id": "dns",
+    "query": "Sunucuya IP ile giriyorum ama alan adı için DNS yanıtı alamıyorum, neyi kontrol edeyim?"
+  },
+  {
+    "id": "inodes",
+    "query": "Disk dolu diyor ama 90 GB boşum var, inode sayısı tükenmiş olabilir mi?"
+  },
+  {
+    "id": "thermal-readings",
+    "query": "CPU kullanımı düşük ama işlemcim 98 dereceyi görüyor, ısıyı nasıl teyit ederim?"
+  },
+  {
+    "id": "docker-port",
+    "query": "Docker içinde sayfa açılırken ana makineden port 80 ile bağlanamıyorum, port eşlemesini nasıl görürüm?"
+  },
+  {
+    "id": "godot-audio",
+    "query": "Ubuntu'da hoparlörden ses geliyor ama Godot oyunumda ses çıkmıyor, hangi ses kanalına bakayım?"
+  },
+  {
+    "id": "backup-compare",
+    "query": "Kopyaladığım yedeğin orijinaliyle birebir tuttuğunu içeriğini göstermeden nasıl anlayabilirim?"
+  },
+  {
+    "id": "thread-count",
+    "query": "Sunucudaki tek bir süreç kaç iş parçacığı kullanıyor, bunu nasıl sayarım?"
+  },
+  {
+    "id": "android-rotation",
+    "query": "Android uygulamamda ekranı yatay çevirince doldurduğum form sıfırlanıyor, nedeni ne olabilir?"
+  },
+  {
+    "id": "sql-join",
+    "query": "İki tabloyu JOIN ile birleştirince her sipariş birkaç satır oluyor, kayıtlar neden çoğalıyor?"
+  },
+  {
+    "id": "systemd-service",
+    "query": "Ubuntu'da sistem açılıyor fakat servis başlamıyor, arızayı hangi kayıttan anlarım?"
+  },
+  {
+    "id": "python-import",
+    "query": "Aynı Python dosyası terminalde çalışıyor, editörde ModuleNotFoundError alıyorum. Sebebi ne olabilir?"
+  },
+  {
+    "id": "git-conflict",
+    "query": "İki dalı birleştirirken Git çakışma çıkardı, hangi dosyalarda kaldığını nasıl göreyim?"
+  },
+  {
+    "id": "inodes",
+    "query": "Ubuntu sunucumda 40 GB boş yer görünüyor ama yeni dosya oluşturamıyorum, neden?"
+  },
+  {
+    "id": "dns",
+    "query": "İnternet bağlantım var, IP adresine ulaşabiliyorum ama alan adları açılmıyor. Nereden başlamalıyım?"
+  },
+  {
+    "id": "git-ignore",
+    "query": "Yeni eklediğim dosya Git durum ekranında hiç görünmüyor, sebebi ne olabilir?"
+  },
+  {
+    "id": "web-box",
+    "query": "Telefon ekranında ürün kartları sağa taşıyor ve sayfayı yana kaydırmam gerekiyor. CSS tarafında neyi incelemeliyim?"
+  },
+  {
+    "id": "godot-no-collision",
+    "query": "Godot oyununda karakter duvara çarpmadan doğrudan içinden geçiyor. Hangi ayarlar buna yol açabilir?"
+  },
+  {
+    "id": "android-rotation",
+    "query": "Android uygulamamda telefonu yatay çevirince doldurduğum form tamamen siliniyor. Bunun nedeni ne olabilir?"
+  },
+  {
+    "id": "disk-space",
+    "query": "My Linux server says the filesystem is full even after I removed several large files. What should I inspect?"
+  },
+  {
+    "id": "dns",
+    "query": "Why does my Ubuntu machine intermittently fail to resolve hostnames while the network connection stays active?"
+  },
+  {
+    "id": "git-detached",
+    "query": "I switched to an old commit and now Git says I am not on a branch. How do I understand this state?"
+  },
+  {
+    "id": "web-layers",
+    "query": "Why does my navigation dropdown appear underneath the main banner even with a very high z-index?"
+  },
+  {
+    "id": "godot-delta",
+    "query": "My Godot character moves twice as fast on a 120 Hz display as on a 60 Hz display. What am I missing?"
+  },
+  {
+    "id": "android-anr",
+    "query": "The Android app freezes whenever I open a large inventory and eventually displays a wait or close dialog. What should I check first?"
+  },
+  {
+    "id": "apt-lock",
+    "query": "Ubuntu güncellemesi neden kilit bekliyor?"
+  },
+  {
+    "id": "dns",
+    "query": "Ubuntu connects but cannot resolve domain names. Why?"
+  },
+  {
+    "id": "git-ignore",
+    "query": "Git yeni dosyamı neden görmüyor?"
+  },
+  {
+    "id": "git-detached",
+    "query": "Why did Git lose my branch after checkout?"
+  },
+  {
+    "id": "python-import",
+    "query": "Python kurduğum modülü neden bulamıyor?"
+  },
+  {
+    "id": "pytest-discovery",
+    "query": "Why does pytest find zero tests?"
+  },
+  {
+    "id": "apk-downgrade",
+    "query": "Android güncellemeyi neden eski sürüm sayıyor?"
+  },
+  {
+    "id": "android-usb",
+    "query": "Why can't ADB access my USB device?"
+  },
+  {
+    "id": "godot-root",
+    "query": "Godot projeyi terminalden neden bulamıyor?"
+  },
+  {
+    "id": "godot-resource",
+    "query": "Why are Godot textures missing after export?"
+  }
+]

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Atasoy Plan First · Token</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:0 5% 36px;max-width:1260px;font:16px system-ui,sans-serif;color:#17352a;background:#f6f7f2}
+header,section,.spread,.tools,.strip,.legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.spread{justify-content:space-between}header{padding:20px 0;border-bottom:1px solid #d7dfd4}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.05em;font-size:1.16rem}
+.tag{font-size:.76rem;color:#50645b}h1{font-size:clamp(2rem,5vw,3.45rem);letter-spacing:-.06em;margin:32px 0 6px;line-height:1.12}
+p{line-height:1.55;margin:4px 0;color:#496453;max-width:70ch}
+button,select,.file{appearance:none;background:white;border:1px solid #b5cabb;border-radius:10px;padding:11px 16px;font:600 .93rem system-ui;color:inherit;cursor:pointer;max-width:100%;min-height:44px}
+.file{background:#145943;color:white;border-color:#145943;position:relative;overflow:hidden}
+.file input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+button:focus-visible,.file:focus-within,select:focus-visible{outline:3px solid #b66800;outline-offset:3px}
+#mode{padding:12px 15px;border-radius:12px;background:#e8eed9;margin:18px 0;color:#28472b;font-size:.92rem}
+#mode.demo{background:#fff1cc;color:#794810}
+#error{color:#8e3019;font-weight:650}
+.strip{margin:26px 0 10px;justify-content:space-between}
+select{padding-right:36px;background:white}
+#metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0 22px}
+.metric,article{border-radius:17px;border:1px solid #dae4dc;background:white;padding:20px;min-width:0}
+.metric strong{display:block;overflow-wrap:anywhere;font-size:clamp(1.6rem,3.2vw,2.55rem);letter-spacing:-.04em}
+.metric span{color:#4a6859;font-size:.89rem}.metric:first-child{background:#193f32;color:white}.metric:first-child span{color:#d6eca7}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:15px}
+article{overflow-wrap:anywhere}h2{font-size:1.35rem;letter-spacing:-.04em;margin:0}
+.caption,.legend{font-size:.82rem;color:#4d6c59}
+.bar{height:13px;border-radius:6px;background:#ebf0e9;margin:7px 0 14px;overflow:hidden}
+.bar i{display:block;height:100%;background:#738e83;border-radius:6px}
+.bar.new i{background:#0a7452}.legend i{display:inline-block;width:12px;height:12px;background:#738e83;border-radius:3px;margin-right:5px}.legend span+span i{background:#0a7452}
+.delta,.warn{border-radius:8px;background:#e1f4db;padding:6px 9px;color:#135536;font-size:.87rem;font-weight:650}
+.bad,.warn{background:#fff0db;color:#823710}.warn{margin-top:10px;display:block;line-height:1.45}
+.line{border-top:1px solid #e3ebe4;padding:10px 0;font-size:.9rem}
+.space{margin-top:17px}
+details{margin-top:22px;background:white;border:1px solid #dbe5dc;border-radius:13px;padding:15px}
+summary{font-weight:700;cursor:pointer}code{overflow-wrap:anywhere;display:inline-block;margin:12px 0}
+footer{margin-top:18px;font-size:.85rem;color:#486051}
+[hidden]{display:none!important}
+@media(max-width:650px){body{padding-inline:4%}.tag{display:none}header{padding:15px 0}.brand{font-size:1.07rem}
+.metric,article{padding:15px}#metrics{grid-template-columns:1fr 1fr;gap:8px}.metric:first-child{grid-column:1/-1}
+.metric strong{font-size:1.7rem}.metric span{font-size:.82rem}.tools{gap:8px}.strip{margin-top:20px}.legend{gap:9px}.line{gap:6px}}
+.strip label{min-width:0;max-width:100%;grid-template-columns:minmax(0,1fr)}
+#models{min-width:0;max-width:100%}
+@media(max-width:450px){.strip label{display:grid;gap:6px;width:100%}#models{width:100%}}
+</style>
+</head>
+<body>
+<header><div class="brand"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#174d3e"/><path d="M8 25 17 9h6l-9 16zm11 0 5-9 5 9z" fill="#d4f68c"/></svg>Atasoy Plan First <span class="tag">v0.5.0</span></div><button id="lang">EN</button></header>
+<main>
+<h1 id="title"></h1>
+<p id="intro"></p>
+<div id="mode" role="status"></div>
+<div class="tools"><label class="file"><span id="load"></span><input type="file" accept=".csv,text/csv" id="upload"></label><button id="reset"></button></div>
+<p id="error" role="alert" hidden></p>
+<div class="strip"><label><span id="filter"></span> <select id="models"></select></label>
+<div class="legend"><span><i></i><b id="base"></b></span><span><i></i>Plan First</span></div></div>
+<div id="metrics"></div>
+<div id="cards"></div>
+<details><summary id="format"></summary><code>model,task,run,mode,total_tokens,success</code><p id="how"></p></details>
+</main><footer id="foot"></footer>
+<script>
+const initial=__GROUPS__, sample=__DEMO__;
+function parseCSV(input){
+ const rows=[];let row=[],part='',quoted=false,closed=false;
+ input=input.replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n');
+ for(let n=0;n<=input.length;n++){
+  const c=n===input.length?'\n':input[n];
+  if(quoted){
+   if(c==='"' && input[n+1]==='"'){part+='"';n++}
+   else if(c==='"'){quoted=false;closed=true}
+   else part+=c;
+  }else if(c===','||c==='\n'){
+   row.push(part.trim());part='';closed=false;
+   if(row.length>6)throw Error('columns');
+   if(c==='\n'){if(row.length>1||row[0])rows.push(row);row=[]}
+  }else if(closed){throw Error('quote')}
+  else if(c==='"'&&!part){quoted=true}
+  else part+=c;
+  if(rows.length>20001||part.length>1024)throw Error('limit');
+ }
+ if(quoted || JSON.stringify(rows.shift())!==JSON.stringify('model,task,run,mode,total_tokens,success'.split(','))||!rows.length)throw Error('header');
+ const groups=new Map();
+ for(const values of rows){
+  const [model,task,run,mode,total,success]=values;
+  if(values.length!==6||![model,task,run].every(v=>v.length>0&&v.length<=100&&!/[\x00-\x1f\x7f]/.test(v))
+    ||!['baseline','planfirst'].includes(mode)||!/^[01]$/.test(success)
+    ||!/^\d{1,11}$/.test(total)||!Number(total))throw Error('invalid');
+  const key=JSON.stringify([model,task]);
+  if(!groups.has(key))groups.set(key,{model,task,runs:new Map()});
+  if(groups.size>250)throw Error('limit');
+  const runs=groups.get(key).runs;
+  if(!runs.has(run))runs.set(run,{});
+  if(runs.get(run)[mode])throw Error('duplicate');
+  runs.get(run)[mode]={n:Number(total),ok:Number(success)};
+ }
+ return [...groups.values()].map(({model,task,runs})=>{
+  const pairs=[...runs.values()],n=pairs.length;
+  if(pairs.some(p=>!p.baseline||!p.planfirst))throw Error('pairs');
+  const result={model,task,pairs:n,regressions:pairs.filter(p=>p.baseline.ok>p.planfirst.ok).length};
+  for(const mode of ['baseline','planfirst']){
+   const scores=pairs.map(p=>p[mode].n).sort((a,b)=>a-b);
+   const wins=pairs.reduce((s,p)=>s+p[mode].ok,0),total=scores.reduce((s,v)=>s+v,0);
+   const median=(scores[Math.floor((n-1)/2)]+scores[Math.floor(n/2)])/2;
+   result[mode]={wins,total,median,per_success:wins?Number((total/wins).toFixed(2)):null};
+  }
+  result.median_saving_pct=Number(((result.baseline.median-result.planfirst.median)*100/result.baseline.median).toFixed(2));
+  return result
+ });
+}
+const el=id=>document.getElementById(id);
+let groups=initial, isDemo=sample, tr=true, imported=false;
+const t=(a,b)=>tr?a:b;
+function put(id,s){el(id).textContent=s}
+function add(parent,name,cls='',text=''){const b=document.createElement(name);b.className=cls;b.textContent=text;parent.appendChild(b);return b}
+const fmt=n=>n==null?'—':n.toLocaleString(tr?'tr-TR':'en-US',{maximumFractionDigits:2});
+function draw(){
+ document.documentElement.lang=t('tr','en');
+ put('lang',t('EN','TR'));put('title',t('Token tüketimi','Token usage'));
+ put('intro',t('Aynı model ve görevde token sayısı ile başarıyı birlikte karşılaştır.','Compare token totals and task success on the same model and task.'));
+ put('load',t('CSV aç','Open CSV'));put('reset',t('İlk verilere dön','Reset'));el('reset').disabled=!imported;
+ put('mode',isDemo?t('Örnek veri · Tüm sayılar kurgusaldır. Gerçek tasarruf ölçümü yapılmadı.','Sample data · All numbers are fictional. No measured savings are claimed.'):t('Yerel rapor · Değerler verilen CSV dosyasından alındı.','Local report · Values come from the supplied CSV.'));
+ el('mode').className=isDemo?'demo':'';
+ put('filter',t('Model','Model'));put('base',t('Standart','Baseline'));
+ const selected=el('models').value;el('models').replaceChildren();
+ add(el('models'),'option','',t('Tüm modeller ▾','All models ▾')).value='';
+ for(const m of new Set(groups.map(g=>g.model)))add(el('models'),'option','',m).value=m;
+ el('models').value=groups.some(g=>g.model===selected)?selected:'';
+ const list=groups.filter(g=>!el('models').value||g.model===el('models').value);
+ const sum=fn=>list.reduce((s,g)=>s+fn(g),0);
+ el('metrics').replaceChildren();
+ for(const [n,label] of [[sum(g=>g.pairs),t('Eşleşmiş deneme','Matched trials')],[sum(g=>g.planfirst.total),t('Plan First toplam token','Plan First total tokens')],[sum(g=>g.regressions),t('Başarı kaybı yaşanan çift','Pairs with lost success')]]){
+  const b=add(el('metrics'),'div','metric');add(b,'strong','',fmt(n));add(b,'span','',label)
+ }
+ el('cards').replaceChildren();
+ for(const g of list){
+  const a=g.baseline,b=g.planfirst,card=add(el('cards'),'article');
+  const top=add(card,'div','spread');add(top,'h2','',g.task);
+  const delta=g.median_saving_pct;
+  add(top,'span',delta<0||g.regressions?'delta bad':'delta',(delta>0?'−':delta<0?'+':'')+fmt(Math.abs(delta))+'%');
+  add(card,'div','caption',g.model+' · '+g.pairs+t(' çift',' pairs'));
+  for(const [label,item,cls] of [[t('Standart','Baseline'),a,''],['Plan First',b,'new']]){
+   const line=add(card,'div','spread space');add(line,'span','caption',label+' · '+t('medyan','median'));add(line,'strong','',fmt(item.median));
+   const fill=add(add(card,'div','bar '+cls),'i');fill.style.width=(item.median/Math.max(a.median,b.median)*100)+'%';
+  }
+  for(const [label,values] of [[t('Başarılı deneme','Successes'),a.wins+'/'+g.pairs+' → '+b.wins+'/'+g.pairs],[t('Başarı başına token','Tokens per success'),fmt(a.per_success)+' → '+fmt(b.per_success)]]){
+   const line=add(card,'div','line spread');add(line,'span','',label);add(line,'strong','',values);
+  }
+  if(g.regressions)add(card,'div','warn',g.regressions+t(' denemede başarı kaybı var.',' previously successful run(s) failed.'));
+  if(g.pairs<3)add(card,'div','warn',t('Üçten az çift var. Sonucu genelleme.','Fewer than three pairs. Avoid generalizing.'));
+ }
+ put('format',t('Dosya biçimi ve hesaplama','File format and calculations'));
+ put('how',t('Her model, görev ve koşu için baseline ve planfirst satırı gir. total_tokens sağlayıcının bildirdiği toplamdır. success alanı 1 veya 0 olmalı. Yüzde değişim token medyanlarına dayanır. Başarı başına token, başarısız denemeler dahil toplam tüketimin başarı sayısına bölümüdür. Başarı yoksa çizgi görünür.','Pair one baseline and one planfirst row per model, task and run. Use the provider total and 1 or 0 for success. Percent change uses token medians. Tokens per success includes failed attempts in the total. A dash means there were no successes.'));
+ put('foot',t('CSV tarayıcında işlenir. Dosya gönderilmez. En fazla 4 MiB ve 20.000 satır.','CSV stays in this browser. Limit 4 MiB and 20,000 rows.'));
+}
+el('models').onchange=draw;
+el('lang').onclick=()=>{tr=!tr;draw()};
+el('reset').onclick=()=>{groups=initial;isDemo=sample;imported=false;el('error').hidden=true;el('models').value='';draw()};
+el('upload').onchange=async e=>{
+ const f=e.target.files[0];if(!f)return;
+ try{
+  if(f.size>4194304)throw Error('size');
+  const input=new TextDecoder('utf-8',{fatal:true}).decode(await f.arrayBuffer());
+  groups=parseCSV(input);isDemo=f.name==='usage-demo.csv';imported=true;el('error').hidden=true;el('models').value='';draw()
+ }catch{
+  put('error',t('CSV açılamadı. Başlığı, her denemenin iki satırını ve boyutu kontrol et. Önceki veriler gösteriliyor.','Could not read the CSV. Check header, paired rows and size. Previous data is still shown.'));el('error').hidden=false
+ }finally{e.target.value=''}
+};
+draw();
+</script></body></html>

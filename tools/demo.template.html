@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<title>Atasoy • Plan First</title>
+<style>
+*{box-sizing:border-box}html{font:16px system-ui,-apple-system,sans-serif;color:#192f28;background:#f5f6f1}
+body{margin:0}main,header,footer{width:min(1140px,92%);margin:auto}
+header,footer,.row,button,.brand,.status,.search,.actions{display:flex;align-items:center;gap:10px}
+header,footer,.row{justify-content:space-between}header{padding:21px 0;border-bottom:1px solid #d6dcd1}
+.brand{font-size:1.25rem;letter-spacing:-.06em;font-weight:810}.brand b{color:#057353}.mark{height:36px;width:36px}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;border-radius:9px;background:transparent;min-height:42px;padding:8px 13px;justify-content:center;line-height:1.4;font-weight:610;font-size:.89rem}
+:focus-visible{outline:3px solid #bc6205;outline-offset:3px}
+.status,.meta{font:600 .75rem ui-monospace,monospace;color:#45655c}.dot{display:inline-block;width:7px;height:7px;background:#16906c;border-radius:100%}
+#lang,#copy{border:1px solid #c7d3ca;background:white}button:hover,#copy:hover,#lang:hover{background:#e6f0e9}
+h1,h2,p{margin:0}h1{font-size:clamp(2.05rem,2.2vw + 1.6rem,3.4rem);line-height:1.1;letter-spacing:-.055em}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:24px;margin:34px 0 28px}
+.intro p{color:#4c655c;max-width:51ch;margin-top:10px;font-size:.98rem;line-height:1.5}
+.search{min-width:0;background:white;border:1px solid #b5c6bc;border-radius:15px;padding:7px 8px 7px 18px;box-shadow:0 4px 10px #1b403107;gap:13px}
+.search:focus-within{border-color:#058460;box-shadow:0 0 0 3px #04846020}
+.search input{width:100%;min-width:0;flex:1;background:transparent;outline:none;border:none;padding:6px 0}
+.search input::-webkit-search-cancel-button{display:none}
+.search svg{width:21px;height:21px;flex-shrink:0}#reset{font-size:1.25rem;line-height:1;padding:5px 12px}
+.content{display:grid;grid-template-columns:minmax(300px,.9fr) minmax(0,1.8fr);gap:22px}
+nav,article{background:white;border:1px solid #dce2d7;border-radius:22px;min-width:0}
+nav{padding:10px 12px 12px;align-self:start}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;padding:5px;border:1px solid #dce2d7;border-radius:15px;background:#fff;margin-bottom:14px}
+.tabs button{padding:6px 2px;gap:6px}.tabs small{color:#537269;font:500 .75rem ui-monospace,monospace}
+.tabs button[aria-pressed=true],#helped{background:#164d3e;color:white}
+.tabs button[aria-pressed=true] small{color:#ddf6c3}
+#helped:hover{background:#226751}
+#list{margin-top:6px;overflow:auto;max-height:455px;scrollbar-width:thin;scrollbar-color:#cedad1 transparent}
+#list button{width:100%;justify-content:flex-start;text-align:left;gap:13px;font-weight:510;padding:13px 11px}
+#list button[aria-pressed=true]{color:#155341;background:#dcf4e7;font-weight:710}
+#list small{font: .77rem ui-monospace,monospace;color:#537269}
+nav .row{margin:5px 4px 1px;padding:6px 3px 0}
+article{display:flex;flex-direction:column;padding:clamp(18px,3vw,36px);position:relative;box-shadow:0 7px 24px #1f341a04}
+.meta{letter-spacing:.07em;text-transform:uppercase;color:#276151;overflow-wrap:anywhere}
+.top{display:flex;gap:13px;align-items:center}.icon{display:grid;place-items:center;width:43px;height:43px;background:#d4f68c;border-radius:13px;flex-shrink:0}
+h2{font-size:clamp(1.45rem,1.32rem + 1vw,2.05rem);letter-spacing:-.04em;line-height:1.2;margin:16px 0 20px}
+h3{font-size:.95rem;margin:0 0 5px;letter-spacing:-.01em}
+section p{line-height:1.58;font-size:1rem;color:#41594f;overflow-wrap:anywhere}
+.terminal{background:#142e27;border-radius:15px;color:#e6faf1;margin:21px 0;padding:16px 20px}
+.terminal .row{font:.77rem ui-monospace,monospace;color:#bad1c4;gap:18px}
+.terminal pre{margin:12px 0 3px;white-space:pre-wrap;overflow-wrap:anywhere;font: .94rem/1.7 ui-monospace,monospace;color:#d8faa2}
+#footnote{font-size:.8rem;margin-top:8px;color:#5c7268}
+.actions{margin-top:auto;flex-wrap:wrap;padding-top:26px}.actions a{margin-right:auto}
+a{color:#046044;text-underline-offset:4px;font-weight:650;overflow-wrap:anywhere}
+#feedback{font-size:.91rem;background:#eff9dd;border-radius:10px;padding:12px 16px;margin-top:16px;line-height:1.55}
+#empty{padding:30px 24px;background:white;border-radius:20px}
+footer{color:#547062;font-size:.83rem;padding:20px 0 26px;line-height:1.5}
+[hidden]{display:none!important}
+@media(max-width:810px){
+header{padding:13px 0}.brand{font-size:1.07rem}.mark{width:31px;height:31px}
+.intro,.content{grid-template-columns:minmax(0,1fr);gap:12px}.intro{margin:22px 0 14px}.intro p{font-size:.92rem;margin-top:6px}
+nav{padding:8px 10px;border-radius:15px}.tabs{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:10px;padding:4px;gap:3px}.tabs button{min-height:38px;font-size:.85rem}#list{display:flex;max-height:none;gap:7px;overflow-x:auto}
+#list button{width:auto;max-width:90%;flex-shrink:0;white-space:normal;padding:8px 12px;border:1px solid #dde5de}#list small{display:none}
+nav .row{margin-top:0}article{padding:19px;border-radius:17px}.terminal{padding:14px}.terminal pre{font-size:.85rem}
+.actions{gap:8px}.actions a{width:100%;margin-bottom:6px}#copy,#helped{flex:1;padding-inline:8px}
+footer{flex-wrap:wrap}.status span:nth-child(2){display:none}h2{margin:12px 0}}
+.examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.disclosure{background:#e3efe6;padding:12px 16px;min-height:52px;justify-content:flex-start;color:#174d3e;border:1px solid #cedfd4;border-radius:13px}
+.disclosure[aria-expanded=true],.disclosure:hover{background:#d2e9db}
+.disclosure svg{width:20px;height:20px;flex:none}
+.disclosure::after{content:"+";margin-left:auto;font-size:1.3rem;font-weight:450;line-height:1}
+.disclosure[aria-expanded=true]::after{content:"−"}
+#diagnosis{background:#fcf1dd;color:#713f12;border-color:#ecdbbe}
+#diagnosis:hover,#diagnosis[aria-expanded=true]{background:#f9e5c2}
+.panel{grid-column:1/-1;background:white;padding:16px 20px;border:1px solid #dce2d7;border-radius:16px}
+.panel p{max-width:78ch;line-height:1.5}.panel .row{flex-wrap:wrap;gap:8px}
+#stepTitle{font-size:1.2rem;margin:9px 0}
+#stepInfo{color:#436259;line-height:1.5;font-size:.95rem;margin-bottom:14px}
+#trace,#facts{background:#edf3ed;border-radius:10px;padding:12px 16px;white-space:pre-wrap;overflow-wrap:anywhere;font: .94rem/1.55 ui-monospace,monospace}
+#next,#openGuide{background:#174d3e;color:white}#previous:disabled{opacity:.5;cursor:default}
+#demoNote,#caseNote{margin-top:10px;font-size:.81rem;color:#4f6252}
+#caseError{font-size:1rem;overflow-wrap:anywhere}
+#cases{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+#cases button{border:1px solid #dfddd5;padding:8px 12px;font-size:.86rem}
+#cases button[aria-pressed=true]{background:#7b440f;color:#fff;border-color:transparent}
+#facts{background:#f9f3e9;color:#6a411c}
+.outcome{display:flex;align-items:center;gap:16px;justify-content:space-between;margin-top:12px}
+#caseStatus{display:block;margin-bottom:5px;color:#78430a}
+#openGuide{flex:none}
+@media(max-width:810px){
+ .examples{gap:8px;margin-bottom:10px}.disclosure{padding:8px 12px;min-height:44px;font-size:.85rem;gap:6px}
+ .panel{padding:14px}.outcome{align-items:start;flex-direction:column;gap:10px}
+ #cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ #cases button{padding:6px;font-size:.8rem}
+}
+@media(max-width:510px){
+ #list button{font-size:.83rem;max-width:84%}.status{gap:5px}.brand{gap:6px}.brand span{font-size:1rem}
+ .tabs button{font-size:.79rem;gap:4px;min-height:38px}.tabs small{font-size:.66rem}
+ .disclosure{padding:8px;font-size:.8rem}.disclosure svg{width:17px;height:17px}
+ .intro p{font-size:.88rem}h1{font-size:1.85rem}
+}
+@media(max-width:390px){.tabs small,.disclosure svg{display:none}.tabs button{font-size:.77rem}.disclosure{gap:3px}}
+@media(max-width:345px){.brand .mark{display:none}.tabs button{font-size:.7rem}.disclosure{font-size:.74rem}.actions{flex-direction:column;align-items:stretch}}
+</style></head>
+<body>
+<header>
+<div class="brand"><svg class="mark" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#174d3e"/><path d="M8 25 17 9h6l-9 16zm11 0 5-9 5 9z" fill="#d4f68c"/></svg><span>Atasoy <b>Plan First</b></span></div>
+<div class="status"><i class="dot"></i><span id="offline"></span> v__VERSION__ <button id="lang" lang="en">EN</button></div>
+</header>
+<main>
+<div class="intro"><div><h1 id="headline"></h1><p id="sub"></p></div>
+<div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" type="search" maxlength="180" autocomplete="off" spellcheck="false"><button id="reset">×</button></div></div>
+<div class="examples">
+<button id="walk" class="disclosure" aria-controls="demoBody" aria-expanded="false">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="m10 10 5 3-5 3z"/></svg>
+<span id="demoHeading"></span></button>
+<button id="diagnosis" class="disclosure" aria-controls="diagnosisBody" aria-expanded="false">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg>
+<span id="caseHeading"></span></button>
+<div class="panel" id="demoBody" hidden>
+<div class="row"><span id="stepCount" class="meta"></span><div class="row"><button id="previous"></button><button id="next"></button></div></div>
+<div aria-live="polite"><h3 id="stepTitle"></h3><p id="stepInfo"></p><div id="trace"></div></div>
+<p id="demoNote"></p></div>
+<div class="panel" id="diagnosisBody" hidden>
+<h3 id="caseError"></h3><p id="caseNote"></p>
+<div id="cases" role="group"></div>
+<div aria-live="polite"><div id="facts"></div><div class="outcome"><div><strong id="caseStatus"></strong>
+<p id="caseExplanation"></p></div><button id="openGuide"></button></div></div>
+</div>
+</div>
+<div class="tabs" id="tabs" role="group"></div>
+<div class="content">
+<nav><div id="list"></div><div class="row"><span class="status" id="count" role="status"></span><span class="status" id="hint"></span></div></nav>
+<article id="guide" aria-live="polite">
+<div class="top"><span class="icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="m4 6 6 6-6 6m9-2h7"/></svg></span><span class="meta" id="category"></span></div>
+<h2 id="title" tabindex="-1"></h2>
+<section><h3 id="first"></h3><p id="check"></p></section>
+<div class="terminal"><div class="row"><span id="cmdLabel"></span><span aria-hidden="true">● ● ●</span></div><pre id="cmd"></pre></div>
+<section><h3 id="verifyLabel"></h3><p id="verify"></p><p id="footnote"></p></section>
+<div class="actions"><a target="_blank" rel="noopener noreferrer" id="source" href="#"></a><button id="copy"></button><button id="helped"></button></div>
+<div id="feedback" role="status" hidden></div>
+</article><section id="empty" hidden></section></div>
+</main>
+<footer><span id="privacy"></span><span>Atasoy Yazılım · MIT</span></footer>
+<script>
+const data=__DATA__,repo='__REPO__',by=id=>document.getElementById(id);
+let language='tr',pack='all',current='dns';
+const t=(tr,en)=>language==='tr'?tr:en;
+function put(id,text){by(id).textContent=text}
+function norm(s){
+ return (s.toLowerCase().replaceAll('ı','i').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').match(/[a-z0-9]+/g)||[]).join(' ')
+}
+const noise=new Set('the on in and a is an my for ve bir da de ile bu icin ne neden nasil why how linux ubuntu'.split(' '));
+const commonWords=new Set([...noise,...'that it of and with after before are at i while only from does this cant cannot can have out my which not olsun hangi sonrasinda acik olarak yok olsa her zaman hatasi sonucu sorun hata problem off dosya file ama var birsey her sadece seyi orada sonra ilgili yeni eski hangi bazi olarak belli oluyor oldugu yani yuzden nasil neden sadece neden artik gibi yapmak istiyorum aliyorum diyor zaman icinde gorunuyor kac sorun nedir diye basina'.split(' ')]);
+const frequency=new Map();
+const [shortcuts,roots,endings]=__NORMALIZER__;
+const languageMap=new Map(Object.entries(shortcuts));
+for(const root of roots)for(const suffix of endings){
+ const key=root+suffix;
+ if(!languageMap.has(key))languageMap.set(key,languageMap.get(root)||root)
+}
+const variant=s=>s.split(' ').map(w=>languageMap.get(w)||w).join(' ');
+const prepare=(g,convert,original)=>{
+ const names=[g.id,g.title_en,g.title_tr].map(convert);
+ const aliases=[g.id,...g.terms].map(k=>{
+  const phrase=convert(k);return [phrase,[...new Set(phrase.split(' '))]]
+ });
+ const vocab=new Set([...names,...aliases.map(a=>a[0])].join(' ').split(' ').filter(w=>w.length>=3&&!commonWords.has(w)));
+ if(original)for(const w of vocab)frequency.set(w,(frequency.get(w)||0)+1);
+ return {names,aliases,vocab}
+};
+const index=new Map(data.map(g=>[g,{raw:prepare(g,norm,true),alt:prepare(g,t=>variant(norm(t)),false)}]));
+function rawScore(g,q,words,record){
+ if(!q)return 1;
+ const {names,aliases,vocab}=record;
+ if(names.includes(q))return 10000;
+
+ if(![...words].some(w=>!noise.has(w)))return g.pack==='linux'?1:0;
+ let quality=0;const seen=new Set();
+ for(const [phrase,pieces] of aliases){
+   if(!pieces.some(w=>!noise.has(w)))continue;
+   if(pieces.every(w=>words.has(w))){
+     if(phrase===q)return 9000;
+     let exact=(' '+q+' ').includes(' '+phrase+' ');
+     if(!exact){
+       const tokens=q.split(' '),span=pieces.length+(pieces.length<3?3:9);
+       if(!tokens.some((_,i)=>pieces.every(w=>tokens.slice(i,i+span).includes(w))))continue;
+       exact=(' '+tokens.filter(w=>!/^\d+$/.test(w)).join(' ')+' ').includes(' '+phrase+' ');
+     }
+     quality=Math.max(quality,12*pieces.length+3*Number(exact)+Math.min(6,phrase.length/5)-(exact?0:4));
+     pieces.forEach(w=>seen.add(w));
+   }
+ }
+ let rating=quality+Math.min(seen.size,6);
+ if(seen.size===1&&frequency.get([...seen][0])===1)rating=Math.max(rating,20);
+ if(rating<20&&words.size>=3){
+  const shared=[...words].filter(w=>vocab.has(w)).sort();
+  if(shared.length>=2){
+   const weight=shared.reduce((s,w)=>s+3/(3+(frequency.get(w)||0)),0);
+   rating=Math.max(rating,17+Math.min(2.9,weight+0.3*shared.length));
+  }
+ }
+ if(rating)return rating;
+ if(names.some(n=>n.includes(q))||aliases.some(([p])=>p.includes(q)))return 3;
+ return 0
+}
+let lastInput='';
+let currentWords=new Set(),localized='',alternateWords=new Set();
+function score(g,q){
+ if(!q)return 1;
+ if(lastInput!==q){
+  lastInput=q;currentWords=new Set(q.split(' '));
+  localized=variant(q);alternateWords=new Set(localized.split(' '))
+ }
+ const {raw,alt}=index.get(g);
+ const a=rawScore(g,q,currentWords,raw);
+ if(a>=9000)return a;
+ const b=rawScore(g,localized,alternateWords,alt);
+ return Math.max(a,b>=9000?45:b*.94)
+}
+const steps=__STEPS__,diagnosis=__DIAGNOSIS__;
+const counts=Object.fromEntries([...new Set(data.map(g=>g.pack))].map(pack=>[pack,data.filter(g=>g.pack===pack).length]));
+function button(label,enabled,click){
+ const b=document.createElement('button');b.textContent=label;b.setAttribute('aria-pressed',String(enabled));b.onclick=click;return b
+}
+
+
+let position=0;
+function showStep(){
+ const row=steps[position];
+ const titles=[
+  t('Projeyi tanı','Inspect the project'),t('Aynı projeyi tekrar tara','Scan unchanged files'),
+  t('Tek dosya değişiyor','One file changes'),t('İlk hata','First failure'),
+  t('Aynı hata tekrarlanıyor','Same failure again'),t('Üçüncü deneme durduruldu','Third attempt stopped'),
+  t('Koşullar değişti','Conditions changed')
+ ];
+ const notes=[
+  t('Python ve TypeScript projesindeki iki yapılandırma dosyası incelendi.','Two manifests were inspected in a Python and TypeScript project.'),
+  t('İçerik aynı kaldığı için iki sınıflandırma da önbellekten geldi.','Both classifications were reused after checking the file contents.'),
+  t('package.json içinde React yerine Vue var. Yalnızca bu dosya yeniden sınıflandırıldı.','Vue replaced React in package.json. Only this manifest was reclassified.'),
+  t('Örnek birim testi için ModuleNotFoundError bildirildi.','A ModuleNotFoundError was reported for the sample unit test.'),
+  t('İşlem numarası farklı olsa da hata aynı. Üçüncü denemeyi önlemek için engel etkin.','A different process ID still gives the same error. The stop rule is now active.'),
+  t('Aynı adım için tekrar plan istenince öneri verilmedi. Önce eksik modül ve ortam kontrol edilmeli.','The same action is blocked. Inspect the missing module and environment first.'),
+  t('İçe aktarma düzeltildiği için yeni kanıtla bir denemeye izin verildi. Başarı için test hâlâ gerekli.','The import was changed. A retry under the new conditions is allowed. Success still needs verification.')
+ ];
+ put('demoHeading',t('Proje turu','Project tour'));
+ put('stepCount',(position+1)+' / '+steps.length);
+ put('stepTitle',titles[position]);put('stepInfo',notes[position]);
+ put('previous',t('Geri','Back'));by('previous').disabled=position===0;
+ put('next',position===steps.length-1?t('Başa dön','Restart'):t('İleri →','Next →'));
+ put('demoNote',t('Örnek projede kaydedilmiş sonuçları görüyorsun. Bu sayfa cihazındaki dosyaları okumaz.','Recorded results from a sample project. This page does not read your files.'));
+ put('trace',position<3?row.stack.join(' + ')+' · '+row.hits+t(' isabet',' hits')+' · '+row.misses+t(' inceleme',' misses'):
+  row.failures+'/2 · '+(row.blocked?t('Dur','Stop'):t('Engel yok','Allowed')));
+}
+by('next').onclick=()=>{position=(position+1)%steps.length;showStep()};
+by('previous').onclick=()=>{position=Math.max(0,position-1);showStep()};
+let scenario=0;
+function toggleExample(active){
+ for(const id of ['walk','diagnosis']){
+  const control=by(id);
+  const show=id===active&&control.getAttribute('aria-expanded')==='false';
+  control.setAttribute('aria-expanded',String(show));
+  by(control.getAttribute('aria-controls')).hidden=!show
+ }
+}
+by('walk').onclick=()=>toggleExample('walk');
+by('diagnosis').onclick=()=>toggleExample('diagnosis');
+function showCase(){
+ const row=diagnosis.cases[scenario];
+ const labels=t(['Hata satırı','Boş bayt yok','Boş inode yok','İkisi de var'],['Error only','No free bytes','No free inodes','Both available']);
+ const states=t({hypothesis:'Olası neden',supported:'Ölçümle destekleniyor',conflict:'Ölçümle çelişiyor'},
+                {hypothesis:'Possible cause',supported:'Supported by evidence',conflict:'Conflicting evidence'});
+ put('caseHeading',t('Tanı örneği','Diagnosis demo'));
+ put('caseError',diagnosis.error);
+ put('caseNote',t('Aynı hata için farklı ölçümler seç. Sonuçlar Plan First ile önceden üretildi. Cihazın taranmaz.',
+   'Choose different measurements for one error. These results were generated by Plan First. Your device is not scanned.'));
+ by('cases').setAttribute('aria-label',t('Örnek ölçümler','Sample measurements'));
+ by('cases').replaceChildren(...labels.map((label,i)=>button(label,i===scenario,()=>{
+   scenario=i;showCase();by('cases').children[i].focus({preventScroll:true})
+ })));
+ put('facts',Object.keys(row.facts).length?Object.entries(row.facts).map(([k,v])=>k+'='+v).join(' · '):t('Henüz ölçüm yok','No measurements yet'));
+ put('caseStatus',states[row.status]);put('caseExplanation',row[language]);
+ put('openGuide',t('Rehberi göster →','Show guide →'));
+}
+by('openGuide').onclick=()=>{
+ const id=diagnosis.cases[scenario].id;
+ current=id;pack=data.find(g=>g.id===id).pack;by('query').value='';
+ toggleExample(null);draw();by('title').focus({preventScroll:true});
+ by('guide').scrollIntoView({block:'nearest'})
+};
+function localize(){
+ showStep();showCase();
+ document.documentElement.lang=language;
+ put('offline',t('Çevrimdışı','Offline'));put('lang',t('EN','TR'));by('lang').lang=t('en','tr');
+ put('headline',t('Önce sorunu anla.','Investigate first.'));
+ put('sub',t(data.length+' rehberde ara. Sorunun olası nedenini ve nasıl doğrulayacağını öğren.',
+ 'Search '+data.length+' guides. Find possible causes and the checks that can confirm them.'));
+ by('query').placeholder=t('DNS, Gradle, Godot, CSS…','DNS, Gradle, Godot, CSS…');
+ by('query').setAttribute('aria-label',t('Rehber ara','Search guides'));
+ by('reset').setAttribute('aria-label',t('Aramayı temizle','Clear search'));
+ by('tabs').setAttribute('aria-label',t('Rehber paketleri','Guide packs'));
+ by('list').parentElement.setAttribute('aria-label',t('Eşleşen rehberler','Matching guides'));
+ put('privacy',t('Arama cihazında yapılır. Hiçbir komut çalıştırılmaz.','Search runs locally. No commands are executed.'));
+ categories={all:t('Tümü','All'),linux:'Linux',development:t('Geliştirme','Development'),operations:t('Sistem','Operations'),engineering:t('Araçlar','Engineering'),studio:t('Stüdyo','Studio'),sysadmin:t('Linux yönetimi','Linux admin'),devlab:t('Kodlama','Programming'),creator:t('Tasarım','Design')};
+ by('tabs').replaceChildren(...Object.entries(categories).map(([k,v])=>{
+  const tab=button(v,k===pack,()=>{
+   pack=k;by('query').value='';draw(true)
+  });
+  const total=document.createElement('small');
+  total.textContent=String(k==='all'?data.length:counts[k]);tab.append(total);
+  tab.dataset.pack=k;
+  tab.setAttribute('aria-label',v+' · '+total.textContent);
+  return tab
+ }));
+}
+let categories;
+function draw(refresh=false){
+ for(const tab of by('tabs').children)tab.setAttribute('aria-pressed',String(tab.dataset.pack===pack));
+ const q=norm(by('query').value);
+ const results=data.filter(g=>pack==='all'||g.pack===pack).map(g=>[g,score(g,q)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]).map(x=>x[0]);
+ if(refresh||!results.find(g=>g.id===current))current=results[0]?.id;
+ const active=results.find(g=>g.id===current);
+ by('list').replaceChildren(...results.map((g,i)=>{
+   const b=button(g['title_'+language],g.id===current,()=>{current=g.id;draw();by('list').querySelector('[aria-pressed=true]').focus({preventScroll:true})});
+   const idx=document.createElement('small');idx.textContent=String(i+1).padStart(2,'0');b.prepend(idx);return b
+ }));
+ const selected=by('list').querySelector('[aria-pressed=true]');
+ if(selected){
+   const list=by('list');
+   if(list.scrollWidth>list.clientWidth)list.scrollLeft=Math.max(0,selected.offsetLeft-list.offsetLeft-10);
+   else if(selected.offsetTop-list.offsetTop<list.scrollTop||selected.offsetTop-list.offsetTop+selected.offsetHeight>list.scrollTop+list.clientHeight)list.scrollTop=selected.offsetTop-list.offsetTop;
+ }
+ put('count',results.length+' / '+data.length+t(' rehber',' guides'));
+ put('hint',t('TR + EN','EN + TR'));
+ by('guide').hidden=!active;by('empty').hidden=!!active;by('feedback').hidden=true;
+ put('empty',t('Eşleşme yok. Daha kısa bir hata ifadesi veya araç adı dene.','No match. Try a shorter error or a tool name.'));
+ if(!active)return;
+ const qualifier=q&&score(active,q)<20?t('Olası konu · ','Possible topic · '):'';
+ put('category',qualifier+categories[active.pack]+'  /  '+active.id);put('title',active['title_'+language]);
+ put('first',t('İlk kontrol','First check'));put('check',active['check_'+language]);put('cmdLabel',active.pack==='studio'?t('Nerede bakılır?','Where to look'):t('İnceleme önerileri','Suggested checks'));
+ put('cmd',active.commands.join('\n'));put('verifyLabel',t('Nasıl doğrulanır?','How to verify'));put('verify',active['verify_'+language]);
+ by('footnote').hidden=!active.commands.some(c=>/\b(PATH|UNIT|PACKAGE|FILE|BOOT|TIMER|SERVICE)\b/.test(c));
+ put('footnote',t('PACKAGE, UNIT ve PATH gibi yer tutucuları kendi değerlerinle değiştir.','Replace placeholders such as PACKAGE, UNIT and PATH with your own values.'));
+ by('source').href=active.url;put('source',t('Kaynağı aç','Open source'));
+ put('copy',t('Planı kopyala','Copy plan'));put('helped',t('İşime yaradı','That helped'));
+}
+by('lang').onclick=()=>{language=t('en','tr');localize();draw()};
+by('query').oninput=()=>draw(true);
+by('reset').onclick=()=>{by('query').value='';pack='all';current='dns';draw();by('query').focus()};
+by('copy').onclick=async()=>{
+ const text=['title','check','cmd','verify'].map(id=>by(id).textContent).join('\n')+'\n'+by('source').href;
+ try{await navigator.clipboard.writeText(text);put('copy',t('Kopyalandı ✓','Copied ✓'))}
+ catch{by('feedback').hidden=false;const a=document.createElement('textarea');a.value=text;a.rows=8;a.style.width='100%';a.setAttribute('aria-label',t('Kopyalanacak metin','Text to copy'));by('feedback').replaceChildren(a);a.focus();a.select()}
+};
+by('helped').onclick=()=>{
+ by('feedback').hidden=false;
+ put('feedback',t('Teşekkürler! Projeyi yeniden bulmak için GitHub’da isteğe bağlı olarak yıldız verebilirsin.','Thanks! You can star the project on GitHub to find it again.'));
+ if(repo){const a=document.createElement('a');a.textContent=' ☆ GitHub';a.href='https://github.com/'+repo;a.rel='noopener noreferrer';a.target='_blank';by('feedback').append(a)}
+};
+localize();draw();
+</script></body></html>

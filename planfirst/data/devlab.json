@@ -1,0 +1,4670 @@
+[
+  {
+    "id": "python-zip",
+    "terms": [
+      "Python zip",
+      "zip eksik çiftler",
+      "zip truncates rows"
+    ],
+    "title_tr": "Python zip · Farklı uzunluktaki listelerde eksik çiftler",
+    "title_en": "Python zip · Missing pairs with uneven inputs",
+    "check_tr": "Varsayılan eşleme en kısa girdi bittiğinde durur.",
+    "check_en": "Pairing stops once the shortest input ends unless strict mode is enabled.",
+    "verify_tr": "Karşılaştırma örneği · list(zip([1,2],['a'])) → [(1,'a')]",
+    "verify_en": "Reference case · list(zip([1,2],['a'])) → [(1,'a')]",
+    "commands": [
+      "python3 -I -B -S -m pydoc zip"
+    ],
+    "url": "https://docs.python.org/3/library/functions.html#zip"
+  },
+  {
+    "id": "python-round",
+    "terms": [
+      "Python round",
+      "yarım sayılarda yuvarlama",
+      "round ties"
+    ],
+    "title_tr": "Python round · Yarım değerler neden aşağı yuvarlanıyor?",
+    "title_en": "Python round · Ties round to even",
+    "check_tr": "Eşit uzaklıktaki iki tam sayıdan çift olan seçilir.",
+    "check_en": "Exact halfway cases choose the even integer.",
+    "verify_tr": "Karşılaştırma örneği · round(2.5), round(3.5) → 2, 4",
+    "verify_en": "Reference case · round(2.5), round(3.5) → 2, 4",
+    "commands": [
+      "python3 -I -B -S -m pydoc round"
+    ],
+    "url": "https://docs.python.org/3/library/functions.html#round"
+  },
+  {
+    "id": "python-iter",
+    "terms": [
+      "Python iter",
+      "iter erken duruyor",
+      "sentinel iterator stops"
+    ],
+    "title_tr": "Python iter · Yineleme beklenenden erken duruyor",
+    "title_en": "Python iter · Iteration stops at a sentinel",
+    "check_tr": "İki argümanlı sürüm, çağrı sonucu durdurucuya eşitse o değeri üretmez.",
+    "check_en": "The callable form excludes the first value equal to its sentinel.",
+    "verify_tr": "Karşılaştırma örneği · list(iter(iter([1,0,2]).__next__,0)) → [1]",
+    "verify_en": "Reference case · list(iter(iter([1,0,2]).__next__,0)) → [1]",
+    "commands": [
+      "python3 -I -B -S -m pydoc iter"
+    ],
+    "url": "https://docs.python.org/3/library/functions.html#iter"
+  },
+  {
+    "id": "python-max",
+    "terms": [
+      "Python max",
+      "boş dizide maksimum",
+      "max empty sequence"
+    ],
+    "title_tr": "Python max · Boş dizide en büyük değer",
+    "title_en": "Python max · Maximum of an empty sequence",
+    "check_tr": "Boş yinelenebilir girdide default yoksa ValueError oluşur.",
+    "check_en": "An empty iterable without a default raises ValueError.",
+    "verify_tr": "Karşılaştırma örneği · max([],default=7) → 7",
+    "verify_en": "Reference case · max([],default=7) → 7",
+    "commands": [
+      "python3 -I -B -S -m pydoc max"
+    ],
+    "url": "https://docs.python.org/3/library/functions.html#max"
+  },
+  {
+    "id": "python-next",
+    "terms": [
+      "Python next",
+      "StopIteration hatası",
+      "iterator exhausted"
+    ],
+    "title_tr": "Python next · Tükenmiş yineleyicide StopIteration",
+    "title_en": "Python next · Reading an exhausted iterator",
+    "check_tr": "Tükenmiş yineleyiciyi tekrar okumak başa sarmaz.",
+    "check_en": "Reading an exhausted iterator does not rewind it.",
+    "verify_tr": "Karşılaştırma örneği · next(iter([]),'end') → 'end'",
+    "verify_en": "Reference case · next(iter([]),'end') → 'end'",
+    "commands": [
+      "python3 -I -B -S -m pydoc next"
+    ],
+    "url": "https://docs.python.org/3/library/functions.html#next"
+  },
+  {
+    "id": "python-bool",
+    "terms": [
+      "Python bool",
+      "False metni doğru",
+      "nonempty false string"
+    ],
+    "title_tr": "Python bool · False metni neden doğru sayılıyor?",
+    "title_en": "Python bool · A false-looking string tests true",
+    "check_tr": "Metnin içeriğinden bağımsız olarak boş olmayan dizge doğrudur.",
+    "check_en": "Any nonempty string is truthy regardless of its spelling.",
+    "verify_tr": "Karşılaştırma örneği · bool('False'), bool('') → True, False",
+    "verify_en": "Reference case · bool('False'), bool('') → True, False",
+    "commands": [
+      "python3 -I -B -S -m pydoc bool"
+    ],
+    "url": "https://docs.python.org/3/library/functions.html#bool"
+  },
+  {
+    "id": "python-enumerate",
+    "terms": [
+      "Python enumerate",
+      "sıra numarası kayıyor",
+      "enumerate wrong index"
+    ],
+    "title_tr": "Python enumerate · Sayaç ve öğe konumu farklı",
+    "title_en": "Python enumerate · Unexpected starting index",
+    "check_tr": "start sayacı değiştirir, girdiden eleman atlamaz.",
+    "check_en": "The start argument changes the counter without skipping data.",
+    "verify_tr": "Karşılaştırma örneği · list(enumerate('a',3)) → [(3,'a')]",
+    "verify_en": "Reference case · list(enumerate('a',3)) → [(3,'a')]",
+    "commands": [
+      "python3 -I -B -S -m pydoc enumerate"
+    ],
+    "url": "https://docs.python.org/3/library/functions.html#enumerate"
+  },
+  {
+    "id": "python-pow",
+    "terms": [
+      "Python pow",
+      "negatif taban kesirli üs",
+      "fractional power complex"
+    ],
+    "title_tr": "Python pow · Negatif tabanda karmaşık sonuç",
+    "title_en": "Python pow · A fractional exponent produces a complex number",
+    "check_tr": "Negatif tabanın kesirli kuvveti karmaşık olabilir.",
+    "check_en": "A fractional exponent on a negative base can produce a complex value.",
+    "verify_tr": "Karşılaştırma örneği · isinstance(pow(-4,0.5),complex) → True",
+    "verify_en": "Reference case · isinstance(pow(-4,0.5),complex) → True",
+    "commands": [
+      "python3 -I -B -S -m pydoc pow"
+    ],
+    "url": "https://docs.python.org/3/library/functions.html#pow"
+  },
+  {
+    "id": "python-divmod",
+    "terms": [
+      "Python divmod",
+      "negatif bölme kalanı",
+      "negative division remainder"
+    ],
+    "title_tr": "Python divmod · Negatif sayılarda bölüm ve kalan",
+    "title_en": "Python divmod · Remainder with a negative dividend",
+    "check_tr": "Tam sayılarda bölüm aşağı yuvarlanır. Sıfır olmayan kalan bölenin işaretini alır.",
+    "check_en": "Integer division rounds down. A nonzero remainder takes the divisor's sign.",
+    "verify_tr": "Karşılaştırma örneği · divmod(-7,3) → (-3,2)",
+    "verify_en": "Reference case · divmod(-7,3) → (-3,2)",
+    "commands": [
+      "python3 -I -B -S -m pydoc divmod"
+    ],
+    "url": "https://docs.python.org/3/library/functions.html#divmod"
+  },
+  {
+    "id": "python-all",
+    "terms": [
+      "Python all",
+      "boş liste testi geçti",
+      "all empty list"
+    ],
+    "title_tr": "Python all · Boş liste sınamayı geçiyor",
+    "title_en": "Python all · An empty list passes validation",
+    "check_tr": "Aykırı eleman olmadığından boş girdide de True döner.",
+    "check_en": "With no counterexample, an empty input passes this test.",
+    "verify_tr": "Karşılaştırma örneği · all([]), any([]) → True, False",
+    "verify_en": "Reference case · all([]), any([]) → True, False",
+    "commands": [
+      "python3 -I -B -S -m pydoc all"
+    ],
+    "url": "https://docs.python.org/3/library/functions.html#all"
+  },
+  {
+    "id": "python-str-strip",
+    "terms": [
+      "Python str.strip",
+      "strip fazla karakter siliyor",
+      "strip removes extra characters",
+      "str.strip",
+      "python strip"
+    ],
+    "title_tr": "Python str.strip · Uçlardan fazla karakter siliniyor",
+    "title_en": "Python str.strip · Extra characters disappear at the edges",
+    "check_tr": "Parametre sabit bir ifade yerine uçlardan temizlenecek karakter kümesini belirtir.",
+    "check_en": "The argument is a set of edge characters, not an exact substring.",
+    "verify_tr": "Karşılaştırma örneği · 'ababaXaba'.strip('ab') → 'X'",
+    "verify_en": "Reference case · 'ababaXaba'.strip('ab') → 'X'",
+    "commands": [
+      "python3 -I -B -S -m pydoc str.strip"
+    ],
+    "url": "https://docs.python.org/3/library/stdtypes.html#str.strip"
+  },
+  {
+    "id": "python-str-removesuffix",
+    "terms": [
+      "Python str.removesuffix",
+      "sonek silinmiyor",
+      "suffix remains",
+      "str.removesuffix",
+      "python removesuffix"
+    ],
+    "title_tr": "Python str.removesuffix · Beklenen son ek silinmiyor",
+    "title_en": "Python str.removesuffix · A suffix remains after removal",
+    "check_tr": "Sonek birebir ve büyük küçük harf duyarlı eşleşmelidir. Tek kopya çıkarılır.",
+    "check_en": "Only one exact case-sensitive suffix is removed.",
+    "verify_tr": "Karşılaştırma örneği · 'log.txt.txt'.removesuffix('.txt') → 'log.txt'",
+    "verify_en": "Reference case · 'log.txt.txt'.removesuffix('.txt') → 'log.txt'",
+    "commands": [
+      "python3 -I -B -S -m pydoc str.removesuffix"
+    ],
+    "url": "https://docs.python.org/3/library/stdtypes.html#str.removesuffix"
+  },
+  {
+    "id": "python-str-split",
+    "terms": [
+      "Python str.split",
+      "boş alan kayboldu",
+      "empty fields disappear",
+      "str.split",
+      "python split"
+    ],
+    "title_tr": "Python str.split · Boş alanlar kayboluyor",
+    "title_en": "Python str.split · Consecutive separators hide empty fields",
+    "check_tr": "Ayraç verilmezse bitişik boşluklar birleşir. Açık ayraç boş alanları korur.",
+    "check_en": "Omitting the separator collapses whitespace runs. An explicit separator preserves empty fields.",
+    "verify_tr": "Karşılaştırma örneği · 'a  b'.split(' ') → ['a','','b']",
+    "verify_en": "Reference case · 'a  b'.split(' ') → ['a','','b']",
+    "commands": [
+      "python3 -I -B -S -m pydoc str.split"
+    ],
+    "url": "https://docs.python.org/3/library/stdtypes.html#str.split"
+  },
+  {
+    "id": "python-str-splitlines",
+    "terms": [
+      "Python str.splitlines",
+      "son satır boş değil",
+      "missing final blank line",
+      "str.splitlines",
+      "python splitlines"
+    ],
+    "title_tr": "Python str.splitlines · Sonda boş satır bulunmuyor",
+    "title_en": "Python str.splitlines · A trailing newline adds no record",
+    "check_tr": "Sondaki tek satır sonu yeni bir boş kayıt eklemez.",
+    "check_en": "A final line break does not add another empty record.",
+    "verify_tr": "Karşılaştırma örneği · 'a\\n'.splitlines() → ['a']",
+    "verify_en": "Reference case · 'a\\n'.splitlines() → ['a']",
+    "commands": [
+      "python3 -I -B -S -m pydoc str.splitlines"
+    ],
+    "url": "https://docs.python.org/3/library/stdtypes.html#str.splitlines"
+  },
+  {
+    "id": "python-str-partition",
+    "terms": [
+      "Python str.partition",
+      "ayraç yoksa üçlü",
+      "partition missing separator",
+      "str.partition",
+      "python partition"
+    ],
+    "title_tr": "Python str.partition · Ayraç bulunamadığında dönüş değeri",
+    "title_en": "Python str.partition · Return value when the separator is absent",
+    "check_tr": "Ayraç bulunmazsa ilk alan özgün metni, diğer ikisi boş metni alır.",
+    "check_en": "A missing separator leaves the original in the first field and two empty fields.",
+    "verify_tr": "Karşılaştırma örneği · 'abc'.partition('=') → ('abc','','')",
+    "verify_en": "Reference case · 'abc'.partition('=') → ('abc','','')",
+    "commands": [
+      "python3 -I -B -S -m pydoc str.partition"
+    ],
+    "url": "https://docs.python.org/3/library/stdtypes.html#str.partition"
+  },
+  {
+    "id": "python-str-format",
+    "terms": [
+      "Python str.format",
+      "süslü parantez biçimlendirme",
+      "literal braces format",
+      "str.format",
+      "python format"
+    ],
+    "title_tr": "Python str.format · Süslü parantezi metin olarak gösterme",
+    "title_en": "Python str.format · Literal braces in a template",
+    "check_tr": "Şablondaki gerçek süslü parantezleri çift yazılmış biçimlerinden ayır.",
+    "check_en": "A doubled brace represents a literal brace in the format string.",
+    "verify_tr": "Karşılaştırma örneği · '{{{}}}'.format(3) → '{3}'",
+    "verify_en": "Reference case · '{{{}}}'.format(3) → '{3}'",
+    "commands": [
+      "python3 -I -B -S -m pydoc str.format"
+    ],
+    "url": "https://docs.python.org/3/library/stdtypes.html#str.format"
+  },
+  {
+    "id": "python-str-count",
+    "terms": [
+      "Python str.count",
+      "örtüşen eşleşme sayısı",
+      "overlapping substring count",
+      "str.count",
+      "python count"
+    ],
+    "title_tr": "Python str.count · Örtüşen eşleşmeler neden sayılmıyor?",
+    "title_en": "Python str.count · Overlapping matches are skipped",
+    "check_tr": "Alt dizge sayımı bir önceki eşleşmenin sonrasından devam eder.",
+    "check_en": "Counting resumes after the previous match without overlap.",
+    "verify_tr": "Karşılaştırma örneği · 'aaaa'.count('aa') → 2",
+    "verify_en": "Reference case · 'aaaa'.count('aa') → 2",
+    "commands": [
+      "python3 -I -B -S -m pydoc str.count"
+    ],
+    "url": "https://docs.python.org/3/library/stdtypes.html#str.count"
+  },
+  {
+    "id": "python-str-find",
+    "terms": [
+      "Python str.find",
+      "bulunmayan metin son harf",
+      "find returns minus one",
+      "str.find",
+      "python find"
+    ],
+    "title_tr": "Python str.find · Eşleşme yokken son harf seçiliyor",
+    "title_en": "Python str.find · Missing match selects the last character",
+    "check_tr": "Bulunamazsa dönen -1 dizin olarak kullanıldığında son karakteri seçer.",
+    "check_en": "A missing match returns -1, which selects the last character if reused as an index.",
+    "verify_tr": "Karşılaştırma örneği · 'cat'.find('x') → -1",
+    "verify_en": "Reference case · 'cat'.find('x') → -1",
+    "commands": [
+      "python3 -I -B -S -m pydoc str.find"
+    ],
+    "url": "https://docs.python.org/3/library/stdtypes.html#str.find"
+  },
+  {
+    "id": "python-str-casefold",
+    "terms": [
+      "Python str.casefold",
+      "Almanca harf karşılaştırma",
+      "unicode caseless mismatch",
+      "str.casefold",
+      "python casefold"
+    ],
+    "title_tr": "Python str.casefold · Harf karşılaştırmasında ß dönüşümü",
+    "title_en": "Python str.casefold · Case folding expands a character",
+    "check_tr": "Büyük küçük harfsiz karşılaştırma için casefold bazı harfleri birden çok karaktere dönüştürür.",
+    "check_en": "Case folding can expand a single character into several characters for comparison.",
+    "verify_tr": "Karşılaştırma örneği · 'Straße'.casefold() → 'strasse'",
+    "verify_en": "Reference case · 'Straße'.casefold() → 'strasse'",
+    "commands": [
+      "python3 -I -B -S -m pydoc str.casefold"
+    ],
+    "url": "https://docs.python.org/3/library/stdtypes.html#str.casefold"
+  },
+  {
+    "id": "python-str-join",
+    "terms": [
+      "Python str.join",
+      "join sayı hatası",
+      "join expected str instance",
+      "str.join",
+      "python join"
+    ],
+    "title_tr": "Python str.join · Sayısal öğeler birleştirilemiyor",
+    "title_en": "Python str.join · Joining numeric elements fails",
+    "check_tr": "Birleştirilen her öğe dizge olmalıdır. Sayılar otomatik çevrilmez.",
+    "check_en": "Every joined item must be a string. Numeric elements are not coerced.",
+    "verify_tr": "Karşılaştırma örneği · ','.join(['a',2]) → TypeError",
+    "verify_en": "Reference case · ','.join(['a',2]) → TypeError",
+    "commands": [
+      "python3 -I -B -S -m pydoc str.join"
+    ],
+    "url": "https://docs.python.org/3/library/stdtypes.html#str.join"
+  },
+  {
+    "id": "python-itertools-groupby",
+    "terms": [
+      "Python itertools.groupby",
+      "aynı grup tekrarlandı",
+      "duplicate group keys",
+      "itertools.groupby",
+      "Python groupby"
+    ],
+    "title_tr": "Python itertools.groupby · Aynı grup birden fazla kez görünüyor",
+    "title_en": "Python itertools.groupby · A group key appears twice",
+    "check_tr": "Yalnızca art arda gelen eşit anahtarlar gruplanır.",
+    "check_en": "Only consecutive equal keys form one group.",
+    "verify_tr": "Karşılaştırma örneği · [k for k,v in groupby('ABA')] → ['A','B','A']",
+    "verify_en": "Reference case · [k for k,v in groupby('ABA')] → ['A','B','A']",
+    "commands": [
+      "python3 -I -B -S -m pydoc itertools.groupby"
+    ],
+    "url": "https://docs.python.org/3/library/itertools.html#itertools.groupby"
+  },
+  {
+    "id": "python-itertools-product",
+    "terms": [
+      "Python itertools.product",
+      "kartezyen çıktı büyüdü",
+      "cartesian result size",
+      "itertools.product",
+      "Python product"
+    ],
+    "title_tr": "Python itertools.product · Kartezyen çarpımda sonuç sayısı",
+    "title_en": "Python itertools.product · Unexpected Cartesian product size",
+    "check_tr": "Her girdi diğerlerinin tüm öğeleriyle birleşir. Tekrar sayısı çarpanları artırır.",
+    "check_en": "Each pool combines with every other pool. Repetition multiplies the dimensions.",
+    "verify_tr": "Karşılaştırma örneği · len(list(product('ab',repeat=3))) → 8",
+    "verify_en": "Reference case · len(list(product('ab',repeat=3))) → 8",
+    "commands": [
+      "python3 -I -B -S -m pydoc itertools.product"
+    ],
+    "url": "https://docs.python.org/3/library/itertools.html#itertools.product"
+  },
+  {
+    "id": "python-itertools-tee",
+    "terms": [
+      "Python itertools.tee",
+      "yineleyici bellek artışı",
+      "tee buffering",
+      "itertools.tee",
+      "Python tee"
+    ],
+    "title_tr": "Python itertools.tee · Farklı tüketim hızlarında bellek artışı",
+    "title_en": "Python itertools.tee · Buffering when one copy lags",
+    "check_tr": "Kopyalar farklı hızda ilerlediğinde aradaki değerler saklanabilir.",
+    "check_en": "Uneven consumption can retain values for the slower copy.",
+    "verify_tr": "Karşılaştırma örneği · a,b=tee('abc'), next(a),next(a),next(b) → 'a','b','a'",
+    "verify_en": "Reference case · a,b=tee('abc'), next(a),next(a),next(b) → 'a','b','a'",
+    "commands": [
+      "python3 -I -B -S -m pydoc itertools.tee"
+    ],
+    "url": "https://docs.python.org/3/library/itertools.html#itertools.tee"
+  },
+  {
+    "id": "python-itertools-takewhile",
+    "terms": [
+      "Python itertools.takewhile",
+      "ilk başarısız öğe kayıp",
+      "takewhile consumes boundary",
+      "itertools.takewhile",
+      "Python takewhile"
+    ],
+    "title_tr": "Python itertools.takewhile · Koşulu ilk bozan öğe kayboluyor",
+    "title_en": "Python itertools.takewhile · The first rejected item disappears",
+    "check_tr": "Koşulu ilk bozan öğe okunur fakat sonuçta yer almaz.",
+    "check_en": "The first failing item is consumed without being yielded.",
+    "verify_tr": "Karşılaştırma örneği · it=iter([1,0,2]) → list(takewhile(bool,it))=[1], next(it)=2",
+    "verify_en": "Reference case · it=iter([1,0,2]) → list(takewhile(bool,it))=[1], next(it)=2",
+    "commands": [
+      "python3 -I -B -S -m pydoc itertools.takewhile"
+    ],
+    "url": "https://docs.python.org/3/library/itertools.html#itertools.takewhile"
+  },
+  {
+    "id": "python-itertools-accumulate",
+    "terms": [
+      "Python itertools.accumulate",
+      "birikimli toplam fazla öğe",
+      "running sum extra item",
+      "itertools.accumulate",
+      "Python accumulate"
+    ],
+    "title_tr": "Python itertools.accumulate · Birikimli toplamda fazladan öğe",
+    "title_en": "Python itertools.accumulate · An extra running total appears",
+    "check_tr": "initial verilirse ilk çıktı bu başlangıç değeridir.",
+    "check_en": "An initial value becomes the first output before any inputs are consumed.",
+    "verify_tr": "Karşılaştırma örneği · list(accumulate([2,3],initial=5)) → [5,7,10]",
+    "verify_en": "Reference case · list(accumulate([2,3],initial=5)) → [5,7,10]",
+    "commands": [
+      "python3 -I -B -S -m pydoc itertools.accumulate"
+    ],
+    "url": "https://docs.python.org/3/library/itertools.html#itertools.accumulate"
+  },
+  {
+    "id": "python-itertools-batched",
+    "terms": [
+      "Python itertools.batched",
+      "son grup eksik",
+      "short final batch",
+      "itertools.batched",
+      "Python batched"
+    ],
+    "title_tr": "Python itertools.batched · Son grup neden daha kısa?",
+    "title_en": "Python itertools.batched · The last batch is shorter",
+    "check_tr": "Python 3.12 ve sonrasında varsayılan davranış eksik son grubu da üretir.",
+    "check_en": "From Python 3.12 the default behavior retains a short final batch.",
+    "verify_tr": "Karşılaştırma örneği · list(batched('abc',2)) → [('a','b'),('c',)]",
+    "verify_en": "Reference case · list(batched('abc',2)) → [('a','b'),('c',)]",
+    "commands": [
+      "python3 -I -B -S -m pydoc itertools.batched"
+    ],
+    "url": "https://docs.python.org/3/library/itertools.html#itertools.batched"
+  },
+  {
+    "id": "python-itertools-cycle",
+    "terms": [
+      "Python itertools.cycle",
+      "döngü bitmiyor",
+      "infinite cycle",
+      "itertools.cycle",
+      "Python cycle"
+    ],
+    "title_tr": "Python itertools.cycle · Sonlu girdi neden tükenmiyor?",
+    "title_en": "Python itertools.cycle · A finite input repeats indefinitely",
+    "check_tr": "Boş olmayan sonlu kaynak bittikten sonra kaydedilen öğeler tekrarlanır.",
+    "check_en": "A nonempty finite source is replayed repeatedly once exhausted.",
+    "verify_tr": "Karşılaştırma örneği · list(islice(cycle('ab'),3)) → ['a','b','a']",
+    "verify_en": "Reference case · list(islice(cycle('ab'),3)) → ['a','b','a']",
+    "commands": [
+      "python3 -I -B -S -m pydoc itertools.cycle"
+    ],
+    "url": "https://docs.python.org/3/library/itertools.html#itertools.cycle"
+  },
+  {
+    "id": "python-itertools-islice",
+    "terms": [
+      "Python itertools.islice",
+      "negatif dilim hatası",
+      "negative iterator slice",
+      "itertools.islice",
+      "Python islice"
+    ],
+    "title_tr": "Python itertools.islice · Negatif dilim sınırı reddediliyor",
+    "title_en": "Python itertools.islice · Negative slice bounds are rejected",
+    "check_tr": "Yineleyici diliminde negatif başlangıç ve durma konumları desteklenmez.",
+    "check_en": "Iterator slices disallow negative start and stop positions.",
+    "verify_tr": "Karşılaştırma örneği · islice('abc',-1,2) → ValueError",
+    "verify_en": "Reference case · islice('abc',-1,2) → ValueError",
+    "commands": [
+      "python3 -I -B -S -m pydoc itertools.islice"
+    ],
+    "url": "https://docs.python.org/3/library/itertools.html#itertools.islice"
+  },
+  {
+    "id": "python-itertools-chain",
+    "terms": [
+      "Python itertools.chain",
+      "zincir iç içe liste",
+      "chain nested list",
+      "itertools.chain",
+      "Python chain"
+    ],
+    "title_tr": "Python itertools.chain · İç listeler neden korunuyor?",
+    "title_en": "Python itertools.chain · Nested lists remain intact",
+    "check_tr": "chain her bağımsız argümanı sırayla dolaşır. from_iterable bir dış katmanı açar.",
+    "check_en": "Chain traverses each argument in turn. Its from_iterable variant consumes one outer layer.",
+    "verify_tr": "Karşılaştırma örneği · list(chain.from_iterable([[1],[2]])) → [1,2]",
+    "verify_en": "Reference case · list(chain.from_iterable([[1],[2]])) → [1,2]",
+    "commands": [
+      "python3 -I -B -S -m pydoc itertools.chain"
+    ],
+    "url": "https://docs.python.org/3/library/itertools.html#itertools.chain"
+  },
+  {
+    "id": "python-itertools-zip-longest",
+    "terms": [
+      "Python itertools.zip_longest",
+      "kısa giriş None",
+      "zip padding none",
+      "itertools.zip_longest",
+      "Python zip_longest"
+    ],
+    "title_tr": "Python itertools.zip_longest · Kısa girdilerdeki boş konumlar",
+    "title_en": "Python itertools.zip_longest · Padding shorter inputs",
+    "check_tr": "Kısa girdiler yerine varsayılan None konur. Gerçek None değerlerinden ayrılması gerekebilir.",
+    "check_en": "Missing positions default to None, which can collide with actual data.",
+    "verify_tr": "Karşılaştırma örneği · list(zip_longest([1],[],fillvalue=0)) → [(1,0)]",
+    "verify_en": "Reference case · list(zip_longest([1],[],fillvalue=0)) → [(1,0)]",
+    "commands": [
+      "python3 -I -B -S -m pydoc itertools.zip_longest"
+    ],
+    "url": "https://docs.python.org/3/library/itertools.html#itertools.zip_longest"
+  },
+  {
+    "id": "python-collections-counter",
+    "terms": [
+      "Python collections.Counter",
+      "sayaç eksik anahtar",
+      "counter missing key",
+      "collections.Counter",
+      "Python Counter"
+    ],
+    "title_tr": "Python collections.Counter · Eksik anahtar hata vermiyor",
+    "title_en": "Python collections.Counter · Missing keys return zero",
+    "check_tr": "Olmayan öğenin sayısı sıfırdır. Okuma üyelik oluşturmaz.",
+    "check_en": "A missing element counts as zero without adding membership.",
+    "verify_tr": "Karşılaştırma örneği · Counter('aba')['z'] → 0",
+    "verify_en": "Reference case · Counter('aba')['z'] → 0",
+    "commands": [
+      "python3 -I -B -S -m pydoc collections.Counter"
+    ],
+    "url": "https://docs.python.org/3/library/collections.html#collections.Counter"
+  },
+  {
+    "id": "python-collections-defaultdict",
+    "terms": [
+      "Python collections.defaultdict",
+      "varsayılan fabrika çalışmıyor",
+      "defaultdict get missing",
+      "collections.defaultdict",
+      "Python defaultdict"
+    ],
+    "title_tr": "Python collections.defaultdict · Varsayılan fabrika çağrılmıyor",
+    "title_en": "Python collections.defaultdict · Lookup bypasses the default factory",
+    "check_tr": "get yöntemi varsayılan fabrikayı çağırmaz. Köşeli parantezle erişim çağırabilir.",
+    "check_en": "The get method bypasses the factory. Missing-key indexing can invoke it.",
+    "verify_tr": "Karşılaştırma örneği · defaultdict(list).get('x') → None",
+    "verify_en": "Reference case · defaultdict(list).get('x') → None",
+    "commands": [
+      "python3 -I -B -S -m pydoc collections.defaultdict"
+    ],
+    "url": "https://docs.python.org/3/library/collections.html#collections.defaultdict"
+  },
+  {
+    "id": "python-collections-deque",
+    "terms": [
+      "Python collections.deque",
+      "kuyruk başı kayboldu",
+      "bounded deque eviction",
+      "collections.deque",
+      "Python deque"
+    ],
+    "title_tr": "Python collections.deque · Kuyruğun başındaki öğe kayboluyor",
+    "title_en": "Python collections.deque · The oldest entry is evicted",
+    "check_tr": "Sınırlı kuyruk dolduğunda sona ekleme karşı uçtan öğe düşürür.",
+    "check_en": "Appending to a full bounded deque evicts from the other end.",
+    "verify_tr": "Karşılaştırma örneği · list(deque([1,2,3],maxlen=2)) → [2,3]",
+    "verify_en": "Reference case · list(deque([1,2,3],maxlen=2)) → [2,3]",
+    "commands": [
+      "python3 -I -B -S -m pydoc collections.deque"
+    ],
+    "url": "https://docs.python.org/3/library/collections.html#collections.deque"
+  },
+  {
+    "id": "python-collections-chainmap",
+    "terms": [
+      "Python collections.ChainMap",
+      "ayar önceliği yanlış",
+      "mapping precedence",
+      "collections.ChainMap",
+      "Python ChainMap"
+    ],
+    "title_tr": "Python collections.ChainMap · Ayarlar beklenmedik sırada uygulanıyor",
+    "title_en": "Python collections.ChainMap · Unexpected setting precedence",
+    "check_tr": "Arama ilk eşleşen sözlükte durur. Sonraki değerler gölgelenir.",
+    "check_en": "Lookup stops at the first matching mapping and masks later values.",
+    "verify_tr": "Karşılaştırma örneği · ChainMap({'x':1},{'x':2})['x'] → 1",
+    "verify_en": "Reference case · ChainMap({'x':1},{'x':2})['x'] → 1",
+    "commands": [
+      "python3 -I -B -S -m pydoc collections.ChainMap"
+    ],
+    "url": "https://docs.python.org/3/library/collections.html#collections.ChainMap"
+  },
+  {
+    "id": "python-collections-namedtuple",
+    "terms": [
+      "Python collections.namedtuple",
+      "geçersiz alan adı",
+      "namedtuple invalid field",
+      "collections.namedtuple",
+      "Python namedtuple"
+    ],
+    "title_tr": "Python collections.namedtuple · Yinelenen alan adları değişiyor",
+    "title_en": "Python collections.namedtuple · Repeated fields are renamed",
+    "check_tr": "Anahtar sözcük ve yinelenen alanlar rename seçeneğiyle konuma göre yeniden adlandırılır.",
+    "check_en": "With rename enabled, invalid or repeated fields receive positional names.",
+    "verify_tr": "Karşılaştırma örneği · namedtuple('T',['x','x'],rename=True)._fields → ('x','_1')",
+    "verify_en": "Reference case · namedtuple('T',['x','x'],rename=True)._fields → ('x','_1')",
+    "commands": [
+      "python3 -I -B -S -m pydoc collections.namedtuple"
+    ],
+    "url": "https://docs.python.org/3/library/collections.html#collections.namedtuple"
+  },
+  {
+    "id": "python-collections-deque-rotate",
+    "terms": [
+      "Python collections.deque.rotate",
+      "kuyruk yönü ters",
+      "deque rotation direction",
+      "collections.deque.rotate",
+      "Python rotate"
+    ],
+    "title_tr": "Python collections.deque.rotate · Kuyruk ters yönde kayıyor",
+    "title_en": "Python collections.deque.rotate · Rotation direction is reversed",
+    "check_tr": "Pozitif sayı sağa, negatif sayı sola kaydırır.",
+    "check_en": "Positive counts rotate right and negative counts rotate left.",
+    "verify_tr": "Karşılaştırma örneği · q=deque('abc'), q.rotate(1), list(q) → ['c','a','b']",
+    "verify_en": "Reference case · q=deque('abc'), q.rotate(1), list(q) → ['c','a','b']",
+    "commands": [
+      "python3 -I -B -S -m pydoc collections.deque.rotate"
+    ],
+    "url": "https://docs.python.org/3/library/collections.html#collections.deque.rotate"
+  },
+  {
+    "id": "python-collections-counter-most-common",
+    "terms": [
+      "Python collections.Counter.most_common",
+      "eşit sayıda sıralama",
+      "counter tie order",
+      "collections.Counter.most_common",
+      "Python most_common"
+    ],
+    "title_tr": "Python collections.Counter.most_common · Eşit sıklıktaki öğelerin sırası",
+    "title_en": "Python collections.Counter.most_common · Order of tied frequencies",
+    "check_tr": "Eşit sıklıktaki öğeler ilk karşılaşma sırasını korur.",
+    "check_en": "Equal frequencies preserve first encounter order.",
+    "verify_tr": "Karşılaştırma örneği · Counter('ba').most_common(1) → [('b',1)]",
+    "verify_en": "Reference case · Counter('ba').most_common(1) → [('b',1)]",
+    "commands": [
+      "python3 -I -B -S -m pydoc collections.Counter.most_common"
+    ],
+    "url": "https://docs.python.org/3/library/collections.html#collections.Counter.most_common"
+  },
+  {
+    "id": "python-collections-counter-subtract",
+    "terms": [
+      "Python collections.Counter.subtract",
+      "sayaçta negatif değer",
+      "counter negative count",
+      "collections.Counter.subtract",
+      "Python subtract"
+    ],
+    "title_tr": "Python collections.Counter.subtract · Sayaçta negatif değer kaldı",
+    "title_en": "Python collections.Counter.subtract · Negative counts remain",
+    "check_tr": "subtract sıfır ve negatif değerleri korur. Sayaç çıkarma operatörü bunları düşürür.",
+    "check_en": "Subtract retains zero and negative counts, unlike the subtraction operator.",
+    "verify_tr": "Karşılaştırma örneği · c=Counter('a'), c.subtract('aa'), c['a'] → -1",
+    "verify_en": "Reference case · c=Counter('a'), c.subtract('aa'), c['a'] → -1",
+    "commands": [
+      "python3 -I -B -S -m pydoc collections.Counter.subtract"
+    ],
+    "url": "https://docs.python.org/3/library/collections.html#collections.Counter.subtract"
+  },
+  {
+    "id": "python-collections-deque-extendleft",
+    "terms": [
+      "Python collections.deque.extendleft",
+      "sol ekleme ters",
+      "extendleft reversed",
+      "collections.deque.extendleft",
+      "Python extendleft"
+    ],
+    "title_tr": "Python collections.deque.extendleft · Sola eklenen öğelerin sırası ters",
+    "title_en": "Python collections.deque.extendleft · Left insertion reverses input order",
+    "check_tr": "Her öğeyi ayrı ayrı başa eklemek giriş sırasını tersine çevirir.",
+    "check_en": "Repeated left insertion reverses incoming order.",
+    "verify_tr": "Karşılaştırma örneği · q=deque('z'), q.extendleft('ab'), list(q) → ['b','a','z']",
+    "verify_en": "Reference case · q=deque('z'), q.extendleft('ab'), list(q) → ['b','a','z']",
+    "commands": [
+      "python3 -I -B -S -m pydoc collections.deque.extendleft"
+    ],
+    "url": "https://docs.python.org/3/library/collections.html#collections.deque.extendleft"
+  },
+  {
+    "id": "python-collections-ordereddict",
+    "terms": [
+      "Python collections.OrderedDict",
+      "sözlük eşitliği sıra",
+      "ordered mapping equality",
+      "collections.OrderedDict",
+      "Python OrderedDict"
+    ],
+    "title_tr": "Python collections.OrderedDict · Sıra değişince sözlük eşitliği bozuluyor",
+    "title_en": "Python collections.OrderedDict · Order changes mapping equality",
+    "check_tr": "İki OrderedDict karşılaştırılırken öğe sırası hesaba katılır.",
+    "check_en": "Equality between two OrderedDict instances considers item order.",
+    "verify_tr": "Karşılaştırma örneği · OrderedDict(a=1,b=2)==OrderedDict(b=2,a=1) → False",
+    "verify_en": "Reference case · OrderedDict(a=1,b=2)==OrderedDict(b=2,a=1) → False",
+    "commands": [
+      "python3 -I -B -S -m pydoc collections.OrderedDict"
+    ],
+    "url": "https://docs.python.org/3/library/collections.html#collections.OrderedDict"
+  },
+  {
+    "id": "python-json-loads",
+    "terms": [
+      "Python json.loads",
+      "yinelenen JSON anahtarı",
+      "duplicate JSON keys",
+      "json.loads"
+    ],
+    "title_tr": "Python json.loads · Yinelenen anahtarın ilk değeri kayboluyor",
+    "title_en": "Python json.loads · A repeated key overwrites an earlier value",
+    "check_tr": "Standart çözücü tekrarlanan adın son değerini saklar.",
+    "check_en": "The default decoder keeps the last occurrence of a repeated name.",
+    "verify_tr": "Karşılaştırma örneği · loads('{\"a\":1,\"a\":2}') → {'a':2}",
+    "verify_en": "Reference case · loads('{\"a\":1,\"a\":2}') → {'a':2}",
+    "commands": [
+      "Editor · Python · json.loads"
+    ],
+    "url": "https://docs.python.org/3/library/json.html"
+  },
+  {
+    "id": "python-json-dumps",
+    "terms": [
+      "Python json.dumps",
+      "sayısal anahtar değişti",
+      "numeric JSON key",
+      "json.dumps"
+    ],
+    "title_tr": "Python json.dumps · Sayısal anahtar metne dönüşüyor",
+    "title_en": "Python json.dumps · Numeric keys become strings",
+    "check_tr": "JSON nesne anahtarları dizgedir. Sayı anahtarı dönüşte tür değiştirir.",
+    "check_en": "JSON object names are strings. Numeric keys change type on round trip.",
+    "verify_tr": "Karşılaştırma örneği · loads(dumps({1:'a'})) → {'1':'a'}",
+    "verify_en": "Reference case · loads(dumps({1:'a'})) → {'1':'a'}",
+    "commands": [
+      "Editor · Python · json.dumps"
+    ],
+    "url": "https://docs.python.org/3/library/json.html"
+  },
+  {
+    "id": "python-json-ensure-ascii",
+    "terms": [
+      "Python json ensure_ascii",
+      "Türkçe harf kaçışları",
+      "escaped Unicode output",
+      "json ensure_ascii",
+      "Python ensure_ascii"
+    ],
+    "title_tr": "Python json ensure_ascii · Türkçe harfler kaçış koduyla görünüyor",
+    "title_en": "Python json ensure_ascii · Unicode appears as escape sequences",
+    "check_tr": "Varsayılan kodlayıcı ASCII dışı karakterleri kaçışla gösterebilir.",
+    "check_en": "The default encoder can escape non-ASCII characters.",
+    "verify_tr": "Karşılaştırma örneği · dumps('ş',ensure_ascii=False) → '\"ş\"'",
+    "verify_en": "Reference case · dumps('ş',ensure_ascii=False) → '\"ş\"'",
+    "commands": [
+      "Editor · Python · json ensure_ascii"
+    ],
+    "url": "https://docs.python.org/3/library/json.html"
+  },
+  {
+    "id": "python-json-skipkeys",
+    "terms": [
+      "Python json skipkeys",
+      "JSON alanı atlandı",
+      "JSON lost fields",
+      "json skipkeys",
+      "Python skipkeys"
+    ],
+    "title_tr": "Python json skipkeys · Desteklenmeyen anahtar atlanıyor",
+    "title_en": "Python json skipkeys · Unsupported keys disappear",
+    "check_tr": "skipkeys açıkken desteklenmeyen sözlük anahtarları atlanır.",
+    "check_en": "Enabling skipkeys discards unsupported mapping keys.",
+    "verify_tr": "Karşılaştırma örneği · dumps({(1,2):3},skipkeys=True) → '{}'",
+    "verify_en": "Reference case · dumps({(1,2):3},skipkeys=True) → '{}'",
+    "commands": [
+      "Editor · Python · json skipkeys"
+    ],
+    "url": "https://docs.python.org/3/library/json.html"
+  },
+  {
+    "id": "python-json-default",
+    "terms": [
+      "Python json default",
+      "JSON seri hale getirilemiyor",
+      "not JSON serializable",
+      "json default",
+      "Python default"
+    ],
+    "title_tr": "Python json default · Küme JSON biçimine çevrilemiyor",
+    "title_en": "Python json default · A set cannot be serialized",
+    "check_tr": "Desteklenmeyen değerler için default dönüşümü gerekir. Küme doğrudan desteklenmez.",
+    "check_en": "Unsupported values need a conversion hook. Sets have no default JSON encoding.",
+    "verify_tr": "Karşılaştırma örneği · dumps({2,1},default=sorted) → '[1, 2]'",
+    "verify_en": "Reference case · dumps({2,1},default=sorted) → '[1, 2]'",
+    "commands": [
+      "Editor · Python · json default"
+    ],
+    "url": "https://docs.python.org/3/library/json.html"
+  },
+  {
+    "id": "python-json-parse-float",
+    "terms": [
+      "Python json parse_float",
+      "JSON ondalık hassasiyet",
+      "JSON decimal precision",
+      "json parse_float",
+      "Python parse_float"
+    ],
+    "title_tr": "Python json parse_float · Ondalık basamakların korunması",
+    "title_en": "Python json parse_float · Preserving decimal precision",
+    "check_tr": "parse_float ondalıklı sayı metnini seçilen kurucuya iletir.",
+    "check_en": "The parse_float hook receives the original decimal token.",
+    "verify_tr": "Karşılaştırma örneği · loads('1.20',parse_float=Decimal) → Decimal('1.20')",
+    "verify_en": "Reference case · loads('1.20',parse_float=Decimal) → Decimal('1.20')",
+    "commands": [
+      "Editor · Python · json parse_float"
+    ],
+    "url": "https://docs.python.org/3/library/json.html"
+  },
+  {
+    "id": "python-json-object-pairs-hook",
+    "terms": [
+      "Python json object_pairs_hook",
+      "nesne sırası kayıp",
+      "JSON raw key pairs",
+      "json object_pairs_hook",
+      "Python object_pairs_hook"
+    ],
+    "title_tr": "Python json object_pairs_hook · Anahtar çiftlerini sırayla inceleme",
+    "title_en": "Python json object_pairs_hook · Inspecting key pairs in order",
+    "check_tr": "Çiftleri alma kancası sözlüğe dönüşümden önce sıralı anahtarları görür.",
+    "check_en": "The pairs hook receives ordered entries before dictionary conversion.",
+    "verify_tr": "Karşılaştırma örneği · loads('{\"b\":1}',object_pairs_hook=list) → [('b',1)]",
+    "verify_en": "Reference case · loads('{\"b\":1}',object_pairs_hook=list) → [('b',1)]",
+    "commands": [
+      "Editor · Python · json object_pairs_hook"
+    ],
+    "url": "https://docs.python.org/3/library/json.html"
+  },
+  {
+    "id": "python-json-raw-decode",
+    "terms": [
+      "Python json raw_decode",
+      "JSON extra data",
+      "concatenated JSON documents",
+      "json raw_decode",
+      "Python raw_decode"
+    ],
+    "title_tr": "Python json raw_decode · Ardışık belgelerde fazladan veri hatası",
+    "title_en": "Python json raw_decode · Extra data after the first document",
+    "check_tr": "raw_decode tek değerin bitiş konumunu döndürür. Kalan metin ayrı değerlendirilir.",
+    "check_en": "Raw decoding returns the end offset of one value. Inspect the remaining text separately.",
+    "verify_tr": "Karşılaştırma örneği · JSONDecoder().raw_decode('12 xyz') → (12,2)",
+    "verify_en": "Reference case · JSONDecoder().raw_decode('12 xyz') → (12,2)",
+    "commands": [
+      "Editor · Python · json raw_decode"
+    ],
+    "url": "https://docs.python.org/3/library/json.html"
+  },
+  {
+    "id": "python-json-allow-nan",
+    "terms": [
+      "Python json allow_nan",
+      "JSON NaN hatası",
+      "out of range float values",
+      "json allow_nan",
+      "Python allow_nan"
+    ],
+    "title_tr": "Python json allow_nan · Sonlu olmayan sayı reddediliyor",
+    "title_en": "Python json allow_nan · Nonfinite numbers are rejected",
+    "check_tr": "Katı çıktı seçeneği sonlu olmayan sayıları reddeder.",
+    "check_en": "Strict output rejects nonfinite numbers.",
+    "verify_tr": "Karşılaştırma örneği · dumps(float('nan'),allow_nan=False) → ValueError",
+    "verify_en": "Reference case · dumps(float('nan'),allow_nan=False) → ValueError",
+    "commands": [
+      "Editor · Python · json allow_nan"
+    ],
+    "url": "https://docs.python.org/3/library/json.html"
+  },
+  {
+    "id": "python-json-jsondecodeerror",
+    "terms": [
+      "Python json JSONDecodeError",
+      "JSON hatalı satır",
+      "JSON invalid column",
+      "json JSONDecodeError",
+      "Python JSONDecodeError"
+    ],
+    "title_tr": "Python json JSONDecodeError · Hata konumunda satır ve sütun farkı",
+    "title_en": "Python json JSONDecodeError · Error offsets and line numbers disagree",
+    "check_tr": "lineno ve colno birden başlar. pos sıfır tabanlıdır.",
+    "check_en": "Line and column numbers start at one. The absolute position starts at zero.",
+    "verify_tr": "Karşılaştırma örneği · loads('[1,]') → lineno=1, colno=4, pos=3",
+    "verify_en": "Reference case · loads('[1,]') → lineno=1, colno=4, pos=3",
+    "commands": [
+      "Editor · Python · json JSONDecodeError"
+    ],
+    "url": "https://docs.python.org/3/library/json.html"
+  },
+  {
+    "id": "python-re-search",
+    "terms": [
+      "Python re.search",
+      "regex yanlış konum",
+      "regex first match",
+      "re.search",
+      "Python search"
+    ],
+    "title_tr": "Python re.search · Eşleşme başlangıç konumu",
+    "title_en": "Python re.search · Offset of the first match",
+    "check_tr": "search ilk uygun konumu tarar. Sonuç başlangıcı sıfır olmak zorunda değildir.",
+    "check_en": "Search scans for the first match anywhere in the input.",
+    "verify_tr": "Karşılaştırma örneği · re.search('b','abc').start() → 1",
+    "verify_en": "Reference case · re.search('b','abc').start() → 1",
+    "commands": [
+      "python3 -I -B -S -m pydoc re.search"
+    ],
+    "url": "https://docs.python.org/3/library/re.html#re.search"
+  },
+  {
+    "id": "python-re-match",
+    "terms": [
+      "Python re.match",
+      "ikinci satır bulunmuyor",
+      "multiline match missing",
+      "re.match",
+      "Python match"
+    ],
+    "title_tr": "Python re.match · İkinci satır eşleşmiyor",
+    "title_en": "Python re.match · Missing match on the second line",
+    "check_tr": "match çok satırlı kipte bile metnin başından dener.",
+    "check_en": "Match starts only at the beginning even in multiline mode.",
+    "verify_tr": "Karşılaştırma örneği · re.match('b','a\\nb',re.M) → None",
+    "verify_en": "Reference case · re.match('b','a\\nb',re.M) → None",
+    "commands": [
+      "python3 -I -B -S -m pydoc re.match"
+    ],
+    "url": "https://docs.python.org/3/library/re.html#re.match"
+  },
+  {
+    "id": "python-re-fullmatch",
+    "terms": [
+      "Python re.fullmatch",
+      "regex sonda fazlalık",
+      "partial regex accepted",
+      "re.fullmatch",
+      "Python fullmatch"
+    ],
+    "title_tr": "Python re.fullmatch · Sonda kalan karakterler",
+    "title_en": "Python re.fullmatch · Trailing text prevents a complete match",
+    "check_tr": "Tüm metin doğrulanacaksa eşleşme son karaktere kadar sürmelidir.",
+    "check_en": "A full match must consume the entire input.",
+    "verify_tr": "Karşılaştırma örneği · re.fullmatch('[0-9]+','2x') → None",
+    "verify_en": "Reference case · re.fullmatch('[0-9]+','2x') → None",
+    "commands": [
+      "python3 -I -B -S -m pydoc re.fullmatch"
+    ],
+    "url": "https://docs.python.org/3/library/re.html#re.fullmatch"
+  },
+  {
+    "id": "python-re-split",
+    "terms": [
+      "Python re.split",
+      "ayraç çıktıda görünüyor",
+      "regex delimiter retained",
+      "re.split",
+      "python regex split"
+    ],
+    "title_tr": "Python re.split · Ayraç sonuç listesinde görünüyor",
+    "title_en": "Python re.split · Captured separators appear in the result",
+    "check_tr": "Yakalayan gruplar ayraçları sonuç listesine ekler.",
+    "check_en": "Capturing groups put separators into the result list.",
+    "verify_tr": "Karşılaştırma örneği · re.split('(,)','a,b') → ['a',',','b']",
+    "verify_en": "Reference case · re.split('(,)','a,b') → ['a',',','b']",
+    "commands": [
+      "python3 -I -B -S -m pydoc re.split"
+    ],
+    "url": "https://docs.python.org/3/library/re.html#re.split"
+  },
+  {
+    "id": "python-re-findall",
+    "terms": [
+      "Python re.findall",
+      "regex sonuçları tuple",
+      "findall returns tuples",
+      "re.findall",
+      "Python findall"
+    ],
+    "title_tr": "Python re.findall · Sonuçlar neden demet olarak geliyor?",
+    "title_en": "Python re.findall · Multiple groups produce tuples",
+    "check_tr": "Birden fazla yakalayan grup, her eşleşmeyi demet olarak döndürür.",
+    "check_en": "Multiple capture groups yield one tuple per match.",
+    "verify_tr": "Karşılaştırma örneği · re.findall('(a)(b)','ab') → [('a','b')]",
+    "verify_en": "Reference case · re.findall('(a)(b)','ab') → [('a','b')]",
+    "commands": [
+      "python3 -I -B -S -m pydoc re.findall"
+    ],
+    "url": "https://docs.python.org/3/library/re.html#re.findall"
+  },
+  {
+    "id": "python-re-sub",
+    "terms": [
+      "Python re.sub",
+      "regex tümünü değiştirmedi",
+      "replacement count limit",
+      "re.sub",
+      "Python sub"
+    ],
+    "title_tr": "Python re.sub · Yalnızca ilk eşleşmeler değişiyor",
+    "title_en": "Python re.sub · Replacement stops after a few matches",
+    "check_tr": "Pozitif count soldan başlayarak değiştirilecek eşleşme sayısını sınırlar.",
+    "check_en": "A positive count limits how many matches are replaced from the left.",
+    "verify_tr": "Karşılaştırma örneği · re.sub('a','x','aaa',count=2) → 'xxa'",
+    "verify_en": "Reference case · re.sub('a','x','aaa',count=2) → 'xxa'",
+    "commands": [
+      "python3 -I -B -S -m pydoc re.sub"
+    ],
+    "url": "https://docs.python.org/3/library/re.html#re.sub"
+  },
+  {
+    "id": "python-re-escape",
+    "terms": [
+      "Python re.escape",
+      "regex özel karakter",
+      "literal metacharacter",
+      "re.escape",
+      "Python escape"
+    ],
+    "title_tr": "Python re.escape · Nokta tek karakter olarak aranıyor",
+    "title_en": "Python re.escape · Matching a literal dot",
+    "check_tr": "Metin içindeki nokta gibi desen karakterlerini gerçek anlamıyla ara.",
+    "check_en": "Escape pattern metacharacters such as a literal dot.",
+    "verify_tr": "Karşılaştırma örneği · re.fullmatch(re.escape('a.b'),'acb') → None",
+    "verify_en": "Reference case · re.fullmatch(re.escape('a.b'),'acb') → None",
+    "commands": [
+      "python3 -I -B -S -m pydoc re.escape"
+    ],
+    "url": "https://docs.python.org/3/library/re.html#re.escape"
+  },
+  {
+    "id": "python-re-multiline",
+    "terms": [
+      "Python re.MULTILINE",
+      "regex satır başı",
+      "caret line anchors",
+      "re.MULTILINE",
+      "Python MULTILINE"
+    ],
+    "title_tr": "Python re.MULTILINE · Satır başı işareti beklenenden az eşleşiyor",
+    "title_en": "Python re.MULTILINE · Anchors miss line starts",
+    "check_tr": "Çok satırlı kipte satır başı işareti satır sonundan sonra da eşleşir.",
+    "check_en": "Multiline anchoring lets the caret match after a newline.",
+    "verify_tr": "Karşılaştırma örneği · re.findall('^x','x\\nx',re.M) → ['x','x']",
+    "verify_en": "Reference case · re.findall('^x','x\\nx',re.M) → ['x','x']",
+    "commands": [
+      "python3 -I -B -S -m pydoc re.MULTILINE"
+    ],
+    "url": "https://docs.python.org/3/library/re.html#re.MULTILINE"
+  },
+  {
+    "id": "python-re-dotall",
+    "terms": [
+      "Python re.DOTALL",
+      "nokta satır sonu",
+      "dot skips newline",
+      "re.DOTALL",
+      "Python DOTALL"
+    ],
+    "title_tr": "Python re.DOTALL · Nokta satır sonunu kapsamıyor",
+    "title_en": "Python re.DOTALL · A dot skips line breaks",
+    "check_tr": "Varsayılan nokta satır sonunu kapsamaz. DOTALL kapsar.",
+    "check_en": "The default dot excludes newlines. DOTALL includes them.",
+    "verify_tr": "Karşılaştırma örneği · re.findall('a.b','a\\nb',re.S) → ['a\\nb']",
+    "verify_en": "Reference case · re.findall('a.b','a\\nb',re.S) → ['a\\nb']",
+    "commands": [
+      "python3 -I -B -S -m pydoc re.DOTALL"
+    ],
+    "url": "https://docs.python.org/3/library/re.html#re.DOTALL"
+  },
+  {
+    "id": "python-re-ascii",
+    "terms": [
+      "Python re.ASCII",
+      "regex Unicode rakam",
+      "unicode digits matched",
+      "re.ASCII",
+      "Python ASCII"
+    ],
+    "title_tr": "Python re.ASCII · Beklenmeyen Unicode rakamları",
+    "title_en": "Python re.ASCII · Decimal matching includes Unicode digits",
+    "check_tr": "Dizge deseninde rakam sınıfı Unicode ondalıklarını da kapsar. ASCII kipi daraltır.",
+    "check_en": "Decimal digit classes include Unicode digits unless restricted to ASCII.",
+    "verify_tr": "Karşılaştırma örneği · re.findall(r'\\d','١2',re.ASCII) → ['2']",
+    "verify_en": "Reference case · re.findall(r'\\d','١2',re.ASCII) → ['2']",
+    "commands": [
+      "python3 -I -B -S -m pydoc re.ASCII"
+    ],
+    "url": "https://docs.python.org/3/library/re.html#re.ASCII"
+  },
+  {
+    "id": "python-timedelta-seconds",
+    "terms": [
+      "Python timedelta.seconds",
+      "günler hesaba katılmadı",
+      "elapsed days missing",
+      "timedelta.seconds",
+      "Python seconds"
+    ],
+    "title_tr": "Python timedelta.seconds · Geçen günler süreye dahil edilmiyor",
+    "title_en": "Python timedelta.seconds · Elapsed time omits whole days",
+    "check_tr": "seconds yalnızca gün içindeki kalandır. Toplam süreyi total_seconds verir.",
+    "check_en": "Seconds holds only the within-day remainder. Total seconds includes days.",
+    "verify_tr": "Karşılaştırma örneği · timedelta(days=1,seconds=3).total_seconds() → 86403.0",
+    "verify_en": "Reference case · timedelta(days=1,seconds=3).total_seconds() → 86403.0",
+    "commands": [
+      "Editor · Python · timedelta.seconds"
+    ],
+    "url": "https://docs.python.org/3/library/datetime.html#datetime.timedelta.seconds"
+  },
+  {
+    "id": "python-datetime-replace",
+    "terms": [
+      "Python datetime.replace",
+      "saat dilimi değişmedi",
+      "timezone relabel",
+      "datetime.replace",
+      "Python replace"
+    ],
+    "title_tr": "Python datetime.replace · Saat dilimi değişti ama saat aynı",
+    "title_en": "Python datetime.replace · Clock unchanged after a zone replacement",
+    "check_tr": "tzinfo değiştirmek saat alanını dönüştürmeden yeni bölgeyi ilişkilendirir.",
+    "check_en": "Replacing tzinfo attaches a different time zone without adjusting clock fields.",
+    "verify_tr": "Karşılaştırma örneği · 12:00 UTC, replace(tzinfo=UTC+02) → 12:00 +02",
+    "verify_en": "Reference case · 12:00 UTC, replace(tzinfo=UTC+02) → 12:00 +02",
+    "commands": [
+      "Editor · Python · datetime.replace"
+    ],
+    "url": "https://docs.python.org/3/library/datetime.html#datetime.datetime.replace"
+  },
+  {
+    "id": "python-datetime-astimezone",
+    "terms": [
+      "Python datetime.astimezone",
+      "saat kaydı iki saat",
+      "timezone conversion offset",
+      "datetime.astimezone",
+      "Python astimezone"
+    ],
+    "title_tr": "Python datetime.astimezone · Saat dilimi dönüşümünde saat farkı",
+    "title_en": "Python datetime.astimezone · Clock shift during timezone conversion",
+    "check_tr": "astimezone aynı anı hedef bölgenin yerel saatiyle gösterir.",
+    "check_en": "Astimezone represents the same instant in the target zone.",
+    "verify_tr": "Karşılaştırma örneği · 12:00 UTC, astimezone(UTC+02) → 14:00 +02",
+    "verify_en": "Reference case · 12:00 UTC, astimezone(UTC+02) → 14:00 +02",
+    "commands": [
+      "Editor · Python · datetime.astimezone"
+    ],
+    "url": "https://docs.python.org/3/library/datetime.html#datetime.datetime.astimezone"
+  },
+  {
+    "id": "python-date-isocalendar",
+    "terms": [
+      "Python date.isocalendar",
+      "hafta yılı yanlış",
+      "ISO week year",
+      "date.isocalendar",
+      "Python isocalendar"
+    ],
+    "title_tr": "Python date.isocalendar · Hafta yılı ile takvim yılı farklı",
+    "title_en": "Python date.isocalendar · ISO week year differs from the calendar",
+    "check_tr": "ISO hafta yılı takvim yılından farklı başlayabilir.",
+    "check_en": "The ISO week year can differ near a calendar year boundary.",
+    "verify_tr": "Karşılaştırma örneği · date(2021,1,1).isocalendar() → (2020,53,5)",
+    "verify_en": "Reference case · date(2021,1,1).isocalendar() → (2020,53,5)",
+    "commands": [
+      "Editor · Python · date.isocalendar"
+    ],
+    "url": "https://docs.python.org/3/library/datetime.html#datetime.date.isocalendar"
+  },
+  {
+    "id": "python-datetime-strptime",
+    "terms": [
+      "Python datetime.strptime",
+      "tarih biçimi uyuşmuyor",
+      "date does not match format",
+      "datetime.strptime",
+      "Python strptime"
+    ],
+    "title_tr": "Python datetime.strptime · Gün ve ay sırası uyuşmuyor",
+    "title_en": "Python datetime.strptime · Day and month positions disagree",
+    "check_tr": "Gün ve ay alanlarının sırayla desene uyduğunu kontrol et.",
+    "check_en": "Check that day and month positions follow the declared format.",
+    "verify_tr": "Karşılaştırma örneği · datetime.strptime('31/12/2024','%m/%d/%Y') → ValueError",
+    "verify_en": "Reference case · datetime.strptime('31/12/2024','%m/%d/%Y') → ValueError",
+    "commands": [
+      "Editor · Python · datetime.strptime"
+    ],
+    "url": "https://docs.python.org/3/library/datetime.html#datetime.datetime.strptime"
+  },
+  {
+    "id": "python-datetime-fromtimestamp",
+    "terms": [
+      "Python datetime.fromtimestamp",
+      "epoch yerel saat",
+      "timestamp local offset",
+      "datetime.fromtimestamp",
+      "Python fromtimestamp"
+    ],
+    "title_tr": "Python datetime.fromtimestamp · Zaman damgasında yerel saat farkı",
+    "title_en": "Python datetime.fromtimestamp · Local offset in timestamp conversion",
+    "check_tr": "Bölge verilmezse sistemin yerel saati kullanılır.",
+    "check_en": "Omitting the timezone uses system local time.",
+    "verify_tr": "Karşılaştırma örneği · datetime.fromtimestamp(0,timezone.utc) → 1970-01-01 00:00 UTC",
+    "verify_en": "Reference case · datetime.fromtimestamp(0,timezone.utc) → 1970-01-01 00:00 UTC",
+    "commands": [
+      "Editor · Python · datetime.fromtimestamp"
+    ],
+    "url": "https://docs.python.org/3/library/datetime.html#datetime.datetime.fromtimestamp"
+  },
+  {
+    "id": "python-date-weekday",
+    "terms": [
+      "Python date.weekday",
+      "pazartesi sıfır",
+      "weekday off by one",
+      "date.weekday",
+      "Python weekday"
+    ],
+    "title_tr": "Python date.weekday · Pazartesi neden sıfır?",
+    "title_en": "Python date.weekday · Weekday numbering starts at zero",
+    "check_tr": "weekday pazartesiyi sıfırdan, isoweekday birden sayar.",
+    "check_en": "Weekday starts Monday at zero, isoweekday at one.",
+    "verify_tr": "Karşılaştırma örneği · date(2024,1,1).weekday() → 0",
+    "verify_en": "Reference case · date(2024,1,1).weekday() → 0",
+    "commands": [
+      "Editor · Python · date.weekday"
+    ],
+    "url": "https://docs.python.org/3/library/datetime.html#datetime.date.weekday"
+  },
+  {
+    "id": "python-datetime-fold",
+    "terms": [
+      "Python datetime.fold",
+      "tekrarlanan yerel saat",
+      "ambiguous clock hour",
+      "datetime.fold",
+      "Python fold"
+    ],
+    "title_tr": "Python datetime.fold · Saat geri alındığında yinelenen zaman",
+    "title_en": "Python datetime.fold · Distinguishing repeated local times",
+    "check_tr": "Saat geri alındığında fold aynı yerel saatin iki oluşumunu ayırır.",
+    "check_en": "Fold distinguishes the two occurrences of a repeated local time.",
+    "verify_tr": "Karşılaştırma örneği · America/New_York 2023-11-05 01:30 → fold=0 UTC−04, fold=1 UTC−05",
+    "verify_en": "Reference case · America/New_York 2023-11-05 01:30 → fold=0 UTC−04, fold=1 UTC−05",
+    "commands": [
+      "Editor · Python · datetime.fold"
+    ],
+    "url": "https://docs.python.org/3/library/datetime.html#datetime.datetime.fold"
+  },
+  {
+    "id": "python-datetime-fromisoformat",
+    "terms": [
+      "Python datetime.fromisoformat",
+      "ISO saat dilimi Z",
+      "ISO Z suffix",
+      "datetime.fromisoformat",
+      "Python fromisoformat"
+    ],
+    "title_tr": "Python datetime.fromisoformat · ISO tarihlerinde Z son eki",
+    "title_en": "Python datetime.fromisoformat · UTC suffix in an ISO timestamp",
+    "check_tr": "Python 3.11 ve üstünde sondaki Z UTC bölgesi olarak tanınır.",
+    "check_en": "Python 3.11 and later interpret a trailing Z as UTC.",
+    "verify_tr": "Karşılaştırma örneği · datetime.fromisoformat('2024-01-01T12:00:00Z').utcoffset() → 0:00:00",
+    "verify_en": "Reference case · datetime.fromisoformat('2024-01-01T12:00:00Z').utcoffset() → 0:00:00",
+    "commands": [
+      "Editor · Python · datetime.fromisoformat"
+    ],
+    "url": "https://docs.python.org/3/library/datetime.html#datetime.datetime.fromisoformat"
+  },
+  {
+    "id": "python-date-fromordinal",
+    "terms": [
+      "Python date.fromordinal",
+      "tarih sıra sayısı",
+      "ordinal day zero",
+      "date.fromordinal",
+      "Python fromordinal"
+    ],
+    "title_tr": "Python date.fromordinal · Sıfırıncı gün kabul edilmiyor",
+    "title_en": "Python date.fromordinal · Ordinal zero is rejected",
+    "check_tr": "Proleptik Gregoryen takvimde ilk gün birden başlar.",
+    "check_en": "Proleptic Gregorian ordinals start at one.",
+    "verify_tr": "Karşılaştırma örneği · date.fromordinal(1) → 0001-01-01",
+    "verify_en": "Reference case · date.fromordinal(1) → 0001-01-01",
+    "commands": [
+      "Editor · Python · date.fromordinal"
+    ],
+    "url": "https://docs.python.org/3/library/datetime.html#datetime.date.fromordinal"
+  },
+  {
+    "id": "python-mock-assert-called-once",
+    "terms": [
+      "python mock assert_called_once",
+      "mock çağrı sayısı",
+      "expected once called twice",
+      "Mock.assert_called_once"
+    ],
+    "title_tr": "Python Mock.assert_called_once · Beklenenden fazla çağrı kaydedildi",
+    "title_en": "Python Mock.assert_called_once · More than one call was recorded",
+    "check_tr": "Doğrulama tüm çağrı geçmişini sayar.",
+    "check_en": "The assertion counts the full call history.",
+    "verify_tr": "Karşılaştırma örneği · m(1), m(1), m.assert_called_once() → AssertionError",
+    "verify_en": "Reference case · m(1), m(1), m.assert_called_once() → AssertionError",
+    "commands": [
+      "Editor · Python · Mock.assert_called_once"
+    ],
+    "url": "https://docs.python.org/3/library/unittest.mock.html"
+  },
+  {
+    "id": "python-mock-call-args",
+    "terms": [
+      "python mock call_args",
+      "mock ilk çağrı kayıp",
+      "mock shows last call",
+      "Mock.call_args"
+    ],
+    "title_tr": "Python Mock.call_args · Önceki çağrının argümanları görünmüyor",
+    "title_en": "Python Mock.call_args · Earlier arguments are missing",
+    "check_tr": "call_args yalnız son çağrıyı tutar. Öncekiler call_args_list içindedir.",
+    "check_en": "Call arguments reflect the latest call. Earlier entries remain in call_args_list.",
+    "verify_tr": "Karşılaştırma örneği · m(1), m(2), m.call_args → call(2)",
+    "verify_en": "Reference case · m(1), m(2), m.call_args → call(2)",
+    "commands": [
+      "Editor · Python · Mock.call_args"
+    ],
+    "url": "https://docs.python.org/3/library/unittest.mock.html"
+  },
+  {
+    "id": "python-mock-return-value",
+    "terms": [
+      "python mock return_value",
+      "mock nesnesi dönüyor",
+      "mock returned another mock",
+      "Mock.return_value"
+    ],
+    "title_tr": "Python Mock.return_value · Beklenen değer yerine sahte nesne dönüyor",
+    "title_en": "Python Mock.return_value · A new mock appears as the result",
+    "check_tr": "Dönüş değeri belirtilmediyse ilk çağrıda yeni bir mock oluşturulur.",
+    "check_en": "Without an explicit return value the first call creates a child mock.",
+    "verify_tr": "Karşılaştırma örneği · m=Mock(), m() is m.return_value → True",
+    "verify_en": "Reference case · m=Mock(), m() is m.return_value → True",
+    "commands": [
+      "Editor · Python · Mock.return_value"
+    ],
+    "url": "https://docs.python.org/3/library/unittest.mock.html"
+  },
+  {
+    "id": "python-mock-side-effect",
+    "terms": [
+      "python mock side_effect",
+      "mock sıra tükendi",
+      "mock side effect exhausted",
+      "Mock.side_effect"
+    ],
+    "title_tr": "Python Mock.side_effect · Dönüş değerleri dizisi tükendi",
+    "title_en": "Python Mock.side_effect · The response sequence is exhausted",
+    "check_tr": "Yinelenebilir yan etki her çağrıda bir değer tüketir.",
+    "check_en": "An iterable side effect consumes one value per call.",
+    "verify_tr": "Karşılaştırma örneği · m=Mock(side_effect=[3]), m(), m() → 3, StopIteration",
+    "verify_en": "Reference case · m=Mock(side_effect=[3]), m(), m() → 3, StopIteration",
+    "commands": [
+      "Editor · Python · Mock.side_effect"
+    ],
+    "url": "https://docs.python.org/3/library/unittest.mock.html"
+  },
+  {
+    "id": "python-unittest-mock-patch",
+    "terms": [
+      "Python unittest.mock.patch",
+      "patch etkisiz",
+      "patch wrong namespace",
+      "unittest.mock.patch",
+      "python mock patch"
+    ],
+    "title_tr": "Python unittest.mock.patch · Yama gerçek çağrıyı değiştirmiyor",
+    "title_en": "Python unittest.mock.patch · The patch misses the real call",
+    "check_tr": "Yamanın hedefi adın kullanıldığı modülde aranmalıdır.",
+    "check_en": "Patch the name in the namespace where code looks it up.",
+    "verify_tr": "Karşılaştırma örneği · app.py · from lib import fetch → patch('app.fetch')",
+    "verify_en": "Reference case · app.py · from lib import fetch → patch('app.fetch')",
+    "commands": [
+      "Editor · Python · unittest.mock.patch"
+    ],
+    "url": "https://docs.python.org/3/library/unittest.mock.html"
+  },
+  {
+    "id": "python-mock-spec-set",
+    "terms": [
+      "python mock spec_set",
+      "mock alan eklenmiyor",
+      "mock missing attribute",
+      "Mock.spec_set"
+    ],
+    "title_tr": "Python Mock.spec_set · Yeni özellik atanamıyor",
+    "title_en": "Python Mock.spec_set · Assignment to a new attribute fails",
+    "check_tr": "spec_set belirtilen nesnede olmayan alanların atanmasını engeller.",
+    "check_en": "A strict spec prevents assigning attributes absent from the reference object.",
+    "verify_tr": "Karşılaştırma örneği · m=Mock(spec_set=list), m.extra=1 → AttributeError",
+    "verify_en": "Reference case · m=Mock(spec_set=list), m.extra=1 → AttributeError",
+    "commands": [
+      "Editor · Python · Mock.spec_set"
+    ],
+    "url": "https://docs.python.org/3/library/unittest.mock.html"
+  },
+  {
+    "id": "python-create-autospec",
+    "terms": [
+      "Python create_autospec",
+      "mock argüman hatası",
+      "autospec wrong arguments",
+      "python mock create_autospec"
+    ],
+    "title_tr": "Python create_autospec · Eksik çağrı argümanı reddediliyor",
+    "title_en": "Python create_autospec · A missing argument fails signature checks",
+    "check_tr": "Otomatik özellik çıkarımı çağrı imzasını denetler.",
+    "check_en": "Autospec checks calls against the source signature.",
+    "verify_tr": "Karşılaştırma örneği · f(a,b), create_autospec(f)(1) → TypeError",
+    "verify_en": "Reference case · f(a,b), create_autospec(f)(1) → TypeError",
+    "commands": [
+      "Editor · Python · create_autospec"
+    ],
+    "url": "https://docs.python.org/3/library/unittest.mock.html"
+  },
+  {
+    "id": "python-mock-reset-mock",
+    "terms": [
+      "python mock reset_mock",
+      "mock değer sıfırlanmadı",
+      "reset mock retained value",
+      "Mock.reset_mock"
+    ],
+    "title_tr": "Python Mock.reset_mock · Sıfırlamadan sonra dönüş değeri korunuyor",
+    "title_en": "Python Mock.reset_mock · The configured response survives reset",
+    "check_tr": "Varsayılan sıfırlama çağrıları temizler, belirlenen dönüş değerini korur.",
+    "check_en": "Resetting by default clears calls and retains the configured return value.",
+    "verify_tr": "Karşılaştırma örneği · m=Mock(return_value=4), m.reset_mock(), m() → 4",
+    "verify_en": "Reference case · m=Mock(return_value=4), m.reset_mock(), m() → 4",
+    "commands": [
+      "Editor · Python · Mock.reset_mock"
+    ],
+    "url": "https://docs.python.org/3/library/unittest.mock.html"
+  },
+  {
+    "id": "python-asyncmock-await-count",
+    "terms": [
+      "Python AsyncMock.await_count",
+      "mock beklenmedi",
+      "async mock never awaited",
+      "AsyncMock.await_count",
+      "python mock await_count"
+    ],
+    "title_tr": "Python AsyncMock.await_count · Çağrı sayısı ile bekleme sayısı farklı",
+    "title_en": "Python AsyncMock.await_count · Call count differs from await count",
+    "check_tr": "Çağrı kaydı ile await kaydı farklıdır.",
+    "check_en": "Calling an async mock and awaiting it are tracked separately.",
+    "verify_tr": "Karşılaştırma örneği · coro=m() → call_count=1, await_count=0",
+    "verify_en": "Reference case · coro=m() → call_count=1, await_count=0",
+    "commands": [
+      "Editor · Python · AsyncMock.await_count"
+    ],
+    "url": "https://docs.python.org/3/library/unittest.mock.html"
+  },
+  {
+    "id": "python-mock-mock-calls",
+    "terms": [
+      "python mock mock_calls",
+      "alt çağrılar görünmüyor",
+      "child mock calls",
+      "Mock.mock_calls"
+    ],
+    "title_tr": "Python Mock.mock_calls · Alt nesnenin çağrısı sayaçta görünmüyor",
+    "title_en": "Python Mock.mock_calls · Child calls are absent from the direct count",
+    "check_tr": "Alt nesne çağrıları üst nesnenin doğrudan çağrı sayısına eklenmez.",
+    "check_en": "Child calls appear in the full call trace without incrementing the parent's direct count.",
+    "verify_tr": "Karşılaştırma örneği · m.child(5) → m.call_count=0, m.mock_calls=[call.child(5)]",
+    "verify_en": "Reference case · m.child(5) → m.call_count=0, m.mock_calls=[call.child(5)]",
+    "commands": [
+      "Editor · Python · Mock.mock_calls"
+    ],
+    "url": "https://docs.python.org/3/library/unittest.mock.html"
+  },
+  {
+    "id": "python-csv-reader",
+    "terms": [
+      "Python csv.reader",
+      "CSV sayı metin",
+      "CSV numbers are strings",
+      "csv.reader",
+      "Python reader"
+    ],
+    "title_tr": "Python csv.reader · Sayılar metin olarak okunuyor",
+    "title_en": "Python csv.reader · Numbers arrive as strings",
+    "check_tr": "Varsayılan CSV okuyucusu sayısal görünen alanları da metin olarak tutar.",
+    "check_en": "The default reader preserves fields as strings.",
+    "verify_tr": "Karşılaştırma örneği · next(csv.reader(['02,3'])) → ['02','3']",
+    "verify_en": "Reference case · next(csv.reader(['02,3'])) → ['02','3']",
+    "commands": [
+      "Editor · Python · csv.reader"
+    ],
+    "url": "https://docs.python.org/3/library/csv.html"
+  },
+  {
+    "id": "python-csv-dictreader",
+    "terms": [
+      "Python csv.DictReader",
+      "CSV ilk satır kayıp",
+      "CSV first row missing",
+      "csv.DictReader",
+      "Python DictReader"
+    ],
+    "title_tr": "Python csv.DictReader · İlk satır başlık olarak kullanılıyor",
+    "title_en": "Python csv.DictReader · The first row becomes a header",
+    "check_tr": "Alan adları belirtilmezse ilk satır başlık olarak tüketilir.",
+    "check_en": "Without supplied field names the first row provides headers.",
+    "verify_tr": "Karşılaştırma örneği · next(DictReader(['a,b','1,2'])) → {'a':'1','b':'2'}",
+    "verify_en": "Reference case · next(DictReader(['a,b','1,2'])) → {'a':'1','b':'2'}",
+    "commands": [
+      "Editor · Python · csv.DictReader"
+    ],
+    "url": "https://docs.python.org/3/library/csv.html"
+  },
+  {
+    "id": "python-csv-restkey",
+    "terms": [
+      "Python CSV restkey",
+      "CSV fazla sütun",
+      "extra CSV columns",
+      "CSV restkey"
+    ],
+    "title_tr": "Python csv restkey · Fazla sütunlar nereye gidiyor?",
+    "title_en": "Python csv restkey · Surplus fields collected in a list",
+    "check_tr": "Fazla alanlar restkey altında listeye alınır.",
+    "check_en": "Surplus fields are collected into a list under restkey.",
+    "verify_tr": "Karşılaştırma örneği · Header a,b · row 1,2,3 · restkey=x → x=['3']",
+    "verify_en": "Reference case · Header a,b · row 1,2,3 · restkey=x → x=['3']",
+    "commands": [
+      "Editor · Python · csv restkey"
+    ],
+    "url": "https://docs.python.org/3/library/csv.html"
+  },
+  {
+    "id": "python-csv-restval",
+    "terms": [
+      "Python CSV restval",
+      "CSV eksik sütun",
+      "missing CSV fields",
+      "CSV restval"
+    ],
+    "title_tr": "Python csv restval · Eksik sütunlar nasıl dolduruluyor?",
+    "title_en": "Python csv restval · Filling short rows",
+    "check_tr": "Kısa satırdaki eksik alanlara restval atanır.",
+    "check_en": "Missing fields in a short record receive restval.",
+    "verify_tr": "Karşılaştırma örneği · Header a,b · row 1 · restval='?' → b='?'",
+    "verify_en": "Reference case · Header a,b · row 1 · restval='?' → b='?'",
+    "commands": [
+      "Editor · Python · csv restval"
+    ],
+    "url": "https://docs.python.org/3/library/csv.html"
+  },
+  {
+    "id": "python-csv-extrasaction",
+    "terms": [
+      "Python CSV extrasaction",
+      "CSV beklenmeyen anahtar",
+      "dict contains fields not in fieldnames",
+      "CSV extrasaction"
+    ],
+    "title_tr": "Python csv extrasaction · Bilinmeyen anahtar reddediliyor",
+    "title_en": "Python csv extrasaction · An unexpected dictionary key is rejected",
+    "check_tr": "DictWriter bilinmeyen anahtarı varsayılan olarak reddeder.",
+    "check_en": "DictWriter rejects unlisted keys by default.",
+    "verify_tr": "Karşılaştırma örneği · fieldnames=['a'] · {'a':1,'b':2} → ValueError",
+    "verify_en": "Reference case · fieldnames=['a'] · {'a':1,'b':2} → ValueError",
+    "commands": [
+      "Editor · Python · csv extrasaction"
+    ],
+    "url": "https://docs.python.org/3/library/csv.html"
+  },
+  {
+    "id": "python-csv-doublequote",
+    "terms": [
+      "Python CSV doublequote",
+      "CSV çift tırnak",
+      "doubled quotes csv",
+      "CSV doublequote"
+    ],
+    "title_tr": "Python csv doublequote · Tırnak içindeki çift tırnak",
+    "title_en": "Python csv doublequote · Escaped quotes inside a field",
+    "check_tr": "Tırnak içindeki bitişik iki tırnak tek karakter olarak çözülür.",
+    "check_en": "A doubled quote inside a quoted field represents one character.",
+    "verify_tr": "Karşılaştırma örneği · CSV “\"a\"\"b\"” → a\"b",
+    "verify_en": "Reference case · CSV “\"a\"\"b\"” → a\"b",
+    "commands": [
+      "Editor · Python · csv doublequote"
+    ],
+    "url": "https://docs.python.org/3/library/csv.html"
+  },
+  {
+    "id": "python-csv-skipinitialspace",
+    "terms": [
+      "Python CSV skipinitialspace",
+      "CSV ayraç sonrası boşluk",
+      "spaces after delimiter",
+      "CSV skipinitialspace"
+    ],
+    "title_tr": "Python csv skipinitialspace · Ayraçtan sonraki boşluklar",
+    "title_en": "Python csv skipinitialspace · Spaces immediately after a delimiter",
+    "check_tr": "Seçenek yalnız ayraçtan hemen sonraki boşlukları atlar.",
+    "check_en": "This option skips immediate spaces after delimiters, preserving trailing spaces.",
+    "verify_tr": "Karşılaştırma örneği · 'x, y ' · skipinitialspace=True → ['x','y ']",
+    "verify_en": "Reference case · 'x, y ' · skipinitialspace=True → ['x','y ']",
+    "commands": [
+      "Editor · Python · csv skipinitialspace"
+    ],
+    "url": "https://docs.python.org/3/library/csv.html"
+  },
+  {
+    "id": "python-csv-sniffer",
+    "terms": [
+      "Python CSV Sniffer",
+      "CSV başlık yanlış",
+      "CSV header guessed",
+      "CSV Sniffer"
+    ],
+    "title_tr": "Python csv Sniffer · Başlık satırı yanlış tahmin ediliyor",
+    "title_en": "Python csv Sniffer · The guessed header is incorrect",
+    "check_tr": "has_header örneğe dayalı tahmindir. Bilinen etiketlerle karşılaştır.",
+    "check_en": "Header detection is heuristic. Compare it with the declared labels.",
+    "verify_tr": "Karşılaştırma örneği · schema id,name · first row 7,Ada → data",
+    "verify_en": "Reference case · schema id,name · first row 7,Ada → data",
+    "commands": [
+      "Editor · Python · csv Sniffer"
+    ],
+    "url": "https://docs.python.org/3/library/csv.html"
+  },
+  {
+    "id": "python-csv-writer",
+    "terms": [
+      "Python csv.writer",
+      "CSV null boş",
+      "CSV null lost",
+      "csv.writer",
+      "Python writer"
+    ],
+    "title_tr": "Python csv.writer · None ile boş metin ayrımı kayboluyor",
+    "title_en": "Python csv.writer · A null value becomes an empty field",
+    "check_tr": "Yazıcı None değerini boş alana dönüştürür ve ayrım kaybolur.",
+    "check_en": "The writer serializes None as an empty field, losing the distinction.",
+    "verify_tr": "Karşılaştırma örneği · [1,None,3] → 1,,3",
+    "verify_en": "Reference case · [1,None,3] → 1,,3",
+    "commands": [
+      "Editor · Python · csv.writer"
+    ],
+    "url": "https://docs.python.org/3/library/csv.html"
+  },
+  {
+    "id": "python-csv-delimiter",
+    "terms": [
+      "Python CSV delimiter",
+      "CSV tek sütun",
+      "CSV single column",
+      "CSV delimiter"
+    ],
+    "title_tr": "Python csv delimiter · Tüm satır tek sütuna giriyor",
+    "title_en": "Python csv delimiter · An entire row becomes a single field",
+    "check_tr": "Okuyucudaki tek karakterlik ayraç gerçek dosya biçimiyle eşleşmelidir.",
+    "check_en": "The one-character delimiter must match the file format.",
+    "verify_tr": "Karşılaştırma örneği · 'x:y' · delimiter=':' → ['x','y']",
+    "verify_en": "Reference case · 'x:y' · delimiter=':' → ['x','y']",
+    "commands": [
+      "Editor · Python · csv delimiter"
+    ],
+    "url": "https://docs.python.org/3/library/csv.html"
+  },
+  {
+    "id": "python-path-suffix",
+    "terms": [
+      "Python Path.suffix",
+      "dosya çift uzantı",
+      "compound file extension",
+      "Path.suffix",
+      "Python suffix"
+    ],
+    "title_tr": "Python Path.suffix · Çift uzantının yalnız son kısmı görünüyor",
+    "title_en": "Python Path.suffix · Only the last extension is returned",
+    "check_tr": "suffix yalnız son uzantıyı verir.",
+    "check_en": "Suffix returns only the last extension.",
+    "verify_tr": "Karşılaştırma örneği · Path('a.tar.gz').suffix → '.gz'",
+    "verify_en": "Reference case · Path('a.tar.gz').suffix → '.gz'",
+    "commands": [
+      "Editor · Python · Path.suffix"
+    ],
+    "url": "https://docs.python.org/3/library/pathlib.html#pathlib.PurePath.suffix"
+  },
+  {
+    "id": "python-path-stem",
+    "terms": [
+      "Python Path.stem",
+      "gizli dosya gövdesi",
+      "dotfile basename empty",
+      "Path.stem",
+      "Python stem"
+    ],
+    "title_tr": "Python Path.stem · Gizli dosyanın adı noktayı koruyor",
+    "title_en": "Python Path.stem · A dotfile keeps its leading dot",
+    "check_tr": "Başlangıç noktası tek başına uzantı oluşturmaz.",
+    "check_en": "A leading dot alone does not mark an extension.",
+    "verify_tr": "Karşılaştırma örneği · Path('.profile').stem → '.profile'",
+    "verify_en": "Reference case · Path('.profile').stem → '.profile'",
+    "commands": [
+      "Editor · Python · Path.stem"
+    ],
+    "url": "https://docs.python.org/3/library/pathlib.html#pathlib.PurePath.stem"
+  },
+  {
+    "id": "python-purepath-is-relative-to",
+    "terms": [
+      "Python PurePath.is_relative_to",
+      "yol içinde üst dizin",
+      "lexical parent mismatch",
+      "PurePath.is_relative_to",
+      "Python is_relative_to"
+    ],
+    "title_tr": "Python PurePath.is_relative_to · Üst dizin bileşeni yanlış değerlendiriliyor",
+    "title_en": "Python PurePath.is_relative_to · Parent traversal in a lexical comparison",
+    "check_tr": "Bu kontrol sözlükseldir ve üst dizin bileşenlerini çözmez.",
+    "check_en": "This lexical check does not resolve parent traversal components.",
+    "verify_tr": "Karşılaştırma örneği · PurePath('/a/../b').is_relative_to('/a') → True",
+    "verify_en": "Reference case · PurePath('/a/../b').is_relative_to('/a') → True",
+    "commands": [
+      "Editor · Python · PurePath.is_relative_to"
+    ],
+    "url": "https://docs.python.org/3/library/pathlib.html#pathlib.PurePath.is_relative_to"
+  },
+  {
+    "id": "python-path-with-suffix",
+    "terms": [
+      "Python Path.with_suffix",
+      "uzantı değiştirme hatası",
+      "invalid suffix",
+      "Path.with_suffix",
+      "Python with_suffix"
+    ],
+    "title_tr": "Python Path.with_suffix · Yeni uzantı reddediliyor",
+    "title_en": "Python Path.with_suffix · A replacement suffix is rejected",
+    "check_tr": "Boş olmayan uzantının başında nokta gerekir.",
+    "check_en": "A nonempty replacement suffix must start with a dot.",
+    "verify_tr": "Karşılaştırma örneği · Path('a.py').with_suffix('txt') → ValueError",
+    "verify_en": "Reference case · Path('a.py').with_suffix('txt') → ValueError",
+    "commands": [
+      "Editor · Python · Path.with_suffix"
+    ],
+    "url": "https://docs.python.org/3/library/pathlib.html#pathlib.PurePath.with_suffix"
+  },
+  {
+    "id": "python-path-joinpath",
+    "terms": [
+      "Python Path.joinpath",
+      "yol kökü kayboluyor",
+      "absolute join discards path",
+      "Path.joinpath",
+      "Python joinpath"
+    ],
+    "title_tr": "Python Path.joinpath · Önceki dizin yolu kayboluyor",
+    "title_en": "Python Path.joinpath · An absolute component replaces the base",
+    "check_tr": "POSIX yollarında mutlak bileşen önceki kökü geçersiz kılar.",
+    "check_en": "An absolute POSIX component discards previous segments.",
+    "verify_tr": "Karşılaştırma örneği · PurePosixPath('/one').joinpath('/two') → /two",
+    "verify_en": "Reference case · PurePosixPath('/one').joinpath('/two') → /two",
+    "commands": [
+      "Editor · Python · Path.joinpath"
+    ],
+    "url": "https://docs.python.org/3/library/pathlib.html#pathlib.PurePath.joinpath"
+  },
+  {
+    "id": "python-purepath-relative-to",
+    "terms": [
+      "Python PurePath.relative_to",
+      "ortak kök bulunamadı",
+      "path not in subpath",
+      "PurePath.relative_to",
+      "Python relative_to"
+    ],
+    "title_tr": "Python PurePath.relative_to · Hedef dizin belirtilen kökün altında bulunmuyor",
+    "title_en": "Python PurePath.relative_to · Target falls outside the requested base",
+    "check_tr": "Varsayılan işlem üst dizin ilişkisi gerektirir.",
+    "check_en": "The default operation requires the requested base to be an ancestor.",
+    "verify_tr": "Karşılaştırma örneği · PurePosixPath('/a/x').relative_to('/b') → ValueError",
+    "verify_en": "Reference case · PurePosixPath('/a/x').relative_to('/b') → ValueError",
+    "commands": [
+      "Editor · Python · PurePath.relative_to"
+    ],
+    "url": "https://docs.python.org/3/library/pathlib.html#pathlib.PurePath.relative_to"
+  },
+  {
+    "id": "python-path-parents",
+    "terms": [
+      "Python Path.parents",
+      "ebeveyn dizin sırası",
+      "parent index order",
+      "Path.parents",
+      "Python parents"
+    ],
+    "title_tr": "Python Path.parents · Üst dizinlerin liste sırası",
+    "title_en": "Python Path.parents · Order of parent directories",
+    "check_tr": "İlk eleman en yakın üst klasördür.",
+    "check_en": "The first ancestor is the immediate parent.",
+    "verify_tr": "Karşılaştırma örneği · PurePosixPath('/a/b').parents[0] → /a",
+    "verify_en": "Reference case · PurePosixPath('/a/b').parents[0] → /a",
+    "commands": [
+      "Editor · Python · Path.parents"
+    ],
+    "url": "https://docs.python.org/3/library/pathlib.html#pathlib.PurePath.parents"
+  },
+  {
+    "id": "python-path-glob",
+    "terms": [
+      "Python Path.glob",
+      "gizli dosya eşleşti",
+      "pathlib hidden match",
+      "Path.glob",
+      "Python glob"
+    ],
+    "title_tr": "Python Path.glob · Gizli dosya desenle eşleşiyor",
+    "title_en": "Python Path.glob · A wildcard includes hidden files",
+    "check_tr": "pathlib desenleri noktayla başlayan dosyaları özel olarak dışlamaz.",
+    "check_en": "Pathlib globbing does not automatically exclude dotfiles.",
+    "verify_tr": "Karşılaştırma örneği · .note.txt · glob('*.txt') → .note.txt",
+    "verify_en": "Reference case · .note.txt · glob('*.txt') → .note.txt",
+    "commands": [
+      "Editor · Python · Path.glob"
+    ],
+    "url": "https://docs.python.org/3/library/pathlib.html#pathlib.Path.glob"
+  },
+  {
+    "id": "python-purepath-match",
+    "terms": [
+      "Python PurePath.match",
+      "göreli desen eşleşmesi",
+      "relative path pattern",
+      "PurePath.match",
+      "python match path"
+    ],
+    "title_tr": "Python PurePath.match · Göreli yol deseninin başlangıç noktası",
+    "title_en": "Python PurePath.match · Relative matching starts from the right",
+    "check_tr": "Göreli desen yolun sağ tarafından eşleştirilir.",
+    "check_en": "Relative patterns match from the right end of the path.",
+    "verify_tr": "Karşılaştırma örneği · PurePosixPath('/a/b/c').match('b/c') → True",
+    "verify_en": "Reference case · PurePosixPath('/a/b/c').match('b/c') → True",
+    "commands": [
+      "Editor · Python · PurePath.match"
+    ],
+    "url": "https://docs.python.org/3/library/pathlib.html#pathlib.PurePath.match"
+  },
+  {
+    "id": "python-path-resolve",
+    "terms": [
+      "Python Path.resolve",
+      "sembolik hedef kayıp",
+      "resolve missing target",
+      "Path.resolve",
+      "Python resolve"
+    ],
+    "title_tr": "Python Path.resolve · Hedefi eksik bağlantı",
+    "title_en": "Python Path.resolve · A link target cannot be resolved",
+    "check_tr": "strict açıkken bulunmayan bileşen hata üretir.",
+    "check_en": "Strict resolution fails on a missing component.",
+    "verify_tr": "Karşılaştırma örneği · missing path · resolve(strict=True) → FileNotFoundError",
+    "verify_en": "Reference case · missing path · resolve(strict=True) → FileNotFoundError",
+    "commands": [
+      "Editor · Python · Path.resolve"
+    ],
+    "url": "https://docs.python.org/3/library/pathlib.html#pathlib.Path.resolve"
+  },
+  {
+    "id": "python-math-ceil",
+    "terms": [
+      "Python math.ceil",
+      "negatif sayı yukarı",
+      "negative ceiling",
+      "math.ceil",
+      "Python ceil"
+    ],
+    "title_tr": "Python math.ceil · Negatif sayının üst tam sayısı",
+    "title_en": "Python math.ceil · Ceiling of a negative fraction",
+    "check_tr": "Yukarı yuvarlama sayının altına inmeyen en küçük tam sayıyı verir.",
+    "check_en": "Ceiling picks the smallest integer no lower than the input.",
+    "verify_tr": "Karşılaştırma örneği · ceil(-1.8) → -1",
+    "verify_en": "Reference case · ceil(-1.8) → -1",
+    "commands": [
+      "python3 -I -B -S -m pydoc math.ceil"
+    ],
+    "url": "https://docs.python.org/3/library/math.html#math.ceil"
+  },
+  {
+    "id": "python-math-trunc",
+    "terms": [
+      "Python math.trunc",
+      "kesir atma negatif",
+      "truncate negative",
+      "math.trunc",
+      "Python trunc"
+    ],
+    "title_tr": "Python math.trunc · Negatif sayıda kesir atma",
+    "title_en": "Python math.trunc · Truncating a negative fraction",
+    "check_tr": "Kesir atma sıfıra doğrudur. floor aşağı yönlüdür.",
+    "check_en": "Truncation moves toward zero while floor moves downward.",
+    "verify_tr": "Karşılaştırma örneği · trunc(-1.2), floor(-1.2) → -1,-2",
+    "verify_en": "Reference case · trunc(-1.2), floor(-1.2) → -1,-2",
+    "commands": [
+      "python3 -I -B -S -m pydoc math.trunc"
+    ],
+    "url": "https://docs.python.org/3/library/math.html#math.trunc"
+  },
+  {
+    "id": "python-math-isclose",
+    "terms": [
+      "Python math.isclose",
+      "sıfıra yakınlık",
+      "relative tolerance zero",
+      "math.isclose",
+      "Python isclose"
+    ],
+    "title_tr": "Python math.isclose · Sıfıra yakın değerlerin karşılaştırılması",
+    "title_en": "Python math.isclose · Tolerance near zero",
+    "check_tr": "Sıfırla karşılaştırırken pozitif mutlak toleransı kontrol et.",
+    "check_en": "Comparisons against zero often need a positive absolute tolerance.",
+    "verify_tr": "Karşılaştırma örneği · isclose(0,1e-9,abs_tol=1e-8) → True",
+    "verify_en": "Reference case · isclose(0,1e-9,abs_tol=1e-8) → True",
+    "commands": [
+      "python3 -I -B -S -m pydoc math.isclose"
+    ],
+    "url": "https://docs.python.org/3/library/math.html#math.isclose"
+  },
+  {
+    "id": "python-math-factorial",
+    "terms": [
+      "Python math.factorial",
+      "faktöriyel tür hatası",
+      "factorial float rejected",
+      "math.factorial",
+      "Python factorial"
+    ],
+    "title_tr": "Python math.factorial · Tam değerli ondalık sayı reddediliyor",
+    "title_en": "Python math.factorial · An integral float is rejected",
+    "check_tr": "Python 3.10 ve üstünde tam değerli float da reddedilir.",
+    "check_en": "Python 3.10 and later reject even integral floats.",
+    "verify_tr": "Karşılaştırma örneği · factorial(3.0) → TypeError",
+    "verify_en": "Reference case · factorial(3.0) → TypeError",
+    "commands": [
+      "python3 -I -B -S -m pydoc math.factorial"
+    ],
+    "url": "https://docs.python.org/3/library/math.html#math.factorial"
+  },
+  {
+    "id": "python-math-sqrt",
+    "terms": [
+      "Python math.sqrt",
+      "negatif karekök",
+      "negative square root",
+      "math.sqrt",
+      "Python sqrt"
+    ],
+    "title_tr": "Python math.sqrt · Negatif sayının gerçek karekökü yok",
+    "title_en": "Python math.sqrt · Negative input is outside the real domain",
+    "check_tr": "Gerçek sayılarda karekök işlemi negatif girdiyi kabul etmez.",
+    "check_en": "The real square root excludes negative inputs.",
+    "verify_tr": "Karşılaştırma örneği · sqrt(-1) → ValueError",
+    "verify_en": "Reference case · sqrt(-1) → ValueError",
+    "commands": [
+      "python3 -I -B -S -m pydoc math.sqrt"
+    ],
+    "url": "https://docs.python.org/3/library/math.html#math.sqrt"
+  },
+  {
+    "id": "python-math-fsum",
+    "terms": [
+      "Python math.fsum",
+      "toplam hassasiyet kaybı",
+      "summation precision loss",
+      "math.fsum",
+      "Python fsum"
+    ],
+    "title_tr": "Python math.fsum · Toplama sırasında küçük terimler kayboluyor",
+    "title_en": "Python math.fsum · A small term vanishes during summation",
+    "check_tr": "Kısmi toplamlar farklı büyüklükteki sayılarda kaybolan basamakları azaltabilir.",
+    "check_en": "Tracking partial sums reduces cancellation loss across magnitudes.",
+    "verify_tr": "Karşılaştırma örneği · fsum([1e16,1,-1e16]) → 1.0",
+    "verify_en": "Reference case · fsum([1e16,1,-1e16]) → 1.0",
+    "commands": [
+      "python3 -I -B -S -m pydoc math.fsum"
+    ],
+    "url": "https://docs.python.org/3/library/math.html#math.fsum"
+  },
+  {
+    "id": "python-math-fmod",
+    "terms": [
+      "Python math.fmod",
+      "kalanın işareti",
+      "floating remainder sign",
+      "math.fmod",
+      "Python fmod"
+    ],
+    "title_tr": "Python math.fmod · Kalanın işareti beklenenden farklı",
+    "title_en": "Python math.fmod · Unexpected remainder sign",
+    "check_tr": "fmod kalan işaretini ilk bağımsız değişkenden alır.",
+    "check_en": "The remainder follows the sign of the first argument.",
+    "verify_tr": "Karşılaştırma örneği · fmod(-7,3) → -1.0",
+    "verify_en": "Reference case · fmod(-7,3) → -1.0",
+    "commands": [
+      "python3 -I -B -S -m pydoc math.fmod"
+    ],
+    "url": "https://docs.python.org/3/library/math.html#math.fmod"
+  },
+  {
+    "id": "python-math-isnan",
+    "terms": [
+      "Python math.isnan",
+      "NaN kendine eşit değil",
+      "nan equality",
+      "math.isnan",
+      "Python isnan"
+    ],
+    "title_tr": "Python math.isnan · NaN kendisine eşit görünmüyor",
+    "title_en": "Python math.isnan · NaN fails equality checks",
+    "check_tr": "NaN eşitliğini sınamak yerine özel durum denetimini kullan.",
+    "check_en": "Use the dedicated predicate because NaN is unequal to itself.",
+    "verify_tr": "Karşılaştırma örneği · isnan(float('nan')) → True",
+    "verify_en": "Reference case · isnan(float('nan')) → True",
+    "commands": [
+      "python3 -I -B -S -m pydoc math.isnan"
+    ],
+    "url": "https://docs.python.org/3/library/math.html#math.isnan"
+  },
+  {
+    "id": "python-math-prod",
+    "terms": [
+      "Python math.prod",
+      "boş çarpım",
+      "empty product",
+      "math.prod",
+      "Python prod"
+    ],
+    "title_tr": "Python math.prod · Boş çarpım neden bir?",
+    "title_en": "Python math.prod · Empty input returns the identity",
+    "check_tr": "Hiç öğe yoksa çarpımın sonucu başlangıç çarpanıdır.",
+    "check_en": "An empty input returns the starting factor.",
+    "verify_tr": "Karşılaştırma örneği · prod([]), prod([],start=5) → 1,5",
+    "verify_en": "Reference case · prod([]), prod([],start=5) → 1,5",
+    "commands": [
+      "python3 -I -B -S -m pydoc math.prod"
+    ],
+    "url": "https://docs.python.org/3/library/math.html#math.prod"
+  },
+  {
+    "id": "python-math-log1p",
+    "terms": [
+      "Python math.log1p",
+      "küçük sayı logaritma",
+      "tiny logarithm precision",
+      "math.log1p",
+      "Python log1p"
+    ],
+    "title_tr": "Python math.log1p · Sıfıra yakın değerlerde hassasiyet kaybı",
+    "title_en": "Python math.log1p · Precision loss near zero",
+    "check_tr": "Sıfıra yakın girdide önce bir eklemek anlamlı basamakları silebilir.",
+    "check_en": "Adding one first may lose significant digits near zero.",
+    "verify_tr": "Karşılaştırma örneği · log1p(1e-20) → ≈1e-20",
+    "verify_en": "Reference case · log1p(1e-20) → ≈1e-20",
+    "commands": [
+      "python3 -I -B -S -m pydoc math.log1p"
+    ],
+    "url": "https://docs.python.org/3/library/math.html#math.log1p"
+  },
+  {
+    "id": "sqlite-length",
+    "terms": [
+      "SQLite length",
+      "SQLite karakter sayısı",
+      "SQLite byte length"
+    ],
+    "title_tr": "SQLite length · Karakter sayısı ile bayt sayısı farklı",
+    "title_en": "SQLite length · Character count differs from byte count",
+    "check_tr": "Metinde Unicode kod noktası, BLOB değerinde bayt sayılır.",
+    "check_en": "Text counts Unicode code points while blobs count bytes.",
+    "verify_tr": "Karşılaştırma örneği · length('ü'), length(X'C3BC') → 1,2",
+    "verify_en": "Reference case · length('ü'), length(X'C3BC') → 1,2",
+    "commands": [
+      "Editor · SQL · length"
+    ],
+    "url": "https://sqlite.org/lang_corefunc.html#length"
+  },
+  {
+    "id": "sqlite-substr",
+    "terms": [
+      "SQLite substr",
+      "SQLite ilk harf",
+      "SQLite substring index"
+    ],
+    "title_tr": "SQLite substr · Alt dizgenin başlangıç konumu",
+    "title_en": "SQLite substr · Index of the first character",
+    "check_tr": "İlk karakterin dizini birdir. Negatif konum sondan sayılır.",
+    "check_en": "The first character is at one. Negative positions count from the end.",
+    "verify_tr": "Karşılaştırma örneği · substr('abc',-2,1) → 'b'",
+    "verify_en": "Reference case · substr('abc',-2,1) → 'b'",
+    "commands": [
+      "Editor · SQL · substr"
+    ],
+    "url": "https://sqlite.org/lang_corefunc.html#substr"
+  },
+  {
+    "id": "sqlite-trim",
+    "terms": [
+      "SQLite trim",
+      "SQLite uç karakterler",
+      "SQLite trim characters"
+    ],
+    "title_tr": "SQLite trim · Uçlardan hangi karakterler atılıyor?",
+    "title_en": "SQLite trim · Which edge characters are stripped?",
+    "check_tr": "İkinci argümandaki karakterler iki uçtan bağımsız biçimde kaldırılır.",
+    "check_en": "The second argument defines individual characters to strip from both ends.",
+    "verify_tr": "Karşılaştırma örneği · trim('yxAy','xy') → 'A'",
+    "verify_en": "Reference case · trim('yxAy','xy') → 'A'",
+    "commands": [
+      "Editor · SQL · trim"
+    ],
+    "url": "https://sqlite.org/lang_corefunc.html#trim"
+  },
+  {
+    "id": "sqlite-ifnull",
+    "terms": [
+      "SQLite ifnull",
+      "SQLite boş metin",
+      "SQLite null fallback"
+    ],
+    "title_tr": "SQLite ifnull · Boş metin yedek değeri tetiklemiyor",
+    "title_en": "SQLite ifnull · Empty text bypasses the fallback",
+    "check_tr": "Boş dizge NULL değildir. İlk argüman yalnızca NULL olunca yedek kullanılır.",
+    "check_en": "The alternate value applies only to SQL NULL. An empty string survives.",
+    "verify_tr": "Karşılaştırma örneği · ifnull('',3), ifnull(NULL,3) → '',3",
+    "verify_en": "Reference case · ifnull('',3), ifnull(NULL,3) → '',3",
+    "commands": [
+      "Editor · SQL · ifnull"
+    ],
+    "url": "https://sqlite.org/lang_corefunc.html#ifnull"
+  },
+  {
+    "id": "sqlite-typeof",
+    "terms": [
+      "SQLite typeof",
+      "SQLite depolama türü",
+      "SQLite storage class"
+    ],
+    "title_tr": "SQLite typeof · Sayısal görünen veri metin olarak saklanıyor",
+    "title_en": "SQLite typeof · A numeric-looking value has text storage",
+    "check_tr": "Sütunun bildiriminden bağımsız olarak ifadenin o andaki değer sınıfını sınar.",
+    "check_en": "The function reports the expression's actual storage class rather than a declared column type.",
+    "verify_tr": "Karşılaştırma örneği · typeof('10'), typeof(10) → 'text','integer'",
+    "verify_en": "Reference case · typeof('10'), typeof(10) → 'text','integer'",
+    "commands": [
+      "Editor · SQL · typeof"
+    ],
+    "url": "https://sqlite.org/lang_corefunc.html#typeof"
+  },
+  {
+    "id": "sqlite-instr",
+    "terms": [
+      "SQLite instr",
+      "SQLite eşleşme yok",
+      "SQLite position zero"
+    ],
+    "title_tr": "SQLite instr · Sıfır ve NULL sonuçlarının farkı",
+    "title_en": "SQLite instr · Distinguishing zero from NULL",
+    "check_tr": "Bulunmayan alt dizge sıfır döndürür. NULL girdinin sonucu NULL olur.",
+    "check_en": "An absent substring gives zero while a null operand yields null.",
+    "verify_tr": "Karşılaştırma örneği · instr('abc','z'),instr(NULL,'z') → 0,NULL",
+    "verify_en": "Reference case · instr('abc','z'),instr(NULL,'z') → 0,NULL",
+    "commands": [
+      "Editor · SQL · instr"
+    ],
+    "url": "https://sqlite.org/lang_corefunc.html#instr"
+  },
+  {
+    "id": "sqlite-round",
+    "terms": [
+      "SQLite round",
+      "SQLite negatif basamak",
+      "SQLite negative precision"
+    ],
+    "title_tr": "SQLite round · Negatif basamakla yuvarlama",
+    "title_en": "SQLite round · Rounding with negative precision",
+    "check_tr": "Negatif basamak değeri sıfır olarak değerlendirilir.",
+    "check_en": "A negative precision is treated as zero decimal places.",
+    "verify_tr": "Karşılaştırma örneği · round(123.4,-1) → 123.0",
+    "verify_en": "Reference case · round(123.4,-1) → 123.0",
+    "commands": [
+      "Editor · SQL · round"
+    ],
+    "url": "https://sqlite.org/lang_corefunc.html#round"
+  },
+  {
+    "id": "sqlite-replace",
+    "terms": [
+      "SQLite replace",
+      "SQLite harf duyarlılığı",
+      "SQLite replace case"
+    ],
+    "title_tr": "SQLite replace · Harf büyüklüğü değiştirme sonucunu etkiliyor",
+    "title_en": "SQLite replace · Replacement is case sensitive",
+    "check_tr": "Eşleşme ikili karşılaştırma kullanır. Harf büyüklüğü önemlidir.",
+    "check_en": "Binary comparison treats case variants differently.",
+    "verify_tr": "Karşılaştırma örneği · replace('Aba','a','X') → 'AbX'",
+    "verify_en": "Reference case · replace('Aba','a','X') → 'AbX'",
+    "commands": [
+      "Editor · SQL · replace"
+    ],
+    "url": "https://sqlite.org/lang_corefunc.html#replace"
+  },
+  {
+    "id": "sqlite-abs",
+    "terms": [
+      "SQLite abs",
+      "SQLite mutlak taşma",
+      "SQLite integer overflow"
+    ],
+    "title_tr": "SQLite abs · En küçük tamsayıda taşma",
+    "title_en": "SQLite abs · Integer overflow at the lower bound",
+    "check_tr": "En küçük işaretli 64 bit tamsayının pozitif karşılığı aynı aralığa sığmaz.",
+    "check_en": "The most negative signed 64-bit integer has no representable positive counterpart.",
+    "verify_tr": "Karşılaştırma örneği · abs(-9223372036854775808) → integer overflow",
+    "verify_en": "Reference case · abs(-9223372036854775808) → integer overflow",
+    "commands": [
+      "Editor · SQL · abs"
+    ],
+    "url": "https://sqlite.org/lang_corefunc.html#abs"
+  },
+  {
+    "id": "sqlite-unicode",
+    "terms": [
+      "SQLite unicode",
+      "SQLite kod noktası",
+      "SQLite first codepoint"
+    ],
+    "title_tr": "SQLite unicode · Yalnızca ilk karakterin kodu dönüyor",
+    "title_en": "SQLite unicode · Only the first code point is returned",
+    "check_tr": "Yalnızca ilk karakterin sayısal kod noktası döner.",
+    "check_en": "Only the first character contributes its numeric code point.",
+    "verify_tr": "Karşılaştırma örneği · unicode('A9') → 65",
+    "verify_en": "Reference case · unicode('A9') → 65",
+    "commands": [
+      "Editor · SQL · unicode"
+    ],
+    "url": "https://sqlite.org/lang_corefunc.html#unicode"
+  },
+  {
+    "id": "sqlite-unixepoch",
+    "terms": [
+      "SQLite unixepoch",
+      "SQLite saniye dönüşümü",
+      "SQLite epoch seconds"
+    ],
+    "title_tr": "SQLite unixepoch · Saniye ile milisaniye karışıyor",
+    "title_en": "SQLite unixepoch · Timestamp scale differs by a thousand",
+    "check_tr": "Varsayılan zaman birimi saniyedir. Milisaniyelik girdinin ölçeğini kontrol et.",
+    "check_en": "The normal epoch unit is seconds. Check the scale of millisecond inputs.",
+    "verify_tr": "Karşılaştırma örneği · unixepoch('1970-01-01 00:00:01') → 1",
+    "verify_en": "Reference case · unixepoch('1970-01-01 00:00:01') → 1",
+    "commands": [
+      "Editor · SQL · unixepoch"
+    ],
+    "url": "https://sqlite.org/lang_datefunc.html"
+  },
+  {
+    "id": "sqlite-julianday",
+    "terms": [
+      "SQLite julianday",
+      "SQLite yarım gün",
+      "SQLite noon offset"
+    ],
+    "title_tr": "SQLite julianday · Gün sayısında yarım günlük fark",
+    "title_en": "SQLite julianday · Half-day offset at midnight",
+    "check_tr": "Jülyen gün sayısı öğlen başlar. Gece yarısı kesirli sonuç verebilir.",
+    "check_en": "The Julian day begins at noon, so midnight can have a fractional value.",
+    "verify_tr": "Karşılaştırma örneği · julianday('2000-01-01 00:00') → 2451544.5",
+    "verify_en": "Reference case · julianday('2000-01-01 00:00') → 2451544.5",
+    "commands": [
+      "Editor · SQL · julianday"
+    ],
+    "url": "https://sqlite.org/lang_datefunc.html"
+  },
+  {
+    "id": "sqlite-timediff",
+    "terms": [
+      "SQLite timediff",
+      "SQLite süre farkı",
+      "SQLite month duration"
+    ],
+    "title_tr": "SQLite timediff · Ay uzunlukları ile geçen günler",
+    "title_en": "SQLite timediff · Calendar months versus elapsed days",
+    "check_tr": "Takvim farkı ayların farklı uzunluklarını dikkate alır. Gün sayısı için Jülyen farkına bak.",
+    "check_en": "Calendar spans account for variable month lengths. Compare Julian dates for elapsed days.",
+    "verify_tr": "Karşılaştırma örneği · timediff('2023-03-01','2023-02-01') → +0000-01-00 00:00:00.000",
+    "verify_en": "Reference case · timediff('2023-03-01','2023-02-01') → +0000-01-00 00:00:00.000",
+    "commands": [
+      "Editor · SQL · timediff"
+    ],
+    "url": "https://sqlite.org/lang_datefunc.html"
+  },
+  {
+    "id": "sqlite-strftime",
+    "terms": [
+      "SQLite strftime",
+      "SQLite biçim NULL",
+      "SQLite unsupported format"
+    ],
+    "title_tr": "SQLite strftime · Tarih biçimi NULL döndürüyor",
+    "title_en": "SQLite strftime · An unsupported format returns NULL",
+    "check_tr": "Desteklenmeyen dönüşüm belirteci tüm strftime sonucunu NULL yapar.",
+    "check_en": "An unsupported format substitution makes the entire strftime result null.",
+    "verify_tr": "Karşılaştırma örneği · strftime('%Q','2024-01-01') → NULL",
+    "verify_en": "Reference case · strftime('%Q','2024-01-01') → NULL",
+    "commands": [
+      "Editor · SQL · strftime"
+    ],
+    "url": "https://sqlite.org/lang_datefunc.html"
+  },
+  {
+    "id": "sqlite-weekday",
+    "terms": [
+      "SQLite weekday",
+      "SQLite sonraki pazartesi",
+      "SQLite next weekday"
+    ],
+    "title_tr": "SQLite weekday · Hedef gün bugünse tarih ilerlemiyor",
+    "title_en": "SQLite weekday · A matching weekday does not advance",
+    "check_tr": "weekday hedef gün zaten eşleşiyorsa tarihi ilerletmez.",
+    "check_en": "The weekday modifier leaves an already matching date in place.",
+    "verify_tr": "Karşılaştırma örneği · date('2024-01-01','weekday 1') → 2024-01-01",
+    "verify_en": "Reference case · date('2024-01-01','weekday 1') → 2024-01-01",
+    "commands": [
+      "Editor · SQL · weekday"
+    ],
+    "url": "https://sqlite.org/lang_datefunc.html"
+  },
+  {
+    "id": "sqlite-auto",
+    "terms": [
+      "SQLite auto",
+      "SQLite erken 1970",
+      "SQLite auto ambiguity"
+    ],
+    "title_tr": "SQLite auto · 1970 başındaki kayıtlar yanlış yorumlanıyor",
+    "title_en": "SQLite auto · Ambiguous timestamps in early 1970",
+    "check_tr": "1970’in ilk günlerindeki küçük zaman damgaları auto ile Jülyen gün olarak yorumlanabilir.",
+    "check_en": "Auto may treat small timestamps from early 1970 as Julian dates.",
+    "verify_tr": "Karşılaştırma örneği · date(86400,'unixepoch') → 1970-01-02",
+    "verify_en": "Reference case · date(86400,'unixepoch') → 1970-01-02",
+    "commands": [
+      "Editor · SQL · auto"
+    ],
+    "url": "https://sqlite.org/lang_datefunc.html"
+  },
+  {
+    "id": "sqlite-time-offset",
+    "terms": [
+      "SQLite time offset",
+      "SQLite saat farkı",
+      "SQLite timezone suffix"
+    ],
+    "title_tr": "SQLite time offset · UTC dönüşümünde farkın işareti",
+    "title_en": "SQLite time offset · Offset sign in UTC conversion",
+    "check_tr": "Zaman damgasındaki pozitif ofset UTC hesaplanırken çıkarılır.",
+    "check_en": "A positive timezone suffix is subtracted to obtain UTC.",
+    "verify_tr": "Karşılaştırma örneği · time('12:00:00+02:00') → 10:00:00",
+    "verify_en": "Reference case · time('12:00:00+02:00') → 10:00:00",
+    "commands": [
+      "Editor · SQL · time offset"
+    ],
+    "url": "https://sqlite.org/lang_datefunc.html"
+  },
+  {
+    "id": "sqlite-date-floor",
+    "terms": [
+      "SQLite date floor",
+      "SQLite artık gün",
+      "SQLite leap year shift"
+    ],
+    "title_tr": "SQLite date floor · Artık günün sonraki yıldaki karşılığı",
+    "title_en": "SQLite date floor · Moving a leap day into the next year",
+    "check_tr": "Destekleyen sürümlerde floor belirsiz ay kaydırmalarında önceki ayın son gününü seçer.",
+    "check_en": "Where supported, floor resolves ambiguous shifts to the previous month's final day.",
+    "verify_tr": "Karşılaştırma örneği · date('2024-02-29','+1 year','floor') → 2025-02-28",
+    "verify_en": "Reference case · date('2024-02-29','+1 year','floor') → 2025-02-28",
+    "commands": [
+      "Editor · SQL · date floor"
+    ],
+    "url": "https://sqlite.org/lang_datefunc.html"
+  },
+  {
+    "id": "sqlite-start-of-month",
+    "terms": [
+      "SQLite start of month",
+      "SQLite ay sonu",
+      "SQLite last day"
+    ],
+    "title_tr": "SQLite start of month · Ayın son gününde değiştirici sırası",
+    "title_en": "SQLite start of month · Modifier order for the final day of a month",
+    "check_tr": "Değiştiriciler soldan sağa uygulanır. Son günü bulmak için sonraki ay başından bir gün geri say.",
+    "check_en": "Modifiers run left to right. Count back one day from the next month's start.",
+    "verify_tr": "Karşılaştırma örneği · date('2024-02-10','start of month','+1 month','-1 day') → 2024-02-29",
+    "verify_en": "Reference case · date('2024-02-10','start of month','+1 month','-1 day') → 2024-02-29",
+    "commands": [
+      "Editor · SQL · start of month"
+    ],
+    "url": "https://sqlite.org/lang_datefunc.html"
+  },
+  {
+    "id": "sqlite-datetime-now",
+    "terms": [
+      "SQLite datetime now",
+      "SQLite aynı zaman",
+      "SQLite repeated timestamp"
+    ],
+    "title_tr": "SQLite datetime now · Tek işlem adımında aynı zaman damgası",
+    "title_en": "SQLite datetime now · Repeated timestamps within one step",
+    "check_tr": "Tek sqlite3_step çağrısı içindeki now okumaları aynı anı paylaşır.",
+    "check_en": "Repeated now values inside one sqlite3_step call represent the same instant.",
+    "verify_tr": "Karşılaştırma örneği · datetime('now')=datetime('now') → 1",
+    "verify_en": "Reference case · datetime('now')=datetime('now') → 1",
+    "commands": [
+      "Editor · SQL · datetime now"
+    ],
+    "url": "https://sqlite.org/lang_datefunc.html"
+  },
+  {
+    "id": "git-merge-base-is-ancestor",
+    "terms": [
+      "Git merge-base --is-ancestor",
+      "commit atalık kontrolü",
+      "git ancestor test"
+    ],
+    "title_tr": "Git merge-base --is-ancestor · Bir commit diğerinin atası mı?",
+    "title_en": "Git merge-base --is-ancestor · Checking commit ancestry",
+    "check_tr": "İlk commit’in ikincinin atası olup olmadığını çıkış koduyla ayır.",
+    "check_en": "Read the exit status to determine whether the first commit is an ancestor of the second.",
+    "verify_tr": "Karşılaştırma örneği · A → B · is-ancestor A B · exit 0, B A · exit 1",
+    "verify_en": "Reference case · A → B · is-ancestor A B · exit 0, B A · exit 1",
+    "commands": [
+      "git merge-base --is-ancestor FIRST SECOND"
+    ],
+    "url": "https://git-scm.com/docs/git-merge-base"
+  },
+  {
+    "id": "git-branch-contains",
+    "terms": [
+      "Git branch --contains",
+      "commit hangi dallarda",
+      "branches containing commit"
+    ],
+    "title_tr": "Git branch --contains · Değişikliği içeren yerel dallar",
+    "title_en": "Git branch --contains · Local branches containing a change",
+    "check_tr": "Dal ucu belirtilen commit’i geçmişinde taşıyorsa dal listelenir.",
+    "check_en": "The branch appears when the commit is reachable from its tip.",
+    "verify_tr": "Karşılaştırma örneği · A—B—C · main=C, old=A · contains B → main",
+    "verify_en": "Reference case · A—B—C · main=C, old=A · contains B → main",
+    "commands": [
+      "git branch --contains COMMIT"
+    ],
+    "url": "https://git-scm.com/docs/git-branch"
+  },
+  {
+    "id": "git-diff-check",
+    "terms": [
+      "Git diff --check",
+      "git satır sonu boşluk",
+      "git whitespace errors"
+    ],
+    "title_tr": "Git diff --check · Yeni satırlardaki boşluk sorunları",
+    "title_en": "Git diff --check · Whitespace errors on added lines",
+    "check_tr": "Yeni eklenen satırlarda etkin boşluk kuralını ihlal eden konumları ara. Çıktıyı yerel tut.",
+    "check_en": "Check added lines against the active whitespace rules. Keep excerpts local.",
+    "verify_tr": "Karşılaştırma örneği · trailing-space enabled · added trailing blank → nonzero exit",
+    "verify_en": "Reference case · trailing-space enabled · added trailing blank → nonzero exit",
+    "commands": [
+      "git diff --no-ext-diff --no-textconv --check"
+    ],
+    "url": "https://git-scm.com/docs/git-diff"
+  },
+  {
+    "id": "git-cat-file",
+    "terms": [
+      "Git cat-file",
+      "git nesne türü",
+      "git object type"
+    ],
+    "title_tr": "Git cat-file · Kimlikten nesne türü belirleme",
+    "title_en": "Git cat-file · Identifying an object's type",
+    "check_tr": "Nesnenin nasıl yorumlanacağını kimlik uzunluğundan çıkarma. Tür alanını denetle.",
+    "check_en": "Inspect the object type directly instead of relying on the identifier length.",
+    "verify_tr": "Karşılaştırma örneği · HEAD pointing to a commit → commit",
+    "verify_en": "Reference case · HEAD pointing to a commit → commit",
+    "commands": [
+      "git cat-file -t OBJECT"
+    ],
+    "url": "https://git-scm.com/docs/git-cat-file"
+  },
+  {
+    "id": "git-rev-list-first-parent",
+    "terms": [
+      "Git rev-list --first-parent",
+      "git birinci ebeveyn",
+      "git first parent history"
+    ],
+    "title_tr": "Git rev-list --first-parent · Yan dal geçmişi görünmüyor",
+    "title_en": "Git rev-list --first-parent · Merged branch history is absent",
+    "check_tr": "Birleşim commit’inde yalnız ilk ebeveyni izlemek yan dal geçmişini dışarıda bırakır.",
+    "check_en": "At merges, following just the first parent omits the side branch history.",
+    "verify_tr": "Karşılaştırma örneği · M parents A,B → first parent A",
+    "verify_en": "Reference case · M parents A,B → first parent A",
+    "commands": [
+      "git rev-list --first-parent --max-count=5 HEAD"
+    ],
+    "url": "https://git-scm.com/docs/git-rev-list"
+  },
+  {
+    "id": "git-describe",
+    "terms": [
+      "Git describe",
+      "git hafif etiket görünmüyor",
+      "git lightweight tag missing"
+    ],
+    "title_tr": "Git describe · Hafif etiket neden görünmüyor?",
+    "title_en": "Git describe · Lightweight tag missing from output",
+    "check_tr": "Varsayılan tanım yalnız açıklamalı etiketleri dikkate alır. --tags hafif etiketleri de kapsar.",
+    "check_en": "Default descriptions consider annotated tags. The --tags option also includes lightweight tags.",
+    "verify_tr": "Karşılaştırma örneği · HEAD with sole lightweight tag v2 → v2",
+    "verify_en": "Reference case · HEAD with sole lightweight tag v2 → v2",
+    "commands": [
+      "git describe --tags --always HEAD"
+    ],
+    "url": "https://git-scm.com/docs/git-describe"
+  },
+  {
+    "id": "git-count-objects",
+    "terms": [
+      "Git count-objects",
+      "git depo boyutu",
+      "git packed objects"
+    ],
+    "title_tr": "Git count-objects · Paketli nesnelerin disk kullanımı",
+    "title_en": "Git count-objects · Disk usage of packed objects",
+    "check_tr": "Paket alanı ile gevşek nesne alanını ayrı incele. Sayı değerleri boyut değildir.",
+    "check_en": "Separate packed storage from loose storage. Object counts are not byte sizes.",
+    "verify_tr": "Karşılaştırma örneği · size-pack=1024 KiB → 1 MiB",
+    "verify_en": "Reference case · size-pack=1024 KiB → 1 MiB",
+    "commands": [
+      "git count-objects -v"
+    ],
+    "url": "https://git-scm.com/docs/git-count-objects"
+  },
+  {
+    "id": "git-ls-files-deleted",
+    "terms": [
+      "Git ls-files --deleted",
+      "git yerelde silinen",
+      "git unstaged deletions"
+    ],
+    "title_tr": "Git ls-files --deleted · İndekste kalmış yerel silmeler",
+    "title_en": "Git ls-files --deleted · Local deletions still present in the index",
+    "check_tr": "İndekste bulunan ama çalışma ağacında eksik izlenen yolları ayır.",
+    "check_en": "Identify tracked files still present in the index but absent from the working tree.",
+    "verify_tr": "Karşılaştırma örneği · index=[a,b], worktree=[b] → a",
+    "verify_en": "Reference case · index=[a,b], worktree=[b] → a",
+    "commands": [
+      "git ls-files --deleted"
+    ],
+    "url": "https://git-scm.com/docs/git-ls-files"
+  },
+  {
+    "id": "git-for-each-ref",
+    "terms": [
+      "Git for-each-ref",
+      "git izleme dalı kayıp",
+      "git upstream gone"
+    ],
+    "title_tr": "Git for-each-ref · İzlenen dalın yerel kaydı eksik",
+    "title_en": "Git for-each-ref · Upstream tracking reference is gone",
+    "check_tr": "İzlenen uzak dal yerel referanslarda bulunmuyorsa gone görünür. Sunucudaki durumu bu kayıt tek başına göstermez.",
+    "check_en": "A missing local tracking ref can produce gone. This does not confirm remote state.",
+    "verify_tr": "Karşılaştırma örneği · upstream configured, tracking ref absent → [gone]",
+    "verify_en": "Reference case · upstream configured, tracking ref absent → [gone]",
+    "commands": [
+      "git for-each-ref --format='%(refname:short) %(upstream:track)' refs/heads"
+    ],
+    "url": "https://git-scm.com/docs/git-for-each-ref"
+  },
+  {
+    "id": "git-check-ref-format",
+    "terms": [
+      "Git check-ref-format",
+      "git geçersiz dal adı",
+      "invalid branch name"
+    ],
+    "title_tr": "Git check-ref-format · Geçersiz dal adı",
+    "title_en": "Git check-ref-format · Branch name fails validation",
+    "check_tr": "Dal adında arka arkaya iki nokta kullanılamaz. Komut dal oluşturmadan adı denetler.",
+    "check_en": "Two adjacent dots are forbidden in branch names. Validation does not create a branch.",
+    "verify_tr": "Karşılaştırma örneği · feature..ui → nonzero exit",
+    "verify_en": "Reference case · feature..ui → nonzero exit",
+    "commands": [
+      "git check-ref-format --branch BRANCH"
+    ],
+    "url": "https://git-scm.com/docs/git-check-ref-format"
+  },
+  {
+    "id": "actions-paths-ignore",
+    "terms": [
+      "GitHub Actions paths-ignore",
+      "actions belge değişikliği",
+      "workflow path filter",
+      "actions paths-ignore"
+    ],
+    "title_tr": "GitHub Actions paths-ignore · Yalnızca belge değiştiğinde akış atlanıyor",
+    "title_en": "GitHub Actions paths-ignore · A documentation-only change skips the run",
+    "check_tr": "Tüm yollar dışlama desenine uyarsa iş akışı atlanır. Tek eşleşmeyen dosya bunu değiştirebilir.",
+    "check_en": "A run is skipped when all changed paths are ignored. A single unmatched path can alter that result.",
+    "verify_tr": "Karşılaştırma örneği · paths-ignore=docs/** · docs/a.md + src/a.py → path filter passes",
+    "verify_en": "Reference case · paths-ignore=docs/** · docs/a.md + src/a.py → path filter passes",
+    "commands": [
+      "Editor · .github/workflows · paths-ignore"
+    ],
+    "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax"
+  },
+  {
+    "id": "actions-branches",
+    "terms": [
+      "GitHub Actions branches",
+      "push dal filtresi",
+      "workflow branch pattern",
+      "actions branches"
+    ],
+    "title_tr": "GitHub Actions branches · İç içe dal adı desenle eşleşmiyor",
+    "title_en": "GitHub Actions branches · A nested branch name misses the filter",
+    "check_tr": "Tek yıldız eğik çizgiyi geçmez. Çok seviyeli dal adında deseni kontrol et.",
+    "check_en": "One star does not cross a slash. Inspect nested branch patterns.",
+    "verify_tr": "Karşılaştırma örneği · release/* · release/a/b → no match",
+    "verify_en": "Reference case · release/* · release/a/b → no match",
+    "commands": [
+      "Editor · .github/workflows · branches"
+    ],
+    "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax"
+  },
+  {
+    "id": "actions-pull-request",
+    "terms": [
+      "GitHub Actions pull_request",
+      "actions hedef dal",
+      "pull request base filter",
+      "actions pull_request"
+    ],
+    "title_tr": "GitHub Actions pull_request · Kaynak dal yerine hedef dal sınanıyor",
+    "title_en": "GitHub Actions pull_request · The filter checks the base branch",
+    "check_tr": "Dal filtresi çekme isteğinin hedef dalını sınar.",
+    "check_en": "Branch filters compare the pull request base branch.",
+    "verify_tr": "Karşılaştırma örneği · feature into main · branches=[main] → match",
+    "verify_en": "Reference case · feature into main · branches=[main] → match",
+    "commands": [
+      "Editor · .github/workflows · pull_request"
+    ],
+    "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax"
+  },
+  {
+    "id": "actions-workflow-dispatch",
+    "terms": [
+      "GitHub Actions workflow_dispatch",
+      "actions elle çalıştırma",
+      "run workflow button missing",
+      "actions workflow_dispatch"
+    ],
+    "title_tr": "GitHub Actions workflow_dispatch · Elle çalıştırma düğmesi görünmüyor",
+    "title_en": "GitHub Actions workflow_dispatch · The manual run button is missing",
+    "check_tr": "Elle tetiklenecek yapılandırmanın varsayılan dalda tanımlı olup olmadığını kontrol et.",
+    "check_en": "Check that the manually triggered workflow exists on the default branch.",
+    "verify_tr": "Karşılaştırma örneği · workflow_dispatch only on feature branch → absent on default branch",
+    "verify_en": "Reference case · workflow_dispatch only on feature branch → absent on default branch",
+    "commands": [
+      "Editor · .github/workflows · workflow_dispatch"
+    ],
+    "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax"
+  },
+  {
+    "id": "actions-schedule",
+    "terms": [
+      "GitHub Actions schedule",
+      "actions cron saati",
+      "scheduled job timing",
+      "actions schedule"
+    ],
+    "title_tr": "GitHub Actions schedule · Zamanlanmış iş beklenmedik saatte başlıyor",
+    "title_en": "GitHub Actions schedule · A scheduled run starts at the wrong hour",
+    "check_tr": "Varsayılan saat dilimi UTC’dir. Açık zaman dilimi yoksa yerel saate farkı uygula.",
+    "check_en": "Schedules default to UTC. Apply the local offset when no timezone is set.",
+    "verify_tr": "Saat dilimi belirtilmemişse 09.00 UTC, Türkiye saatiyle 12.00 olmalı.",
+    "verify_en": "Reference case · 09:00 UTC → 12:00 UTC+03",
+    "commands": [
+      "Editor · .github/workflows · schedule"
+    ],
+    "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax"
+  },
+  {
+    "id": "actions-continue-on-error",
+    "terms": [
+      "GitHub Actions continue-on-error",
+      "actions hata gizlendi",
+      "job succeeds after failure",
+      "actions continue-on-error"
+    ],
+    "title_tr": "GitHub Actions continue-on-error · Adım başarısız ama iş başarılı",
+    "title_en": "GitHub Actions continue-on-error · The job succeeds despite a failed step",
+    "check_tr": "Adım düzeyinde hata toleransı işin başarısız sayılmasını engelleyebilir.",
+    "check_en": "Step-level failure tolerance can keep a failed step from failing the job.",
+    "verify_tr": "Karşılaştırma örneği · failing step with continue-on-error=true → job can pass",
+    "verify_en": "Reference case · failing step with continue-on-error=true → job can pass",
+    "commands": [
+      "Editor · .github/workflows · continue-on-error"
+    ],
+    "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax"
+  },
+  {
+    "id": "actions-needs",
+    "terms": [
+      "GitHub Actions needs",
+      "actions bağımlı iş atlandı",
+      "dependent job skipped",
+      "actions needs"
+    ],
+    "title_tr": "GitHub Actions needs · Bağımlı iş atlanıyor",
+    "title_en": "GitHub Actions needs · A dependent job is skipped",
+    "check_tr": "Gerekli iş başarısız olduğunda özel bir koşul yoksa sonraki bağımlı işler atlanır.",
+    "check_en": "A failed prerequisite skips dependent jobs unless their conditions allow otherwise.",
+    "verify_tr": "Karşılaştırma örneği · build failed · test needs build → test skipped",
+    "verify_en": "Reference case · build failed · test needs build → test skipped",
+    "commands": [
+      "Editor · .github/workflows · needs"
+    ],
+    "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax"
+  },
+  {
+    "id": "actions-timeout-minutes",
+    "terms": [
+      "GitHub Actions timeout-minutes",
+      "actions zaman aşımı",
+      "actions timeout-minutes"
+    ],
+    "title_tr": "GitHub Actions timeout-minutes · Tek adımda süre aşımı",
+    "title_en": "GitHub Actions timeout-minutes · Timeout applies to a single step",
+    "check_tr": "Adım sınırı ile tüm işin süre sınırını ayrı kontrol et.",
+    "check_en": "Distinguish a step timeout from the overall job timeout.",
+    "verify_tr": "Karşılaştırma örneği · step limit=5 min · step duration=7 min → step timeout",
+    "verify_en": "Reference case · step limit=5 min · step duration=7 min → step timeout",
+    "commands": [
+      "Editor · .github/workflows · timeout-minutes"
+    ],
+    "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax"
+  },
+  {
+    "id": "actions-working-directory",
+    "terms": [
+      "GitHub Actions working-directory",
+      "actions çalışma dizini",
+      "workflow working folder",
+      "actions working-directory"
+    ],
+    "title_tr": "GitHub Actions working-directory · Bir adımda çalışma dizini farklı",
+    "title_en": "GitHub Actions working-directory · A step runs in a different folder",
+    "check_tr": "Adım düzeyindeki çalışma dizini varsayılan klasör seçimini geçersiz kılabilir.",
+    "check_en": "An explicit step working directory overrides the default folder.",
+    "verify_tr": "Karşılaştırma örneği · default=api · step=web → web",
+    "verify_en": "Reference case · default=api · step=web → web",
+    "commands": [
+      "Editor · .github/workflows · working-directory"
+    ],
+    "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax"
+  },
+  {
+    "id": "actions-shell",
+    "terms": [
+      "GitHub Actions shell",
+      "actions kabuk farkı",
+      "workflow shell mismatch",
+      "actions shell"
+    ],
+    "title_tr": "GitHub Actions shell · Kabuk seçimi varsayılandan farklı",
+    "title_en": "GitHub Actions shell · A step overrides the default shell",
+    "check_tr": "Adımın açık shell seçimini iş ve akış varsayılanlarından önce değerlendir.",
+    "check_en": "Check the explicit step shell before job and workflow defaults.",
+    "verify_tr": "Karşılaştırma örneği · job default=bash · step=python → python",
+    "verify_en": "Reference case · job default=bash · step=python → python",
+    "commands": [
+      "Editor · .github/workflows · shell"
+    ],
+    "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax"
+  },
+  {
+    "id": "javascript-array-map",
+    "terms": [
+      "JavaScript Array.map",
+      "map seyrek dizi",
+      "map sparse holes",
+      "Array.map",
+      "js map"
+    ],
+    "title_tr": "JavaScript Array.map · Seyrek dizide eksik çağrılar",
+    "title_en": "JavaScript Array.map · Sparse slots skip the callback",
+    "check_tr": "Boş yuvalar için geri çağrı çalışmaz. Sonuçtaki boşluk korunur.",
+    "check_en": "The callback skips missing slots and the result preserves those holes.",
+    "verify_tr": "Karşılaştırma örneği · [1,,3].map(x=>x*2) → [2,boş yuva,6]",
+    "verify_en": "Reference case · [1,,3].map(x=>x*2) → [2,empty,6]",
+    "commands": [
+      "Editor · JavaScript · Array.map"
+    ],
+    "url": "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.map"
+  },
+  {
+    "id": "javascript-array-reduce",
+    "terms": [
+      "JavaScript Array.reduce",
+      "boş dizi reduce",
+      "reduce empty array",
+      "Array.reduce",
+      "js reduce"
+    ],
+    "title_tr": "JavaScript Array.reduce · Boş dizide başlangıç değeri eksik",
+    "title_en": "JavaScript Array.reduce · An empty array has no starting value",
+    "check_tr": "İlk değer yoksa boş dizide başlangıç öğesi seçilemez.",
+    "check_en": "Without an initial value an empty array supplies no accumulator.",
+    "verify_tr": "Karşılaştırma örneği · [].reduce((a,b)=>a+b) → TypeError",
+    "verify_en": "Reference case · [].reduce((a,b)=>a+b) → TypeError",
+    "commands": [
+      "Editor · JavaScript · Array.reduce"
+    ],
+    "url": "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.reduce"
+  },
+  {
+    "id": "javascript-array-sort",
+    "terms": [
+      "JavaScript Array.sort",
+      "sayılar alfabetik sıralandı",
+      "numeric sort wrong",
+      "Array.sort",
+      "js sort"
+    ],
+    "title_tr": "JavaScript Array.sort · Sayılar metin sırasına göre diziliyor",
+    "title_en": "JavaScript Array.sort · Numbers sort as strings",
+    "check_tr": "Varsayılan karşılaştırmada öğeler metin olarak sıralanır.",
+    "check_en": "Default comparison orders elements by string form.",
+    "verify_tr": "Karşılaştırma örneği · [2,10].sort() → [10,2]",
+    "verify_en": "Reference case · [2,10].sort() → [10,2]",
+    "commands": [
+      "Editor · JavaScript · Array.sort"
+    ],
+    "url": "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.sort"
+  },
+  {
+    "id": "javascript-array-includes",
+    "terms": [
+      "JavaScript Array.includes",
+      "NaN dizide yok",
+      "includes nan result",
+      "Array.includes",
+      "js includes"
+    ],
+    "title_tr": "JavaScript Array.includes · Dizide NaN değerini bulma",
+    "title_en": "JavaScript Array.includes · Finding NaN in an array",
+    "check_tr": "SameValueZero karşılaştırması NaN değerlerini eşit sayar.",
+    "check_en": "SameValueZero treats NaN values as equal.",
+    "verify_tr": "Karşılaştırma örneği · [NaN].includes(NaN) → true",
+    "verify_en": "Reference case · [NaN].includes(NaN) → true",
+    "commands": [
+      "Editor · JavaScript · Array.includes"
+    ],
+    "url": "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.includes"
+  },
+  {
+    "id": "javascript-array-indexof",
+    "terms": [
+      "JavaScript Array.indexOf",
+      "nesne bulunmuyor",
+      "indexOf object identity",
+      "Array.indexOf",
+      "js indexOf"
+    ],
+    "title_tr": "JavaScript Array.indexOf · Aynı içerikli nesne eşleşmiyor",
+    "title_en": "JavaScript Array.indexOf · An identical-looking object is not found",
+    "check_tr": "Aynı içeriğe sahip iki farklı nesne katı eşitlikte eşleşmez.",
+    "check_en": "Distinct object references fail strict equality even with equal content.",
+    "verify_tr": "Karşılaştırma örneği · [{a:1}].indexOf({a:1}) → -1",
+    "verify_en": "Reference case · [{a:1}].indexOf({a:1}) → -1",
+    "commands": [
+      "Editor · JavaScript · Array.indexOf"
+    ],
+    "url": "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.indexof"
+  },
+  {
+    "id": "javascript-array-some",
+    "terms": [
+      "JavaScript Array.some",
+      "bazı öğeler denenmedi",
+      "some skips callbacks",
+      "Array.some",
+      "js some"
+    ],
+    "title_tr": "JavaScript Array.some · Bazı öğeler sınanmıyor",
+    "title_en": "JavaScript Array.some · Evaluation stops on the first match",
+    "check_tr": "İlk doğru sonuçtan sonra geri çağrı çalışmayı bırakır.",
+    "check_en": "Callback evaluation stops after the first truthy result.",
+    "verify_tr": "Karşılaştırma örneği · [1,2,3].some(x=>x===1) → true, 1 call",
+    "verify_en": "Reference case · [1,2,3].some(x=>x===1) → true, 1 call",
+    "commands": [
+      "Editor · JavaScript · Array.some"
+    ],
+    "url": "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.some"
+  },
+  {
+    "id": "javascript-array-splice",
+    "terms": [
+      "JavaScript Array.splice",
+      "splice dönüş değeri",
+      "splice returns removed",
+      "Array.splice",
+      "js splice"
+    ],
+    "title_tr": "JavaScript Array.splice · Sonuçta yalnızca çıkarılan öğeler var",
+    "title_en": "JavaScript Array.splice · The result contains removed items",
+    "check_tr": "Dönüş değeri düzenlenmiş diziyi değil çıkarılan öğeleri içerir.",
+    "check_en": "The returned array holds the removed elements. The receiver changes in place.",
+    "verify_tr": "Karşılaştırma örneği · a=[1,2,3], a.splice(1,1) → [2], a=[1,3]",
+    "verify_en": "Reference case · a=[1,2,3], a.splice(1,1) → [2], a=[1,3]",
+    "commands": [
+      "Editor · JavaScript · Array.splice"
+    ],
+    "url": "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.splice"
+  },
+  {
+    "id": "javascript-array-flat",
+    "terms": [
+      "JavaScript Array.flat",
+      "iç içe dizi açılmadı",
+      "flat nested array",
+      "Array.flat",
+      "js flat"
+    ],
+    "title_tr": "JavaScript Array.flat · İç içe diziler tümüyle açılmıyor",
+    "title_en": "JavaScript Array.flat · Nested arrays remain after flattening",
+    "check_tr": "Varsayılan derinlik yalnızca bir katmanı düzleştirir.",
+    "check_en": "Default depth flattens a single level.",
+    "verify_tr": "Karşılaştırma örneği · [1,[[2]]].flat() → [1,[2]]",
+    "verify_en": "Reference case · [1,[[2]]].flat() → [1,[2]]",
+    "commands": [
+      "Editor · JavaScript · Array.flat"
+    ],
+    "url": "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.flat"
+  },
+  {
+    "id": "javascript-array-from",
+    "terms": [
+      "JavaScript Array.from",
+      "metin kod noktası",
+      "array from emoji",
+      "Array.from",
+      "js from"
+    ],
+    "title_tr": "JavaScript Array.from · Emoji kaç öğe oluşturur?",
+    "title_en": "JavaScript Array.from · An emoji produces one element",
+    "check_tr": "Dizge yineleyicisi UTF-16 birimleri yerine Unicode kod noktaları üretir.",
+    "check_en": "The string iterator yields Unicode code points instead of individual UTF-16 code units.",
+    "verify_tr": "Karşılaştırma örneği · Array.from('😀').length → 1",
+    "verify_en": "Reference case · Array.from('😀').length → 1",
+    "commands": [
+      "Editor · JavaScript · Array.from"
+    ],
+    "url": "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.from"
+  },
+  {
+    "id": "javascript-array-findindex",
+    "terms": [
+      "JavaScript Array.findIndex",
+      "ilk eşleşme sıfır",
+      "findIndex zero false",
+      "Array.findIndex",
+      "js findIndex"
+    ],
+    "title_tr": "JavaScript Array.findIndex · İlk konumdaki eşleşme kaçırılıyor",
+    "title_en": "JavaScript Array.findIndex · A valid first index fails a truth check",
+    "check_tr": "İlk konum için sıfır geçerli sonuçtur. Eşleşme yoksa -1 gelir.",
+    "check_en": "Zero is a valid first position. Absence is reported as minus one.",
+    "verify_tr": "Karşılaştırma örneği · [4].findIndex(x=>x===4) → 0",
+    "verify_en": "Reference case · [4].findIndex(x=>x===4) → 0",
+    "commands": [
+      "Editor · JavaScript · Array.findIndex"
+    ],
+    "url": "https://tc39.es/ecma262/multipage/indexed-collections.html#sec-array.prototype.findindex"
+  },
+  {
+    "id": "node-js-path-basename",
+    "terms": [
+      "Node.js path.basename",
+      "Node dosya adı yolu",
+      "node windows basename",
+      "node path.basename"
+    ],
+    "title_tr": "Node.js path.basename · Windows yolunda dosya adını ayırma",
+    "title_en": "Node.js path.basename · Reading a Windows filename on another platform",
+    "check_tr": "Ters eğik çizginin yorumlanması platforma bağlıdır. Windows yollarında win32 çeşidini incele.",
+    "check_en": "Backslash interpretation depends on the platform. Check the win32 variant for Windows paths.",
+    "verify_tr": "Karşılaştırma örneği · path.win32.basename('C:/logs/a.log') → a.log",
+    "verify_en": "Reference case · path.win32.basename('C:/logs/a.log') → a.log",
+    "commands": [
+      "Editor · Node.js · path.basename"
+    ],
+    "url": "https://nodejs.org/api/path.html"
+  },
+  {
+    "id": "node-js-path-delimiter",
+    "terms": [
+      "Node.js path.delimiter",
+      "Node yol listesi ayracı",
+      "node path list delimiter",
+      "node path.delimiter"
+    ],
+    "title_tr": "Node.js path.delimiter · Yol listesi ayırıcısı",
+    "title_en": "Node.js path.delimiter · Path list versus folder separator",
+    "check_tr": "Arama yolu listesindeki ayırıcı ile klasör ayırıcısını karıştırma.",
+    "check_en": "Distinguish the environment path-list delimiter from the directory separator.",
+    "verify_tr": "Karşılaştırma örneği · path.posix.delimiter → ':'",
+    "verify_en": "Reference case · path.posix.delimiter → ':'",
+    "commands": [
+      "Editor · Node.js · path.delimiter"
+    ],
+    "url": "https://nodejs.org/api/path.html"
+  },
+  {
+    "id": "node-js-path-dirname",
+    "terms": [
+      "Node.js path.dirname",
+      "Node üst klasör",
+      "node parent directory",
+      "node path.dirname"
+    ],
+    "title_tr": "Node.js path.dirname · Sondaki ayırıcı üst dizini etkilemiyor",
+    "title_en": "Node.js path.dirname · Trailing separators do not change the parent",
+    "check_tr": "Üst klasör çıkarılırken sondaki yol ayırıcıları dikkate alınmaz.",
+    "check_en": "Trailing separators are ignored when deriving the containing directory.",
+    "verify_tr": "Karşılaştırma örneği · path.posix.dirname('/a/b/') → /a",
+    "verify_en": "Reference case · path.posix.dirname('/a/b/') → /a",
+    "commands": [
+      "Editor · Node.js · path.dirname"
+    ],
+    "url": "https://nodejs.org/api/path.html"
+  },
+  {
+    "id": "node-js-path-extname",
+    "terms": [
+      "Node.js path.extname",
+      "Node uzantı eksik",
+      "node file extension",
+      "node path.extname"
+    ],
+    "title_tr": "Node.js path.extname · Çift uzantının bir kısmı eksik",
+    "title_en": "Node.js path.extname · Only the last file extension remains",
+    "check_tr": "Yolun son parçasındaki son noktadan sonraki uzantı kullanılır.",
+    "check_en": "Only the final dot extension of the last component is returned.",
+    "verify_tr": "Karşılaştırma örneği · path.extname('file.tar.gz') → .gz",
+    "verify_en": "Reference case · path.extname('file.tar.gz') → .gz",
+    "commands": [
+      "Editor · Node.js · path.extname"
+    ],
+    "url": "https://nodejs.org/api/path.html"
+  },
+  {
+    "id": "node-js-path-format",
+    "terms": [
+      "Node.js path.format",
+      "node dosya adı ezildi",
+      "path format base precedence",
+      "node path.format"
+    ],
+    "title_tr": "Node.js path.format · Dosya adı yeni uzantıyı geçersiz kılıyor",
+    "title_en": "Node.js path.format · Base overrides the requested extension",
+    "check_tr": "base verilmişse name ve ext alanları kullanılmaz.",
+    "check_en": "An explicit base takes precedence over name and ext.",
+    "verify_tr": "Karşılaştırma örneği · path.format({base:'a',name:'b',ext:'.txt'}) → a",
+    "verify_en": "Reference case · path.format({base:'a',name:'b',ext:'.txt'}) → a",
+    "commands": [
+      "Editor · Node.js · path.format"
+    ],
+    "url": "https://nodejs.org/api/path.html"
+  },
+  {
+    "id": "node-js-path-isabsolute",
+    "terms": [
+      "Node.js path.isAbsolute",
+      "node mutlak yol",
+      "node absolute path",
+      "node path.isAbsolute"
+    ],
+    "title_tr": "Node.js path.isAbsolute · Mutlak yol varlık kanıtı mı?",
+    "title_en": "Node.js path.isAbsolute · An absolute path may not exist",
+    "check_tr": "Sınama yolun biçimine bakar. Dosyanın varlığını doğrulamaz.",
+    "check_en": "This test checks path syntax without testing existence.",
+    "verify_tr": "Karşılaştırma örneği · path.posix.isAbsolute('/missing/file') → true",
+    "verify_en": "Reference case · path.posix.isAbsolute('/missing/file') → true",
+    "commands": [
+      "Editor · Node.js · path.isAbsolute"
+    ],
+    "url": "https://nodejs.org/api/path.html"
+  },
+  {
+    "id": "node-js-path-join",
+    "terms": [
+      "Node.js path.join",
+      "node yol birleştirme",
+      "node join empty",
+      "node path.join"
+    ],
+    "title_tr": "Node.js path.join · Boş parçalar tek noktaya dönüşüyor",
+    "title_en": "Node.js path.join · Joining empty components yields a dot",
+    "check_tr": "Boş parçalar atlanır. Hiçbir yol kalmazsa geçerli dizin işareti döner.",
+    "check_en": "Empty fragments are skipped. No remaining path yields the current directory marker.",
+    "verify_tr": "Karşılaştırma örneği · path.join('','') → '.'",
+    "verify_en": "Reference case · path.join('','') → '.'",
+    "commands": [
+      "Editor · Node.js · path.join"
+    ],
+    "url": "https://nodejs.org/api/path.html"
+  },
+  {
+    "id": "node-js-path-normalize",
+    "terms": [
+      "Node.js path.normalize",
+      "node çift eğik çizgi",
+      "node normalize slashes",
+      "node path.normalize"
+    ],
+    "title_tr": "Node.js path.normalize · Yinelenen ayırıcılar kayboluyor",
+    "title_en": "Node.js path.normalize · Repeated separators collapse",
+    "check_tr": "POSIX normalleştirmesi yinelenen ayırıcıları ve tek nokta parçalarını birleştirir.",
+    "check_en": "POSIX normalization collapses duplicate separators and dot segments.",
+    "verify_tr": "Karşılaştırma örneği · path.posix.normalize('/a//./b') → /a/b",
+    "verify_en": "Reference case · path.posix.normalize('/a//./b') → /a/b",
+    "commands": [
+      "Editor · Node.js · path.normalize"
+    ],
+    "url": "https://nodejs.org/api/path.html"
+  },
+  {
+    "id": "node-js-path-relative",
+    "terms": [
+      "Node.js path.relative",
+      "node göreli yol boş",
+      "node relative empty",
+      "node path.relative"
+    ],
+    "title_tr": "Node.js path.relative · Aynı konumlar arasında boş yol",
+    "title_en": "Node.js path.relative · Identical locations yield an empty path",
+    "check_tr": "Aynı mutlak konuma çözümlenen iki yol için boş metin döner.",
+    "check_en": "Two paths resolving to the same location yield the empty string.",
+    "verify_tr": "Karşılaştırma örneği · path.relative('a','a') → ''",
+    "verify_en": "Reference case · path.relative('a','a') → ''",
+    "commands": [
+      "Editor · Node.js · path.relative"
+    ],
+    "url": "https://nodejs.org/api/path.html"
+  },
+  {
+    "id": "node-js-path-resolve",
+    "terms": [
+      "Node.js path.resolve",
+      "node kök yol değişti",
+      "node resolve absolute",
+      "node path.resolve"
+    ],
+    "title_tr": "Node.js path.resolve · Soldaki klasör adı neden kayboluyor?",
+    "title_en": "Node.js path.resolve · An earlier directory disappears",
+    "check_tr": "Sağdan sola işlemde ilk mutlak yol daha soldaki bileşenleri etkisiz kılar.",
+    "check_en": "Resolution proceeds from the right until an absolute path is formed.",
+    "verify_tr": "Karşılaştırma örneği · path.posix.resolve('/a','/b','c') → /b/c",
+    "verify_en": "Reference case · path.posix.resolve('/a','/b','c') → /b/c",
+    "commands": [
+      "Editor · Node.js · path.resolve"
+    ],
+    "url": "https://nodejs.org/api/path.html"
+  },
+  {
+    "id": "typescript-partial",
+    "terms": [
+      "TypeScript Partial",
+      "tüm alanlar zorunlu kaldı",
+      "partial nested required",
+      "ts Partial"
+    ],
+    "title_tr": "TypeScript Partial · İç nesnede alan hâlâ zorunlu",
+    "title_en": "TypeScript Partial · Nested fields remain mandatory",
+    "check_tr": "Kısmi tür yalnız ilk düzeydeki özellikleri isteğe bağlı yapar.",
+    "check_en": "Partial makes immediate properties optional. Nested required fields retain their types.",
+    "verify_tr": "Karşılaştırma örneği · Partial<{a:{b:number}}> · {a:{}} → type error",
+    "verify_en": "Reference case · Partial<{a:{b:number}}> · {a:{}} → type error",
+    "commands": [
+      "Editor · TypeScript · Partial · type declaration"
+    ],
+    "url": "https://www.typescriptlang.org/docs/handbook/utility-types.html#partialtype"
+  },
+  {
+    "id": "typescript-required",
+    "terms": [
+      "TypeScript Required",
+      "isteğe bağlı alan zorunlu",
+      "required missing property",
+      "ts Required"
+    ],
+    "title_tr": "TypeScript Required · İsteğe bağlı alan zorunlu oluyor",
+    "title_en": "TypeScript Required · A formerly optional property is required",
+    "check_tr": "Required mevcut isteğe bağlı işaretleri kaldırır.",
+    "check_en": "Required removes optional modifiers from properties.",
+    "verify_tr": "Karşılaştırma örneği · Required<{id?:number}> · {} → type error",
+    "verify_en": "Reference case · Required<{id?:number}> · {} → type error",
+    "commands": [
+      "Editor · TypeScript · Required · type declaration"
+    ],
+    "url": "https://www.typescriptlang.org/docs/handbook/utility-types.html#requiredtype"
+  },
+  {
+    "id": "typescript-readonly",
+    "terms": [
+      "TypeScript Readonly",
+      "salt okunur alan",
+      "readonly assignment error",
+      "ts Readonly"
+    ],
+    "title_tr": "TypeScript Readonly · Alan ataması tür hatası veriyor",
+    "title_en": "TypeScript Readonly · Assigning a property fails type checking",
+    "check_tr": "Readonly türü üzerinden alan ataması engellenir. Çalışma zamanı dondurma işlemi uygulanmaz.",
+    "check_en": "Assignments through a readonly type fail at compile time without freezing the runtime object.",
+    "verify_tr": "Karşılaştırma örneği · x:Readonly<{n:number}> · x.n=2 → type error",
+    "verify_en": "Reference case · x:Readonly<{n:number}> · x.n=2 → type error",
+    "commands": [
+      "Editor · TypeScript · Readonly · type declaration"
+    ],
+    "url": "https://www.typescriptlang.org/docs/handbook/utility-types.html#readonlytype"
+  },
+  {
+    "id": "typescript-record",
+    "terms": [
+      "TypeScript Record",
+      "sözlükte anahtar eksik",
+      "record key missing",
+      "ts Record"
+    ],
+    "title_tr": "TypeScript Record · Anahtar kümesinden bir alan eksik",
+    "title_en": "TypeScript Record · One of the declared keys is missing",
+    "check_tr": "Sonlu anahtar kümesinin her üyesine değer gerekir.",
+    "check_en": "A finite key set requires a value at every listed key.",
+    "verify_tr": "Karşılaştırma örneği · Record<'id',number> · {} → type error",
+    "verify_en": "Reference case · Record<'id',number> · {} → type error",
+    "commands": [
+      "Editor · TypeScript · Record · type declaration"
+    ],
+    "url": "https://www.typescriptlang.org/docs/handbook/utility-types.html#recordkeys-type"
+  },
+  {
+    "id": "typescript-pick",
+    "terms": [
+      "TypeScript Pick",
+      "seçili özellik kayıp",
+      "pick excludes property",
+      "ts Pick"
+    ],
+    "title_tr": "TypeScript Pick · Seçilmeyen özellikler görünmüyor",
+    "title_en": "TypeScript Pick · Only selected properties remain visible",
+    "check_tr": "Sadece belirtilen anahtarlar sonuç türünde kalır.",
+    "check_en": "Only the chosen keys remain in the result type.",
+    "verify_tr": "Karşılaştırma örneği · Pick<{x:1,y:2},'x'> → {x:1}",
+    "verify_en": "Reference case · Pick<{x:1,y:2},'x'> → {x:1}",
+    "commands": [
+      "Editor · TypeScript · Pick · type declaration"
+    ],
+    "url": "https://www.typescriptlang.org/docs/handbook/utility-types.html#picktype-keys"
+  },
+  {
+    "id": "typescript-omit",
+    "terms": [
+      "TypeScript Omit",
+      "özellik kaldırma türü",
+      "omit runtime property",
+      "ts Omit"
+    ],
+    "title_tr": "TypeScript Omit · Alan çalışma zamanında hâlâ mevcut",
+    "title_en": "TypeScript Omit · A property still exists at runtime",
+    "check_tr": "Omit tür görünümünü daraltır, nesnenin kendisinden alan silmez.",
+    "check_en": "Omit changes the type view without deleting runtime properties.",
+    "verify_tr": "Karşılaştırma örneği · Omit<{a:1,b:2},'a'> → {b:2}",
+    "verify_en": "Reference case · Omit<{a:1,b:2},'a'> → {b:2}",
+    "commands": [
+      "Editor · TypeScript · Omit · type declaration"
+    ],
+    "url": "https://www.typescriptlang.org/docs/handbook/utility-types.html#omittype-keys"
+  },
+  {
+    "id": "typescript-exclude",
+    "terms": [
+      "TypeScript Exclude",
+      "birleşim türünden çıkarma",
+      "exclude union member",
+      "ts Exclude"
+    ],
+    "title_tr": "TypeScript Exclude · Birleşim türünden üye çıkarma",
+    "title_en": "TypeScript Exclude · Removing members from a union",
+    "check_tr": "Hedefe atanabilen birleşim üyeleri dışarıda kalır.",
+    "check_en": "Union members assignable to the target are removed.",
+    "verify_tr": "Karşılaştırma örneği · Exclude<boolean,true> → false",
+    "verify_en": "Reference case · Exclude<boolean,true> → false",
+    "commands": [
+      "Editor · TypeScript · Exclude · type declaration"
+    ],
+    "url": "https://www.typescriptlang.org/docs/handbook/utility-types.html#excludeuniontype-excludedmembers"
+  },
+  {
+    "id": "typescript-extract",
+    "terms": [
+      "TypeScript Extract",
+      "kesişim never",
+      "extract returns never",
+      "ts Extract"
+    ],
+    "title_tr": "TypeScript Extract · Sonuç türü neden never?",
+    "title_en": "TypeScript Extract · No matching member remains",
+    "check_tr": "Yalnızca hedefe atanabilen birleşim üyeleri seçilir. Eşleşme yoksa never oluşur.",
+    "check_en": "Only assignable constituents remain. No match yields never.",
+    "verify_tr": "Karşılaştırma örneği · Extract<number,string> → never",
+    "verify_en": "Reference case · Extract<number,string> → never",
+    "commands": [
+      "Editor · TypeScript · Extract · type declaration"
+    ],
+    "url": "https://www.typescriptlang.org/docs/handbook/utility-types.html#extracttype-union"
+  },
+  {
+    "id": "typescript-nonnullable",
+    "terms": [
+      "TypeScript NonNullable",
+      "null türden çıkmadı",
+      "nonnullable null undefined",
+      "ts NonNullable"
+    ],
+    "title_tr": "TypeScript NonNullable · Çalışma zamanında boş değer denetlenmiyor",
+    "title_en": "TypeScript NonNullable · No runtime null check is generated",
+    "check_tr": "Katı null denetiminde null ve undefined üyeleri çıkarılır. Değer üzerinde çalışma zamanı sınaması yapılmaz.",
+    "check_en": "Under strict null checks both empty types are excluded without any runtime guard.",
+    "verify_tr": "Karşılaştırma örneği · NonNullable<undefined> → never",
+    "verify_en": "Reference case · NonNullable<undefined> → never",
+    "commands": [
+      "Editor · TypeScript · NonNullable · type declaration"
+    ],
+    "url": "https://www.typescriptlang.org/docs/handbook/utility-types.html#nonnullabletype"
+  },
+  {
+    "id": "typescript-awaited",
+    "terms": [
+      "TypeScript Awaited",
+      "iç içe promise",
+      "awaited nested promise",
+      "ts Awaited"
+    ],
+    "title_tr": "TypeScript Awaited · İç içe Promise sonuçlarının türü",
+    "title_en": "TypeScript Awaited · Resolving nested promise types",
+    "check_tr": "Beklenen dönüş türü iç içe Promise katmanlarını özyinelemeli çözer.",
+    "check_en": "Awaited recursively unwraps promise layers in the resulting type.",
+    "verify_tr": "Karşılaştırma örneği · Awaited<Promise<Promise<string>>> → string",
+    "verify_en": "Reference case · Awaited<Promise<Promise<string>>> → string",
+    "commands": [
+      "Editor · TypeScript · Awaited · type declaration"
+    ],
+    "url": "https://www.typescriptlang.org/docs/handbook/utility-types.html#awaitedtype"
+  },
+  {
+    "id": "go-strings-containsany",
+    "terms": [
+      "Go strings.ContainsAny",
+      "Go harf arama",
+      "go containsany substring",
+      "strings.ContainsAny",
+      "Go ContainsAny"
+    ],
+    "title_tr": "Go strings.ContainsAny · Tek harf eşleşmesi yeterli oluyor",
+    "title_en": "Go strings.ContainsAny · A single matching character is sufficient",
+    "check_tr": "İkinci argümandaki herhangi bir kod noktasının bulunması yeterlidir.",
+    "check_en": "One matching code point from the second argument is enough.",
+    "verify_tr": "Karşılaştırma örneği · strings.ContainsAny(\"cat\",\"ab\") → true",
+    "verify_en": "Reference case · strings.ContainsAny(\"cat\",\"ab\") → true",
+    "commands": [
+      "Editor · Go · strings.ContainsAny"
+    ],
+    "url": "https://pkg.go.dev/strings#ContainsAny"
+  },
+  {
+    "id": "go-strings-count",
+    "terms": [
+      "Go strings.Count",
+      "Go boş ayraç sayısı",
+      "go count empty substring",
+      "strings.Count",
+      "Go Count"
+    ],
+    "title_tr": "Go strings.Count · Boş arama metni fazladan eşleşiyor",
+    "title_en": "Go strings.Count · An empty substring adds a boundary",
+    "check_tr": "Boş arama metni UTF-8 kod noktası sayısının bir fazlasını verir.",
+    "check_en": "An empty substring counts one more than the number of UTF-8 code points.",
+    "verify_tr": "Karşılaştırma örneği · strings.Count(\"ü\",\"\") → 2",
+    "verify_en": "Reference case · strings.Count(\"ü\",\"\") → 2",
+    "commands": [
+      "Editor · Go · strings.Count"
+    ],
+    "url": "https://pkg.go.dev/strings#Count"
+  },
+  {
+    "id": "go-strings-cut",
+    "terms": [
+      "Go strings.Cut",
+      "Go kesme bulunamadı",
+      "go cut missing separator",
+      "strings.Cut",
+      "Go Cut"
+    ],
+    "title_tr": "Go strings.Cut · Ayraç bulunmadığı zaman dönen değer",
+    "title_en": "Go strings.Cut · Missing separator preserves the input",
+    "check_tr": "Ayraç bulunmadığında özgün metin ve false işareti korunur.",
+    "check_en": "A missing separator returns the input as the first result and a false flag.",
+    "verify_tr": "Karşılaştırma örneği · strings.Cut(\"a\",\"=\") → \"a\",\"\",false",
+    "verify_en": "Reference case · strings.Cut(\"a\",\"=\") → \"a\",\"\",false",
+    "commands": [
+      "Editor · Go · strings.Cut"
+    ],
+    "url": "https://pkg.go.dev/strings#Cut"
+  },
+  {
+    "id": "go-strings-fields",
+    "terms": [
+      "Go strings.Fields",
+      "Go fazladan boş alan",
+      "go fields whitespace",
+      "strings.Fields",
+      "Go Fields"
+    ],
+    "title_tr": "Go strings.Fields · Bitişik boşluklar tek ayraç sayılıyor",
+    "title_en": "Go strings.Fields · Repeated whitespace collapses",
+    "check_tr": "Bitişik Unicode boşlukları tek ayraç sayılır.",
+    "check_en": "Adjacent Unicode whitespace is treated as one separator.",
+    "verify_tr": "Karşılaştırma örneği · strings.Fields(\" a  b \") → [\"a\",\"b\"]",
+    "verify_en": "Reference case · strings.Fields(\" a  b \") → [\"a\",\"b\"]",
+    "commands": [
+      "Editor · Go · strings.Fields"
+    ],
+    "url": "https://pkg.go.dev/strings#Fields"
+  },
+  {
+    "id": "go-strings-join",
+    "terms": [
+      "Go strings.Join",
+      "Go ayraç fazlalığı",
+      "go join empty elements",
+      "strings.Join",
+      "Go Join"
+    ],
+    "title_tr": "Go strings.Join · Boş öğede iki ayırıcı oluşuyor",
+    "title_en": "Go strings.Join · Empty entries leave adjacent separators",
+    "check_tr": "Boş öğeler de listedeki konumlarını korur.",
+    "check_en": "Empty elements keep their positions between separators.",
+    "verify_tr": "Karşılaştırma örneği · strings.Join([]string{\"a\",\"\",\"b\"},\"-\") → \"a--b\"",
+    "verify_en": "Reference case · strings.Join([]string{\"a\",\"\",\"b\"},\"-\") → \"a--b\"",
+    "commands": [
+      "Editor · Go · strings.Join"
+    ],
+    "url": "https://pkg.go.dev/strings#Join"
+  },
+  {
+    "id": "go-strings-map",
+    "terms": [
+      "Go strings.Map",
+      "Go karakter kaybı",
+      "go map rune removed",
+      "strings.Map",
+      "Go Map"
+    ],
+    "title_tr": "Go strings.Map · Dönüşüm sırasında karakter kayboluyor",
+    "title_en": "Go strings.Map · A negative mapping removes a rune",
+    "check_tr": "Dönüştürücü negatif değer döndürürse ilgili karakter çıkarılır.",
+    "check_en": "A negative mapping result drops the corresponding rune.",
+    "verify_tr": "Karşılaştırma örneği · \"abc\" · map('b')=-1, others unchanged → \"ac\"",
+    "verify_en": "Reference case · \"abc\" · map('b')=-1, others unchanged → \"ac\"",
+    "commands": [
+      "Editor · Go · strings.Map"
+    ],
+    "url": "https://pkg.go.dev/strings#Map"
+  },
+  {
+    "id": "go-strings-repeat",
+    "terms": [
+      "Go strings.Repeat",
+      "Go negatif tekrar",
+      "go repeat panic",
+      "strings.Repeat",
+      "Go Repeat"
+    ],
+    "title_tr": "Go strings.Repeat · Negatif tekrar sayısı paniğe yol açıyor",
+    "title_en": "Go strings.Repeat · A negative repetition count panics",
+    "check_tr": "Negatif tekrar sayısı çalışma zamanı paniği üretir.",
+    "check_en": "Negative repetition counts cause a panic.",
+    "verify_tr": "Karşılaştırma örneği · strings.Repeat(\"x\",-1) → panic",
+    "verify_en": "Reference case · strings.Repeat(\"x\",-1) → panic",
+    "commands": [
+      "Editor · Go · strings.Repeat"
+    ],
+    "url": "https://pkg.go.dev/strings#Repeat"
+  },
+  {
+    "id": "go-strings-split",
+    "terms": [
+      "Go strings.Split",
+      "Go sonunda boş öğe",
+      "go trailing empty field",
+      "strings.Split",
+      "Go Split"
+    ],
+    "title_tr": "Go strings.Split · Son öğe neden boş?",
+    "title_en": "Go strings.Split · A trailing separator leaves an empty field",
+    "check_tr": "Açık ayraçla biten metinden sonra boş bir son parça korunur.",
+    "check_en": "A final explicit separator preserves the empty trailing part.",
+    "verify_tr": "Karşılaştırma örneği · strings.Split(\"a,\",\",\") → [\"a\",\"\"]",
+    "verify_en": "Reference case · strings.Split(\"a,\",\",\") → [\"a\",\"\"]",
+    "commands": [
+      "Editor · Go · strings.Split"
+    ],
+    "url": "https://pkg.go.dev/strings#Split"
+  },
+  {
+    "id": "go-strings-trimprefix",
+    "terms": [
+      "Go strings.TrimPrefix",
+      "Go önek tekrarı",
+      "go repeated prefix",
+      "strings.TrimPrefix",
+      "Go TrimPrefix"
+    ],
+    "title_tr": "Go strings.TrimPrefix · Yinelenen önekin biri kalıyor",
+    "title_en": "Go strings.TrimPrefix · Only one prefix disappears",
+    "check_tr": "Yalnızca ilk tam önek bir kez kaldırılır.",
+    "check_en": "Only one matching prefix is removed.",
+    "verify_tr": "Karşılaştırma örneği · strings.TrimPrefix(\"ababx\",\"ab\") → \"abx\"",
+    "verify_en": "Reference case · strings.TrimPrefix(\"ababx\",\"ab\") → \"abx\"",
+    "commands": [
+      "Editor · Go · strings.TrimPrefix"
+    ],
+    "url": "https://pkg.go.dev/strings#TrimPrefix"
+  },
+  {
+    "id": "go-strings-replaceall",
+    "terms": [
+      "Go strings.ReplaceAll",
+      "Go örtüşen değiştirme",
+      "go replaceall overlaps",
+      "strings.ReplaceAll",
+      "Go ReplaceAll"
+    ],
+    "title_tr": "Go strings.ReplaceAll · Örtüşen bölümler değiştirilmiyor",
+    "title_en": "Go strings.ReplaceAll · Overlapping matches are ignored",
+    "check_tr": "Değiştirilen bölgenin içinden ikinci eşleşme başlamaz.",
+    "check_en": "Matches are nonoverlapping and skip the replaced region.",
+    "verify_tr": "Karşılaştırma örneği · strings.ReplaceAll(\"aaa\",\"aa\",\"b\") → \"ba\"",
+    "verify_en": "Reference case · strings.ReplaceAll(\"aaa\",\"aa\",\"b\") → \"ba\"",
+    "commands": [
+      "Editor · Go · strings.ReplaceAll"
+    ],
+    "url": "https://pkg.go.dev/strings#ReplaceAll"
+  },
+  {
+    "id": "go-time-time-after",
+    "terms": [
+      "Go time.Time.After",
+      "Go eşit zaman",
+      "go after equal",
+      "time.Time.After",
+      "Go After"
+    ],
+    "title_tr": "Go time.Time.After · Eşit anlarda karşılaştırma sonucu",
+    "title_en": "Go time.Time.After · Equal instants fail a strict comparison",
+    "check_tr": "After eşit anlarda false verir. Sınır anının dahil olup olmadığını kontrol et.",
+    "check_en": "After is strict. Check whether the boundary should include equality.",
+    "verify_tr": "Karşılaştırma örneği · t.After(t) → false",
+    "verify_en": "Reference case · t.After(t) → false",
+    "commands": [
+      "Editor · Go · time.Time.After"
+    ],
+    "url": "https://pkg.go.dev/time#Time.After"
+  },
+  {
+    "id": "go-time-time-adddate",
+    "terms": [
+      "Go time.Time.AddDate",
+      "Go ay ekleme",
+      "go adddate month overflow",
+      "time.Time.AddDate",
+      "Go AddDate"
+    ],
+    "title_tr": "Go time.Time.AddDate · Ay eklenince tarih mart ayına kayıyor",
+    "title_en": "Go time.Time.AddDate · Adding a month skips February",
+    "check_tr": "Hedef ayda bulunmayan gün bir sonraki aya taşar.",
+    "check_en": "A nonexistent day in the target month normalizes into the following month.",
+    "verify_tr": "Karşılaştırma örneği · 2023-01-31 · AddDate(0,1,0) → 2023-03-03",
+    "verify_en": "Reference case · 2023-01-31 · AddDate(0,1,0) → 2023-03-03",
+    "commands": [
+      "Editor · Go · time.Time.AddDate"
+    ],
+    "url": "https://pkg.go.dev/time#Time.AddDate"
+  },
+  {
+    "id": "go-time-date",
+    "terms": [
+      "Go time.Date",
+      "Go ay sıfır",
+      "go date month zero",
+      "time.Date",
+      "Go Date"
+    ],
+    "title_tr": "Go time.Date · Sıfırıncı ay önceki yıla geçiyor",
+    "title_en": "Go time.Date · Month zero moves into the prior year",
+    "check_tr": "Ay numaraları birden başlar. Sınır dışı değerler normalleştirilir.",
+    "check_en": "Months start at one. Out-of-range inputs are normalized.",
+    "verify_tr": "Karşılaştırma örneği · time.Date(2024,0,1,0,0,0,0,time.UTC) → 2023-12-01",
+    "verify_en": "Reference case · time.Date(2024,0,1,0,0,0,0,time.UTC) → 2023-12-01",
+    "commands": [
+      "Editor · Go · time.Date"
+    ],
+    "url": "https://pkg.go.dev/time#Date"
+  },
+  {
+    "id": "go-time-parse",
+    "terms": [
+      "Go time.Parse",
+      "Go tarih formatı",
+      "go parsing time",
+      "time.Parse",
+      "Go Parse"
+    ],
+    "title_tr": "Go time.Parse · Referans yıl neden 2006?",
+    "title_en": "Go time.Parse · Why the layout uses 2006",
+    "check_tr": "Düzen, örnek referans tarihin bileşenleriyle tanımlanır. Yıl için 2006 kullanılır.",
+    "check_en": "Layouts use the Go reference date components. Use 2006 for a four-digit year.",
+    "verify_tr": "Karşılaştırma örneği · time.Parse(\"2006-01-02\",\"2024-05-01\") → 2024-05-01 UTC",
+    "verify_en": "Reference case · time.Parse(\"2006-01-02\",\"2024-05-01\") → 2024-05-01 UTC",
+    "commands": [
+      "Editor · Go · time.Parse"
+    ],
+    "url": "https://pkg.go.dev/time#Parse"
+  },
+  {
+    "id": "go-time-duration",
+    "terms": [
+      "Go time.Duration",
+      "Go nanosaniye farkı",
+      "go duration milliseconds",
+      "time.Duration",
+      "Go Duration"
+    ],
+    "title_tr": "Go time.Duration · Süre beklenenden kısa",
+    "title_en": "Go time.Duration · A raw duration counts nanoseconds",
+    "check_tr": "Ham tam sayı nanosaniye ifade eder. Birim çarpanını denetle.",
+    "check_en": "A raw duration integer counts nanoseconds. Check the unit multiplier.",
+    "verify_tr": "Karşılaştırma örneği · time.Duration(1000).Microseconds() → 1",
+    "verify_en": "Reference case · time.Duration(1000).Microseconds() → 1",
+    "commands": [
+      "Editor · Go · time.Duration"
+    ],
+    "url": "https://pkg.go.dev/time#Duration"
+  },
+  {
+    "id": "go-time-parseduration",
+    "terms": [
+      "Go time.ParseDuration",
+      "Go gün birimi",
+      "go unknown unit d",
+      "time.ParseDuration",
+      "Go ParseDuration"
+    ],
+    "title_tr": "Go time.ParseDuration · Gün birimi tanınmıyor",
+    "title_en": "Go time.ParseDuration · The parser rejects a day suffix",
+    "check_tr": "Süre çözümleyicisi d birimini tanımaz. Saat cinsinden gerçek süreyi kontrol et.",
+    "check_en": "The duration parser has no day unit. Check elapsed hours explicitly.",
+    "verify_tr": "Karşılaştırma örneği · time.ParseDuration(\"1d\") → error",
+    "verify_en": "Reference case · time.ParseDuration(\"1d\") → error",
+    "commands": [
+      "Editor · Go · time.ParseDuration"
+    ],
+    "url": "https://pkg.go.dev/time#ParseDuration"
+  },
+  {
+    "id": "go-time-time-sub",
+    "terms": [
+      "Go time.Time.Sub",
+      "Go negatif süre",
+      "go negative duration",
+      "time.Time.Sub",
+      "Go Sub"
+    ],
+    "title_tr": "Go time.Time.Sub · Geçen süre negatif çıkıyor",
+    "title_en": "Go time.Time.Sub · Elapsed duration is negative",
+    "check_tr": "Alıcıdan argüman çıkarılır. Başlangıç ve bitiş tersse sonuç negatiftir.",
+    "check_en": "The receiver minus the argument determines the sign. Swapping endpoints negates the interval.",
+    "verify_tr": "Karşılaştırma örneği · t.Sub(t.Add(time.Hour)) → -1h",
+    "verify_en": "Reference case · t.Sub(t.Add(time.Hour)) → -1h",
+    "commands": [
+      "Editor · Go · time.Time.Sub"
+    ],
+    "url": "https://pkg.go.dev/time#Time.Sub"
+  },
+  {
+    "id": "go-time-time-truncate",
+    "terms": [
+      "Go time.Time.Truncate",
+      "Go gün başı yanlış",
+      "go truncate midnight",
+      "time.Time.Truncate",
+      "Go Truncate"
+    ],
+    "title_tr": "Go time.Time.Truncate · Gün başı gece yarısına denk gelmiyor",
+    "title_en": "Go time.Time.Truncate · Day truncation misses local midnight",
+    "check_tr": "Kesme yerel saat göstergesi yerine sıfır andan itibaren mutlak süreye uygulanır.",
+    "check_en": "Truncation uses elapsed multiples since the zero time, independent of local clock boundaries.",
+    "verify_tr": "Karşılaştırma örneği · 2024-01-02 14:00 UTC+03 · Truncate(24h) → 03:00 UTC+03",
+    "verify_en": "Reference case · 2024-01-02 14:00 UTC+03 · Truncate(24h) → 03:00 UTC+03",
+    "commands": [
+      "Editor · Go · time.Time.Truncate"
+    ],
+    "url": "https://pkg.go.dev/time#Time.Truncate"
+  },
+  {
+    "id": "go-time-unix",
+    "terms": [
+      "Go time.Unix",
+      "Go unix milisaniye",
+      "go unix timestamp scale",
+      "time.Unix",
+      "Go Unix"
+    ],
+    "title_tr": "Go time.Unix · İkinci argümanın zaman birimi",
+    "title_en": "Go time.Unix · Time unit of the second argument",
+    "check_tr": "İlk argüman saniye, ikincisi nanosaniyedir.",
+    "check_en": "The first argument counts seconds and the second counts nanoseconds.",
+    "verify_tr": "Karşılaştırma örneği · time.Unix(1,500000000).UnixMilli() → 1500",
+    "verify_en": "Reference case · time.Unix(1,500000000).UnixMilli() → 1500",
+    "commands": [
+      "Editor · Go · time.Unix"
+    ],
+    "url": "https://pkg.go.dev/time#Unix"
+  },
+  {
+    "id": "go-time-time-equal",
+    "terms": [
+      "Go time.Time.Equal",
+      "Go konum farklı",
+      "go compare time zones",
+      "time.Time.Equal",
+      "Go Equal"
+    ],
+    "title_tr": "Go time.Time.Equal · Farklı saat dilimlerinde aynı an",
+    "title_en": "Go time.Time.Equal · Comparing instants across time zones",
+    "check_tr": "Equal farklı bölgelerdeki değerlerin aynı anı gösterip göstermediğini sınar.",
+    "check_en": "Equal compares instants independently of displayed time zones.",
+    "verify_tr": "Karşılaştırma örneği · 2024-01-01 10:00 UTC = 2024-01-01 13:00 UTC+03 → true",
+    "verify_en": "Reference case · 2024-01-01 10:00 UTC = 2024-01-01 13:00 UTC+03 → true",
+    "commands": [
+      "Editor · Go · time.Time.Equal"
+    ],
+    "url": "https://pkg.go.dev/time#Time.Equal"
+  },
+  {
+    "id": "java-string-charat",
+    "terms": [
+      "Java String.charAt",
+      "Java emoji yarım",
+      "java split surrogate",
+      "String.charAt",
+      "Java charAt"
+    ],
+    "title_tr": "Java String.charAt · Emoji iki parçaya ayrılıyor",
+    "title_en": "Java String.charAt · A single emoji spans two units",
+    "check_tr": "charAt tek UTF-16 birimi döndürür. Ek düzlem karakteri iki birim kaplar.",
+    "check_en": "CharAt returns one UTF-16 unit. Supplementary characters occupy two.",
+    "verify_tr": "Karşılaştırma örneği · \"😀\".length() → 2, charAt(0) → high surrogate",
+    "verify_en": "Reference case · \"😀\".length() → 2, charAt(0) → high surrogate",
+    "commands": [
+      "Editor · Java · String.charAt"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html"
+  },
+  {
+    "id": "java-string-codepointat",
+    "terms": [
+      "Java String.codePointAt",
+      "Java kod noktası",
+      "java code point index",
+      "String.codePointAt",
+      "Java codePointAt"
+    ],
+    "title_tr": "Java String.codePointAt · Kod noktası için doğru dizin",
+    "title_en": "Java String.codePointAt · Index of a supplementary code point",
+    "check_tr": "Dizin UTF-16 cinsindendir. Geçerli çiftin başında birleşik kod noktası okunur.",
+    "check_en": "The offset counts UTF-16 units. A valid leading pair returns one combined code point.",
+    "verify_tr": "Karşılaştırma örneği · \"😀\".codePointAt(0) → 128512",
+    "verify_en": "Reference case · \"😀\".codePointAt(0) → 128512",
+    "commands": [
+      "Editor · Java · String.codePointAt"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html"
+  },
+  {
+    "id": "java-string-compareto",
+    "terms": [
+      "Java String.compareTo",
+      "Java metin sırası",
+      "java lexical comparison",
+      "String.compareTo",
+      "Java compareTo"
+    ],
+    "title_tr": "Java String.compareTo · Sayı biçimli metinlerin sırası",
+    "title_en": "Java String.compareTo · Ordering numeric strings",
+    "check_tr": "İlk farklı UTF-16 birimleri karşılaştırılır. Sayısal sıralama bekleme.",
+    "check_en": "Ordering uses the first differing UTF-16 units without numeric parsing.",
+    "verify_tr": "Karşılaştırma örneği · \"10\".compareTo(\"2\") → -1",
+    "verify_en": "Reference case · \"10\".compareTo(\"2\") → -1",
+    "commands": [
+      "Editor · Java · String.compareTo"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html"
+  },
+  {
+    "id": "java-string-concat",
+    "terms": [
+      "Java String.concat",
+      "Java değişmeyen metin",
+      "java concat unchanged",
+      "String.concat",
+      "Java concat"
+    ],
+    "title_tr": "Java String.concat · İlk metin değişmiyor",
+    "title_en": "Java String.concat · The original string stays unchanged",
+    "check_tr": "Birleştirme yeni değeri döndürür. İlk dizge değişmez.",
+    "check_en": "Concatenation returns the combined value while the original string remains unchanged.",
+    "verify_tr": "Karşılaştırma örneği · s=\"x\", s.concat(\"y\") → \"xy\", s → \"x\"",
+    "verify_en": "Reference case · s=\"x\", s.concat(\"y\") → \"xy\", s → \"x\"",
+    "commands": [
+      "Editor · Java · String.concat"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html"
+  },
+  {
+    "id": "java-string-endswith",
+    "terms": [
+      "Java String.endsWith",
+      "Java boş sonek",
+      "java empty suffix",
+      "String.endsWith",
+      "Java endsWith"
+    ],
+    "title_tr": "Java String.endsWith · Boş son ek eşleşiyor",
+    "title_en": "Java String.endsWith · An empty suffix matches",
+    "check_tr": "Boş sonek her dizgenin sonuyla eşleşir.",
+    "check_en": "The empty suffix matches every string.",
+    "verify_tr": "Karşılaştırma örneği · \"abc\".endsWith(\"\") → true",
+    "verify_en": "Reference case · \"abc\".endsWith(\"\") → true",
+    "commands": [
+      "Editor · Java · String.endsWith"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html"
+  },
+  {
+    "id": "java-string-equalsignorecase",
+    "terms": [
+      "Java String.equalsIgnoreCase",
+      "Java Türkçe harf",
+      "java locale comparison",
+      "String.equalsIgnoreCase",
+      "Java equalsIgnoreCase"
+    ],
+    "title_tr": "Java String.equalsIgnoreCase · Türkçe büyük ve küçük harf ayrımı",
+    "title_en": "Java String.equalsIgnoreCase · Locale-sensitive case distinctions",
+    "check_tr": "Bu karşılaştırma yerel dil kurallarını uygulamaz. Türkçe I ayrımını ayrıca kontrol et.",
+    "check_en": "This comparison ignores locale-specific casing. Check Turkish I distinctions separately.",
+    "verify_tr": "Karşılaştırma örneği · \"I\".equalsIgnoreCase(\"i\") → true",
+    "verify_en": "Reference case · \"I\".equalsIgnoreCase(\"i\") → true",
+    "commands": [
+      "Editor · Java · String.equalsIgnoreCase"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html"
+  },
+  {
+    "id": "java-string-isblank",
+    "terms": [
+      "Java String.isBlank",
+      "Java boşluk metni",
+      "java blank vs empty",
+      "String.isBlank",
+      "Java isBlank"
+    ],
+    "title_tr": "Java String.isBlank · Boşluk içeren metnin uzunluğu",
+    "title_en": "Java String.isBlank · Blank text versus an empty string",
+    "check_tr": "Yalnızca boşluk karakterlerinden oluşan bir dizge isBlank sınamasından geçer, isEmpty sınamasından geçmez.",
+    "check_en": "Whitespace-only strings may be blank without having zero length.",
+    "verify_tr": "Karşılaştırma örneği · \" \".isBlank(), \" \".isEmpty() → true,false",
+    "verify_en": "Reference case · \" \".isBlank(), \" \".isEmpty() → true,false",
+    "commands": [
+      "Editor · Java · String.isBlank"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html"
+  },
+  {
+    "id": "java-string-replaceall",
+    "terms": [
+      "Java String.replaceAll",
+      "Java regex nokta",
+      "java replaceall dot",
+      "String.replaceAll",
+      "Java replaceAll"
+    ],
+    "title_tr": "Java String.replaceAll · Nokta tüm karakterlerle eşleşiyor",
+    "title_en": "Java String.replaceAll · A dot matches every ordinary character",
+    "check_tr": "İlk argüman düzenli ifadedir. Nokta tek gerçek noktayla sınırlı değildir.",
+    "check_en": "The first argument is a regular expression. An unescaped dot matches ordinary characters too.",
+    "verify_tr": "Karşılaştırma örneği · \"a.b\".replaceAll(\".\",\"x\") → \"xxx\"",
+    "verify_en": "Reference case · \"a.b\".replaceAll(\".\",\"x\") → \"xxx\"",
+    "commands": [
+      "Editor · Java · String.replaceAll"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html"
+  },
+  {
+    "id": "java-string-split",
+    "terms": [
+      "Java String.split",
+      "Java sonda boş alan",
+      "java trailing fields",
+      "String.split",
+      "Java split"
+    ],
+    "title_tr": "Java String.split · Sondaki boş alanlar kayboluyor",
+    "title_en": "Java String.split · Trailing empty fields disappear",
+    "check_tr": "Tek argümanlı biçim sondaki boş parçaları atar. Negatif limit onları korur.",
+    "check_en": "The one-argument form drops trailing empty fields. A negative limit keeps them.",
+    "verify_tr": "Karşılaştırma örneği · \"a,\".split(\",\",-1) → [\"a\",\"\"]",
+    "verify_en": "Reference case · \"a,\".split(\",\",-1) → [\"a\",\"\"]",
+    "commands": [
+      "Editor · Java · String.split"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html"
+  },
+  {
+    "id": "java-string-substring",
+    "terms": [
+      "Java String.substring",
+      "Java bitiş indeksi",
+      "java substring endpoint",
+      "String.substring",
+      "Java substring"
+    ],
+    "title_tr": "Java String.substring · Bitiş konumu sonuca dahil mi?",
+    "title_en": "Java String.substring · The end index is excluded",
+    "check_tr": "Başlangıç dahil, bitiş hariçtir.",
+    "check_en": "The start is inclusive and the end is exclusive.",
+    "verify_tr": "Karşılaştırma örneği · \"abcd\".substring(1,3) → \"bc\"",
+    "verify_en": "Reference case · \"abcd\".substring(1,3) → \"bc\"",
+    "commands": [
+      "Editor · Java · String.substring"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/lang/String.html"
+  },
+  {
+    "id": "java-stream-distinct",
+    "terms": [
+      "Java Stream.distinct",
+      "Java yinelenen akış",
+      "java stream duplicates",
+      "Stream.distinct",
+      "Java distinct"
+    ],
+    "title_tr": "Java Stream.distinct · Eşit öğelerden hangisi korunuyor?",
+    "title_en": "Java Stream.distinct · Which duplicate survives?",
+    "check_tr": "Tekillik equals davranışına dayanır. Sıralı akışta ilk eşit öğe korunur.",
+    "check_en": "Distinct relies on equality. Ordered streams retain the first equal item.",
+    "verify_tr": "Karşılaştırma örneği · Stream.of(2,1,2).distinct().toList() → [2,1]",
+    "verify_en": "Reference case · Stream.of(2,1,2).distinct().toList() → [2,1]",
+    "commands": [
+      "Editor · Java · Stream.distinct"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/stream/Stream.html"
+  },
+  {
+    "id": "java-stream-limit",
+    "terms": [
+      "java stream limit",
+      "Java akış sınırı",
+      "Stream.limit",
+      "Java limit"
+    ],
+    "title_tr": "Java Stream.limit · Beklenenden az sonuç var",
+    "title_en": "Java Stream.limit · A short input produces fewer results",
+    "check_tr": "İstenen sayı mevcut öğeden fazla olsa da sonuç doldurulmaz.",
+    "check_en": "Limiting a shorter stream never pads the result.",
+    "verify_tr": "Karşılaştırma örneği · Stream.of(1).limit(3).count() → 1",
+    "verify_en": "Reference case · Stream.of(1).limit(3).count() → 1",
+    "commands": [
+      "Editor · Java · Stream.limit"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/stream/Stream.html"
+  },
+  {
+    "id": "java-stream-skip",
+    "terms": [
+      "Java Stream.skip",
+      "Java boş akış",
+      "java skip all",
+      "Stream.skip",
+      "Java skip"
+    ],
+    "title_tr": "Java Stream.skip · Tüm akış atlanıyor",
+    "title_en": "Java Stream.skip · No elements remain after skipping",
+    "check_tr": "Atlanan öğe sayısı akış uzunluğuna ulaşırsa sonuç boş kalır.",
+    "check_en": "Skipping at least the stream length leaves no elements.",
+    "verify_tr": "Karşılaştırma örneği · Stream.of(1,2).skip(2).count() → 0",
+    "verify_en": "Reference case · Stream.of(1,2).skip(2).count() → 0",
+    "commands": [
+      "Editor · Java · Stream.skip"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/stream/Stream.html"
+  },
+  {
+    "id": "java-stream-filter",
+    "terms": [
+      "Java Stream.filter",
+      "Java filtre ters",
+      "java predicate false",
+      "Stream.filter",
+      "Java filter"
+    ],
+    "title_tr": "Java Stream.filter · Koşulu sağlamayan öğeler kayıp",
+    "title_en": "Java Stream.filter · Items failing the predicate disappear",
+    "check_tr": "Yalnızca koşulu true olan öğeler sonraki aşamaya geçer.",
+    "check_en": "Only elements satisfying the predicate reach the next stage.",
+    "verify_tr": "Karşılaştırma örneği · Stream.of(1,2,3).filter(n->n>1).count() → 2",
+    "verify_en": "Reference case · Stream.of(1,2,3).filter(n->n>1).count() → 2",
+    "commands": [
+      "Editor · Java · Stream.filter"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/stream/Stream.html"
+  },
+  {
+    "id": "java-stream-flatmap",
+    "terms": [
+      "Java Stream.flatMap",
+      "Java iç içe akış",
+      "java flatmap nested",
+      "Stream.flatMap",
+      "Java flatMap"
+    ],
+    "title_tr": "Java Stream.flatMap · Boş alt akışların etkisi",
+    "title_en": "Java Stream.flatMap · Flattening empty child streams",
+    "check_tr": "Eşlenen alt akışlar tek akışta birleşir. Boş alt akış öğe eklemez.",
+    "check_en": "Mapped streams are flattened. Empty child streams add no elements.",
+    "verify_tr": "Karşılaştırma örneği · [[1,2],[],[3]] · flatMap(List::stream) → [1,2,3]",
+    "verify_en": "Reference case · [[1,2],[],[3]] · flatMap(List::stream) → [1,2,3]",
+    "commands": [
+      "Editor · Java · Stream.flatMap"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/stream/Stream.html"
+  },
+  {
+    "id": "java-stream-findfirst",
+    "terms": [
+      "Java Stream.findFirst",
+      "Java ilk sonuç yok",
+      "java findfirst empty",
+      "Stream.findFirst",
+      "Java findFirst"
+    ],
+    "title_tr": "Java Stream.findFirst · Boş akışta ilk değer",
+    "title_en": "Java Stream.findFirst · First result on an empty stream",
+    "check_tr": "Boş akış doğrudan değer yerine boş Optional döndürür.",
+    "check_en": "An empty stream yields an empty Optional.",
+    "verify_tr": "Karşılaştırma örneği · Stream.empty().findFirst().isPresent() → false",
+    "verify_en": "Reference case · Stream.empty().findFirst().isPresent() → false",
+    "commands": [
+      "Editor · Java · Stream.findFirst"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/stream/Stream.html"
+  },
+  {
+    "id": "java-stream-peek",
+    "terms": [
+      "Java Stream.peek",
+      "Java peek çalışmıyor",
+      "java stream peek ignored",
+      "Stream.peek",
+      "Java peek"
+    ],
+    "title_tr": "Java Stream.peek · Gözlemci çağrılmıyor",
+    "title_en": "Java Stream.peek · Observation can be skipped",
+    "check_tr": "Ara aşama tembeldir. Boyut biliniyorsa count öğeleri ziyaret etmeyebilir.",
+    "check_en": "Intermediate operations are lazy. Count may skip traversal when size is known.",
+    "verify_tr": "Karşılaştırma örneği · Stream.of(1,2).peek(observer).count() → 2. Gözlemci çağrısı garanti edilmez.",
+    "verify_en": "Reference case · Stream.of(1,2).peek(observer).count() → 2, callbacks not guaranteed",
+    "commands": [
+      "Editor · Java · Stream.peek"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/stream/Stream.html"
+  },
+  {
+    "id": "java-stream-reduce",
+    "terms": [
+      "Java Stream.reduce",
+      "Java başlangıç toplamı",
+      "java reduce identity",
+      "Stream.reduce",
+      "Java reduce"
+    ],
+    "title_tr": "Java Stream.reduce · Boş akışta başlangıç değeri",
+    "title_en": "Java Stream.reduce · Identity value on empty input",
+    "check_tr": "Kimlik değeri birleştirme işleminde etkisiz olmalıdır. Boş akış bunu döndürür.",
+    "check_en": "The identity must be neutral for the accumulator. Empty input returns it.",
+    "verify_tr": "Karşılaştırma örneği · Stream.<Integer>empty().reduce(0,Integer::sum) → 0",
+    "verify_en": "Reference case · Stream.<Integer>empty().reduce(0,Integer::sum) → 0",
+    "commands": [
+      "Editor · Java · Stream.reduce"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/stream/Stream.html"
+  },
+  {
+    "id": "java-stream-sorted",
+    "terms": [
+      "Java Stream.sorted",
+      "Java akış sıralama",
+      "java stream order",
+      "Stream.sorted",
+      "Java sorted"
+    ],
+    "title_tr": "Java Stream.sorted · Karşılaştırıcı olmadan sıralama",
+    "title_en": "Java Stream.sorted · Ordering without a comparator",
+    "check_tr": "Karşılaştırıcı verilmezse doğal sıra kullanılır. Öğe türünün karşılaştırılabilirliğini incele.",
+    "check_en": "Without a comparator the stream uses natural order. Check comparability of the element type.",
+    "verify_tr": "Karşılaştırma örneği · Stream.of(3,1,2).sorted().toList() → [1,2,3]",
+    "verify_en": "Reference case · Stream.of(3,1,2).sorted().toList() → [1,2,3]",
+    "commands": [
+      "Editor · Java · Stream.sorted"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/stream/Stream.html"
+  },
+  {
+    "id": "java-stream-takewhile",
+    "terms": [
+      "Java Stream.takeWhile",
+      "Java filtre erken bitti",
+      "java takewhile stops",
+      "Stream.takeWhile",
+      "Java takeWhile"
+    ],
+    "title_tr": "Java Stream.takeWhile · Sonraki eşleşmeler alınmıyor",
+    "title_en": "Java Stream.takeWhile · Later matches are skipped",
+    "check_tr": "Sıralı akışta ilk başarısız koşuldan sonraki eşleşmeler de alınmaz.",
+    "check_en": "On an ordered stream only the matching prefix survives the first failure.",
+    "verify_tr": "Karşılaştırma örneği · Stream.of(1,3,2).takeWhile(n->n<3).toList() → [1]",
+    "verify_en": "Reference case · Stream.of(1,3,2).takeWhile(n->n<3).toList() → [1]",
+    "commands": [
+      "Editor · Java · Stream.takeWhile"
+    ],
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/stream/Stream.html"
+  },
+  {
+    "id": "rust-option-and-then",
+    "terms": [
+      "Rust Option.and_then",
+      "Rust zincir boş",
+      "rust option chaining",
+      "Option.and_then",
+      "Rust and_then"
+    ],
+    "title_tr": "Rust Option.and_then · Zincirdeki işlem çağrılmıyor",
+    "title_en": "Rust Option.and_then · A chained operation is bypassed",
+    "check_tr": "None ilk değerdeyse sonraki işlev çağrılmaz. Dönüş yeniden Option içine sarılmaz.",
+    "check_en": "None bypasses the closure. An existing optional result is not wrapped again.",
+    "verify_tr": "Karşılaştırma örneği · Some(2_u8).and_then(|x| x.checked_mul(2)) → Some(4)",
+    "verify_en": "Reference case · Some(2_u8).and_then(|x| x.checked_mul(2)) → Some(4)",
+    "commands": [
+      "Editor · Rust · Option.and_then"
+    ],
+    "url": "https://doc.rust-lang.org/std/option/enum.Option.html#method.and_then"
+  },
+  {
+    "id": "rust-option-or-else",
+    "terms": [
+      "Rust Option.or_else",
+      "Rust yedek çağrı",
+      "rust lazy fallback",
+      "Option.or_else",
+      "Rust or_else"
+    ],
+    "title_tr": "Rust Option.or_else · Yedek işlev ne zaman çağrılıyor?",
+    "title_en": "Rust Option.or_else · When the fallback runs",
+    "check_tr": "Yedek işlev yalnız değer None olduğunda çalışır.",
+    "check_en": "The fallback closure runs only when the original value is absent.",
+    "verify_tr": "Karşılaştırma örneği · Some(3).or_else(fallback) → Some(3), yedek işlev çağrılmaz.",
+    "verify_en": "Reference case · Some(3).or_else(fallback) → Some(3), 0 fallback calls",
+    "commands": [
+      "Editor · Rust · Option.or_else"
+    ],
+    "url": "https://doc.rust-lang.org/std/option/enum.Option.html#method.or_else"
+  },
+  {
+    "id": "rust-option-unwrap-or",
+    "terms": [
+      "Rust Option.unwrap_or",
+      "Rust gereksiz hesap",
+      "rust eager default",
+      "Option.unwrap_or",
+      "Rust unwrap_or"
+    ],
+    "title_tr": "Rust Option.unwrap_or · Gereksiz varsayılan değer hesabı",
+    "title_en": "Rust Option.unwrap_or · The default is computed eagerly",
+    "check_tr": "Varsayılan ifade değer zaten mevcutken de hesaplanır.",
+    "check_en": "The default argument is evaluated even for an existing value.",
+    "verify_tr": "Karşılaştırma örneği · Some(3).unwrap_or(expensive()) → 3, expensive bir kez çağrılır.",
+    "verify_en": "Reference case · Some(3).unwrap_or(expensive()) → 3, 1 expensive call",
+    "commands": [
+      "Editor · Rust · Option.unwrap_or"
+    ],
+    "url": "https://doc.rust-lang.org/std/option/enum.Option.html#method.unwrap_or"
+  },
+  {
+    "id": "rust-option-map",
+    "terms": [
+      "Rust Option.map",
+      "Rust seçenek dönüşümü",
+      "rust option mapping",
+      "Option.map",
+      "Rust map"
+    ],
+    "title_tr": "Rust Option.map · Sonucun Some içinde kalması",
+    "title_en": "Rust Option.map · A transformed value stays wrapped",
+    "check_tr": "İşlev normal değer üretirse sonuç otomatik Some içine alınır.",
+    "check_en": "Mapping an ordinary value wraps the result in Some.",
+    "verify_tr": "Karşılaştırma örneği · Some(3).map(double) → Some(6)",
+    "verify_en": "Reference case · Some(3).map(double) → Some(6)",
+    "commands": [
+      "Editor · Rust · Option.map"
+    ],
+    "url": "https://doc.rust-lang.org/std/option/enum.Option.html#method.map"
+  },
+  {
+    "id": "rust-option-filter",
+    "terms": [
+      "rust option filter",
+      "Rust koşuldan sonra None",
+      "Option.filter",
+      "Rust filter"
+    ],
+    "title_tr": "Rust Option.filter · Koşul sonrası değer kayboluyor",
+    "title_en": "Rust Option.filter · A failed predicate removes the value",
+    "check_tr": "Koşulu karşılamayan Some değeri None olur.",
+    "check_en": "An existing value becomes None when the predicate fails.",
+    "verify_tr": "Karşılaştırma örneği · Some(3).filter(is_even) → None",
+    "verify_en": "Reference case · Some(3).filter(is_even) → None",
+    "commands": [
+      "Editor · Rust · Option.filter"
+    ],
+    "url": "https://doc.rust-lang.org/std/option/enum.Option.html#method.filter"
+  },
+  {
+    "id": "rust-option-zip",
+    "terms": [
+      "Rust Option.zip",
+      "Rust çift oluşmuyor",
+      "rust zip missing value",
+      "Option.zip",
+      "Rust zip"
+    ],
+    "title_tr": "Rust Option.zip · Eksik öğeyle çift oluşturulamıyor",
+    "title_en": "Rust Option.zip · One missing value prevents pairing",
+    "check_tr": "İki seçenek de Some değilse çift oluşturulmaz.",
+    "check_en": "Both options need values to produce a pair.",
+    "verify_tr": "Karşılaştırma örneği · Some(2).zip(None::<i32>) → None",
+    "verify_en": "Reference case · Some(2).zip(None::<i32>) → None",
+    "commands": [
+      "Editor · Rust · Option.zip"
+    ],
+    "url": "https://doc.rust-lang.org/std/option/enum.Option.html#method.zip"
+  },
+  {
+    "id": "rust-option-flatten",
+    "terms": [
+      "Rust Option.flatten",
+      "Rust iç içe seçenek",
+      "rust nested option",
+      "Option.flatten",
+      "Rust flatten"
+    ],
+    "title_tr": "Rust Option.flatten · İç içe seçeneklerden biri kalıyor",
+    "title_en": "Rust Option.flatten · Only one option layer is removed",
+    "check_tr": "Bir çağrı yalnız bir Option katmanını kaldırır.",
+    "check_en": "Each call removes just one level of optional nesting.",
+    "verify_tr": "Karşılaştırma örneği · Some(Some(Some(1))).flatten() → Some(Some(1))",
+    "verify_en": "Reference case · Some(Some(Some(1))).flatten() → Some(Some(1))",
+    "commands": [
+      "Editor · Rust · Option.flatten"
+    ],
+    "url": "https://doc.rust-lang.org/std/option/enum.Option.html#method.flatten"
+  },
+  {
+    "id": "rust-option-transpose",
+    "terms": [
+      "Rust Option.transpose",
+      "Rust sonuç sırası",
+      "rust transpose result",
+      "Option.transpose",
+      "Rust transpose"
+    ],
+    "title_tr": "Rust Option.transpose · İçteki hatanın dışarı taşınması",
+    "title_en": "Rust Option.transpose · An inner error moves outward",
+    "check_tr": "İçteki hata dış Result katmanına taşınır.",
+    "check_en": "An inner error moves to the outer Result layer.",
+    "verify_tr": "Karşılaştırma örneği · Some(Err::<i32,_>(\"x\")).transpose() → Err(\"x\")",
+    "verify_en": "Reference case · Some(Err::<i32,_>(\"x\")).transpose() → Err(\"x\")",
+    "commands": [
+      "Editor · Rust · Option.transpose"
+    ],
+    "url": "https://doc.rust-lang.org/std/option/enum.Option.html#method.transpose"
+  },
+  {
+    "id": "rust-option-take",
+    "terms": [
+      "Rust Option.take",
+      "Rust değer kayboldu",
+      "rust option emptied",
+      "Option.take",
+      "Rust take"
+    ],
+    "title_tr": "Rust Option.take · Eski konumda None kalıyor",
+    "title_en": "Rust Option.take · The original slot becomes empty",
+    "check_tr": "Önceki değer döner ve özgün konumda None kalır.",
+    "check_en": "The old value is returned and the original slot becomes empty.",
+    "verify_tr": "Karşılaştırma örneği · x=Some(7), x.take() → Some(7), x=None",
+    "verify_en": "Reference case · x=Some(7), x.take() → Some(7), x=None",
+    "commands": [
+      "Editor · Rust · Option.take"
+    ],
+    "url": "https://doc.rust-lang.org/std/option/enum.Option.html#method.take"
+  },
+  {
+    "id": "rust-option-as-ref",
+    "terms": [
+      "Rust Option.as_ref",
+      "Rust seçenek ödünç",
+      "rust borrow option",
+      "Option.as_ref",
+      "Rust as_ref"
+    ],
+    "title_tr": "Rust Option.as_ref · İç değeri taşımadan okuma",
+    "title_en": "Rust Option.as_ref · Borrowing the contained value",
+    "check_tr": "İç değeri taşımadan bir referans seçeneği oluşturur.",
+    "check_en": "A borrowed option exposes the value without moving it.",
+    "verify_tr": "Karşılaştırma örneği · Option<String>.as_ref() → Option<&String>",
+    "verify_en": "Reference case · Option<String>.as_ref() → Option<&String>",
+    "commands": [
+      "Editor · Rust · Option.as_ref"
+    ],
+    "url": "https://doc.rust-lang.org/std/option/enum.Option.html#method.as_ref"
+  },
+  {
+    "id": "rust-iterator-by-ref",
+    "terms": [
+      "Rust Iterator.by_ref",
+      "Rust yineleyici taşındı",
+      "rust reuse iterator",
+      "Iterator.by_ref",
+      "Rust by_ref"
+    ],
+    "title_tr": "Rust Iterator.by_ref · Aynı yineleyiciyi yeniden kullanma",
+    "title_en": "Rust Iterator.by_ref · Reusing the original iterator",
+    "check_tr": "Geçici ödünç alma kalan akışı özgün yineleyicide bırakır.",
+    "check_en": "A borrowed adapter leaves remaining items on the original iterator.",
+    "verify_tr": "Karşılaştırma örneği · it=1..4, it.by_ref().take(2).count() → 2, it.next() → Some(3)",
+    "verify_en": "Reference case · it=1..4, it.by_ref().take(2).count() → 2, it.next() → Some(3)",
+    "commands": [
+      "Editor · Rust · Iterator.by_ref"
+    ],
+    "url": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.by_ref"
+  },
+  {
+    "id": "rust-iterator-collect",
+    "terms": [
+      "Rust Iterator.collect",
+      "Rust koleksiyon türü",
+      "rust collect target",
+      "Iterator.collect",
+      "Rust collect"
+    ],
+    "title_tr": "Rust Iterator.collect · Hedef koleksiyon türünün seçimi",
+    "title_en": "Rust Iterator.collect · Choosing the destination collection",
+    "check_tr": "Hedef koleksiyon türü sonuç öğelerinin nasıl birleştirileceğini belirler.",
+    "check_en": "The destination type determines how items are accumulated.",
+    "verify_tr": "Karşılaştırma örneği · \"ab\".chars().collect::<String>() → \"ab\"",
+    "verify_en": "Reference case · \"ab\".chars().collect::<String>() → \"ab\"",
+    "commands": [
+      "Editor · Rust · Iterator.collect"
+    ],
+    "url": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.collect"
+  },
+  {
+    "id": "rust-iterator-enumerate",
+    "terms": [
+      "Rust Iterator.enumerate",
+      "Rust yanlış sıra numarası",
+      "rust enumerate offset",
+      "Iterator.enumerate",
+      "Rust enumerate"
+    ],
+    "title_tr": "Rust Iterator.enumerate · Atlamadan sonra sayaç sıfırdan başlıyor",
+    "title_en": "Rust Iterator.enumerate · Counting starts after skipped elements",
+    "check_tr": "Sayaç çağrıldığı aşamada sıfırdan başlar. Önceki atlamalar sayılmaz.",
+    "check_en": "The adapter starts counting from zero after earlier filters or skips.",
+    "verify_tr": "Karşılaştırma örneği · (4..7).skip(1).enumerate().next() → Some((0,5))",
+    "verify_en": "Reference case · (4..7).skip(1).enumerate().next() → Some((0,5))",
+    "commands": [
+      "Editor · Rust · Iterator.enumerate"
+    ],
+    "url": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.enumerate"
+  },
+  {
+    "id": "rust-iterator-fuse",
+    "terms": [
+      "Rust Iterator.fuse",
+      "Rust biten akış döndü",
+      "rust fused iterator",
+      "Iterator.fuse",
+      "Rust fuse"
+    ],
+    "title_tr": "Rust Iterator.fuse · İlk None sonrasında akış duruyor",
+    "title_en": "Rust Iterator.fuse · Preventing values after the first None",
+    "check_tr": "İlk None sonrasında fuse yeni değer üretilmesini engeller.",
+    "check_en": "After the first None, fuse suppresses any subsequent values.",
+    "verify_tr": "Karşılaştırma örneği · Some(1),None,Some(3) · fuse → Some(1),None,None",
+    "verify_en": "Reference case · Some(1),None,Some(3) · fuse → Some(1),None,None",
+    "commands": [
+      "Editor · Rust · Iterator.fuse"
+    ],
+    "url": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.fuse"
+  },
+  {
+    "id": "rust-iterator-inspect",
+    "terms": [
+      "Rust Iterator.inspect",
+      "Rust gözlem çalışmıyor",
+      "rust inspect callback",
+      "Iterator.inspect",
+      "Rust inspect"
+    ],
+    "title_tr": "Rust Iterator.inspect · Gözlemci tüketimden önce çalışmıyor",
+    "title_en": "Rust Iterator.inspect · The observer waits for consumption",
+    "check_tr": "Gözlemci öğeler tüketilene kadar çağrılmaz.",
+    "check_en": "The observer runs only as items are consumed.",
+    "verify_tr": "Karşılaştırma örneği · (1..4).inspect(observer).take(1).count() → 1 callback",
+    "verify_en": "Reference case · (1..4).inspect(observer).take(1).count() → 1 callback",
+    "commands": [
+      "Editor · Rust · Iterator.inspect"
+    ],
+    "url": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.inspect"
+  },
+  {
+    "id": "rust-iterator-map-while",
+    "terms": [
+      "Rust Iterator.map_while",
+      "Rust dönüşüm durdu",
+      "rust map while None",
+      "Iterator.map_while",
+      "Rust map_while"
+    ],
+    "title_tr": "Rust Iterator.map_while · Başarısız dönüşüm okumayı durduruyor",
+    "title_en": "Rust Iterator.map_while · The first empty result stops conversion",
+    "check_tr": "İlk None normal tüketimi durdurur ve buna yol açan öğe okunmuştur.",
+    "check_en": "The first None ends ordinary consumption after reading its triggering item.",
+    "verify_tr": "Karşılaştırma örneği · [2,0,3].into_iter().map_while(|x| 6_i32.checked_div(x)).collect::<Vec<_>>() → [3]",
+    "verify_en": "Reference case · [2,0,3].into_iter().map_while(|x| 6_i32.checked_div(x)).collect::<Vec<_>>() → [3]",
+    "commands": [
+      "Editor · Rust · Iterator.map_while"
+    ],
+    "url": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.map_while"
+  },
+  {
+    "id": "rust-iterator-nth",
+    "terms": [
+      "Rust Iterator.nth",
+      "Rust eleman atlandı",
+      "rust nth consumes",
+      "Iterator.nth",
+      "Rust nth"
+    ],
+    "title_tr": "Rust Iterator.nth · Seçilen öğe tüketiliyor",
+    "title_en": "Rust Iterator.nth · The selected element is consumed",
+    "check_tr": "nth seçilen öğe dahil önceki tüm öğeleri tüketir.",
+    "check_en": "Nth consumes all preceding items and the selected one.",
+    "verify_tr": "Karşılaştırma örneği · it=1..5, it.nth(1), it.next() → Some(2),Some(3)",
+    "verify_en": "Reference case · it=1..5, it.nth(1), it.next() → Some(2),Some(3)",
+    "commands": [
+      "Editor · Rust · Iterator.nth"
+    ],
+    "url": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.nth"
+  },
+  {
+    "id": "rust-iterator-position",
+    "terms": [
+      "rust iterator position",
+      "Rust arama indeksi",
+      "Iterator.position",
+      "Rust position"
+    ],
+    "title_tr": "Rust Iterator.position · Konum kalan öğelere göre hesaplanıyor",
+    "title_en": "Rust Iterator.position · Position is relative to remaining items",
+    "check_tr": "Konum kalan bölümün başından ölçülür ve eşleşme tüketilir.",
+    "check_en": "Positions are relative to the remaining iterator. The match is consumed.",
+    "verify_tr": "Karşılaştırma örneği · it=3..7, it.position(is_even) → Some(1), it.next() → Some(5)",
+    "verify_en": "Reference case · it=3..7, it.position(is_even) → Some(1), it.next() → Some(5)",
+    "commands": [
+      "Editor · Rust · Iterator.position"
+    ],
+    "url": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.position"
+  },
+  {
+    "id": "rust-iterator-rev",
+    "terms": [
+      "Rust Iterator.rev",
+      "Rust sondan okuma",
+      "rust double ended",
+      "Iterator.rev",
+      "Rust rev"
+    ],
+    "title_tr": "Rust Iterator.rev · Sondan okuma desteklenmiyor",
+    "title_en": "Rust Iterator.rev · Reverse traversal requires two ends",
+    "check_tr": "rev hem baştan hem sondan tüketilebilen bir yineleyici gerektirir.",
+    "check_en": "Reverse traversal requires a double-ended iterator.",
+    "verify_tr": "Karşılaştırma örneği · (1..4).rev().next() → Some(3)",
+    "verify_en": "Reference case · (1..4).rev().next() → Some(3)",
+    "commands": [
+      "Editor · Rust · Iterator.rev"
+    ],
+    "url": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.rev"
+  },
+  {
+    "id": "rust-iterator-size-hint",
+    "terms": [
+      "Rust Iterator.size_hint",
+      "Rust tahmini uzunluk",
+      "Rust size_hint",
+      "Iterator.size_hint"
+    ],
+    "title_tr": "Rust Iterator.size_hint · Öğe sayısının üst sınırı bilinmiyor",
+    "title_en": "Rust Iterator.size_hint · The upper bound may be unknown",
+    "check_tr": "İkinci değer bilinmeyen üst sınırda None olabilir. İlk değer alt sınırdır.",
+    "check_en": "The first value is a lower bound. An unknown upper bound may be None.",
+    "verify_tr": "Karşılaştırma örneği · (0..5).size_hint() → (5,Some(5))",
+    "verify_en": "Reference case · (0..5).size_hint() → (5,Some(5))",
+    "commands": [
+      "Editor · Rust · Iterator.size_hint"
+    ],
+    "url": "https://doc.rust-lang.org/std/iter/trait.Iterator.html#method.size_hint"
+  }
+]

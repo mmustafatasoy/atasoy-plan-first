@@ -1,0 +1,4049 @@
+[
+  {
+    "id": "forms-checkbox-value",
+    "terms": [
+      "HTML checkbox value",
+      "İşaretsiz kutu eksik",
+      "Unchecked checkbox missing"
+    ],
+    "title_tr": "HTML · İşaretsiz kutu eksik",
+    "title_en": "HTML · Unchecked checkbox missing",
+    "check_tr": "Gönderilen alanlarla kutunun checked durumunu kıyasla.",
+    "check_en": "Compare submitted fields with the checked state.",
+    "commands": [
+      "DevTools → Elements → form → checkbox value"
+    ],
+    "verify_tr": "Yalnızca seçili kutuların değerleri taşınsın.",
+    "verify_en": "Only selected checkboxes contribute values.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/checkbox"
+  },
+  {
+    "id": "forms-radio-name",
+    "terms": [
+      "HTML radio name",
+      "Birden fazla radyo seçiliyor",
+      "Multiple radio choices selected"
+    ],
+    "title_tr": "HTML · Birden fazla radyo seçiliyor",
+    "title_en": "HTML · Multiple radio choices selected",
+    "check_tr": "Grubun name değerleriyle form sahiplerini karşılaştır.",
+    "check_en": "Compare group names and form owners.",
+    "commands": [
+      "DevTools → Elements → form → radio name"
+    ],
+    "verify_tr": "Plan seçiminde tek seçenek etkin kalsın.",
+    "verify_en": "Only one plan stays selected.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/radio"
+  },
+  {
+    "id": "forms-number-step",
+    "terms": [
+      "HTML number step",
+      "Ondalık sayı reddediliyor",
+      "Decimal value rejected"
+    ],
+    "title_tr": "HTML · Ondalık sayı reddediliyor",
+    "title_en": "HTML · Decimal value rejected",
+    "check_tr": "Adım tabanı ile step aralığından izinli sayıları çıkar.",
+    "check_en": "Check the step interval against its base.",
+    "commands": [
+      "DevTools → Elements → form → number step"
+    ],
+    "verify_tr": "Geçerli kesirli fiyat doğrulamadan geçsin.",
+    "verify_en": "A valid fractional price passes validation.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/number"
+  },
+  {
+    "id": "forms-date-min-max",
+    "terms": [
+      "HTML date min max",
+      "Takvim tarihi seçilemiyor",
+      "Calendar date unavailable"
+    ],
+    "title_tr": "HTML · Takvim tarihi seçilemiyor",
+    "title_en": "HTML · Calendar date unavailable",
+    "check_tr": "ISO biçimli sınırlarla istenen günü karşılaştır.",
+    "check_en": "Compare ISO bounds with the requested day.",
+    "commands": [
+      "DevTools → Elements → form → date min max"
+    ],
+    "verify_tr": "Sınır günleri seçilebilsin ve aralık dışı günler reddedilsin.",
+    "verify_en": "Boundary dates pass and outlying dates fail.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/date"
+  },
+  {
+    "id": "forms-email-multiple",
+    "terms": [
+      "HTML email multiple",
+      "İkinci e-posta geçersiz",
+      "Second email invalid"
+    ],
+    "title_tr": "HTML · İkinci e-posta geçersiz",
+    "title_en": "HTML · Second email invalid",
+    "check_tr": "multiple niteliğini ve virgülle ayrılmış adresleri incele.",
+    "check_en": "Inspect the multiple attribute and comma separators.",
+    "commands": [
+      "DevTools → Elements → form → email multiple"
+    ],
+    "verify_tr": "İki geçerli adres kabul edilsin, hatalı adres işaretlensin.",
+    "verify_en": "Two valid addresses pass and a malformed address fails.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/email"
+  },
+  {
+    "id": "forms-file-accept",
+    "terms": [
+      "HTML file accept",
+      "Dosya seçici görselleri gizliyor",
+      "File picker hides images"
+    ],
+    "title_tr": "HTML · Dosya seçici görselleri gizliyor",
+    "title_en": "HTML · File picker hides images",
+    "check_tr": "accept listesindeki uzantıları ve medya türlerini incele.",
+    "check_en": "Inspect extensions and media types in accept.",
+    "commands": [
+      "DevTools → Elements → form → file accept"
+    ],
+    "verify_tr": "Desteklenen dosyalar seçicide gösterilsin.",
+    "verify_en": "The picker offers supported image files.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/file"
+  },
+  {
+    "id": "forms-textarea-maxlength",
+    "terms": [
+      "HTML textarea maxlength",
+      "Uzun açıklama kesiliyor",
+      "Long description truncated"
+    ],
+    "title_tr": "HTML · Uzun açıklama kesiliyor",
+    "title_en": "HTML · Long description truncated",
+    "check_tr": "maxLength sınırını UTF-16 birimleriyle karşılaştır.",
+    "check_en": "Compare the limit with UTF-16 code units.",
+    "commands": [
+      "DevTools → Elements → form → textarea maxlength"
+    ],
+    "verify_tr": "Alan izinli uzunluğu emoji dahil doğru uygulasın.",
+    "verify_en": "The field enforces its intended limit including emoji.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/textarea"
+  },
+  {
+    "id": "forms-select-multiple",
+    "terms": [
+      "HTML select multiple",
+      "Tek değer gönderiliyor",
+      "Select returns one value"
+    ],
+    "title_tr": "HTML · Tek değer gönderiliyor",
+    "title_en": "HTML · Select returns one value",
+    "check_tr": "Çoklu seçimde seçili option sayısını aynı adlı alanlarla kıyasla.",
+    "check_en": "Compare selected options against repeated fields of the same name.",
+    "commands": [
+      "DevTools → Elements → form → select multiple"
+    ],
+    "verify_tr": "Seçilen her kategori form verisinde bulunsun.",
+    "verify_en": "Form data carries each selected category.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/select"
+  },
+  {
+    "id": "forms-fieldset-disabled",
+    "terms": [
+      "HTML fieldset disabled",
+      "Form grubu kilitli",
+      "Form group disabled"
+    ],
+    "title_tr": "HTML · Form grubu kilitli",
+    "title_en": "HTML · Form group disabled",
+    "check_tr": "Üst fieldset durumunu ve ilk legend istisnasını kontrol et.",
+    "check_en": "Check the disabled ancestor and first legend exception.",
+    "commands": [
+      "DevTools → Elements → form → fieldset disabled"
+    ],
+    "verify_tr": "Yalnızca amaçlanan grubun denetimleri devre dışı kalsın.",
+    "verify_en": "Only the intended group's controls are unavailable.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/fieldset"
+  },
+  {
+    "id": "forms-input-pattern",
+    "terms": [
+      "HTML input pattern",
+      "Kod biçimi reddediliyor",
+      "Code format rejected"
+    ],
+    "title_tr": "HTML · Kod biçimi reddediliyor",
+    "title_en": "HTML · Code format rejected",
+    "check_tr": "pattern ifadesini alan değerinin tamamıyla karşılaştır.",
+    "check_en": "Compare the pattern against the entire field value.",
+    "commands": [
+      "DevTools → Elements → form → input pattern"
+    ],
+    "verify_tr": "Geçerli kod geçsin, ek karakterli örnek reddedilsin.",
+    "verify_en": "A valid code passes but a trailing character fails.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/text"
+  },
+  {
+    "id": "media-video-autoplay",
+    "terms": [
+      "HTML video autoplay",
+      "Video otomatik başlamıyor",
+      "Video autoplay blocked"
+    ],
+    "title_tr": "HTML · Video otomatik başlamıyor",
+    "title_en": "HTML · Video autoplay blocked",
+    "check_tr": "Sesli kaynağı, muted değerini ve tarayıcı oynatma politikasını karşılaştır.",
+    "check_en": "Check audio presence, muted state and browser autoplay policy.",
+    "commands": [
+      "DevTools → Elements → video autoplay"
+    ],
+    "verify_tr": "Otomatik başlatma engellendiğinde oynatma denetimi erişilebilir kalsın.",
+    "verify_en": "A play control stays available when autoplay is denied.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/video"
+  },
+  {
+    "id": "media-track-subtitles",
+    "terms": [
+      "HTML track subtitles",
+      "Altyazı seçilemiyor",
+      "Subtitle track unavailable"
+    ],
+    "title_tr": "HTML · Altyazı seçilemiyor",
+    "title_en": "HTML · Subtitle track unavailable",
+    "check_tr": "track türünü, srclang dilini ve mevcut WebVTT dosyasını incele.",
+    "check_en": "Inspect track kind, srclang and the supplied WebVTT file.",
+    "commands": [
+      "DevTools → Elements → track subtitles"
+    ],
+    "verify_tr": "İstenen dil seçilsin ve ipuçları sesle eşleşsin.",
+    "verify_en": "The chosen language displays cues synchronized with speech.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/track"
+  },
+  {
+    "id": "media-audio-controls",
+    "terms": [
+      "HTML audio controls",
+      "Ses denetimleri görünmüyor",
+      "Audio controls absent"
+    ],
+    "title_tr": "HTML · Ses denetimleri görünmüyor",
+    "title_en": "HTML · Audio controls absent",
+    "check_tr": "Öğede controls niteliğini ve özel oynatıcı varlığını kontrol et.",
+    "check_en": "Check for native controls and any separate player UI.",
+    "commands": [
+      "DevTools → Elements → audio controls"
+    ],
+    "verify_tr": "Kullanıcı sesi başlatıp durdurabilsin.",
+    "verify_en": "Listeners can independently play and pause audio.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/audio"
+  },
+  {
+    "id": "media-source-type",
+    "terms": [
+      "HTML source type",
+      "Tarayıcı videoyu atlıyor",
+      "Browser skips video source"
+    ],
+    "title_tr": "HTML · Tarayıcı videoyu atlıyor",
+    "title_en": "HTML · Browser skips video source",
+    "check_tr": "Bildirilen MIME türünü dosya kapsayıcısı ve kodekle kıyasla.",
+    "check_en": "Compare declared MIME type against the actual container and codec.",
+    "commands": [
+      "DevTools → Elements → source type"
+    ],
+    "verify_tr": "Desteklenen kaynak doğru türle seçilsin.",
+    "verify_en": "The supported source is selected with an accurate type.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/source"
+  },
+  {
+    "id": "media-picture-media",
+    "terms": [
+      "HTML picture media",
+      "Mobilde yanlış kırpım",
+      "Wrong mobile art direction"
+    ],
+    "title_tr": "HTML · Mobilde yanlış kırpım",
+    "title_en": "HTML · Wrong mobile art direction",
+    "check_tr": "Kaynak sırasındaki ilk eşleşen media koşulunu bul.",
+    "check_en": "Identify the first matching source media condition.",
+    "commands": [
+      "DevTools → Elements → picture media"
+    ],
+    "verify_tr": "Küçük ekranda yakın plan, geniş ekranda tam görsel seçilsin.",
+    "verify_en": "Small screens use the close crop and larger ones the full composition.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/picture"
+  },
+  {
+    "id": "media-canvas-dimensions",
+    "terms": [
+      "HTML canvas dimensions",
+      "Tuval çizimi bulanık",
+      "Canvas drawing blurry"
+    ],
+    "title_tr": "HTML · Tuval çizimi bulanık",
+    "title_en": "HTML · Canvas drawing blurry",
+    "check_tr": "Tuvalin piksel boyutunu CSS kutusu ve piksel yoğunluğuyla kıyasla.",
+    "check_en": "Compare bitmap dimensions with CSS bounds and pixel density.",
+    "commands": [
+      "DevTools → Elements → canvas dimensions"
+    ],
+    "verify_tr": "İnce çizgiler hedef yoğunlukta net ve orantılı görünsün.",
+    "verify_en": "Fine lines remain sharp and proportionate at target density.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/canvas"
+  },
+  {
+    "id": "media-details-open",
+    "terms": [
+      "HTML details open",
+      "Ayrıntılar hep açık",
+      "Disclosure always expanded"
+    ],
+    "title_tr": "HTML · Ayrıntılar hep açık",
+    "title_en": "HTML · Disclosure always expanded",
+    "check_tr": "Boolean open niteliğinin varlığına bak, metin değerine güvenme.",
+    "check_en": "Check whether the boolean open attribute is present regardless of its text.",
+    "commands": [
+      "DevTools → Elements → details open"
+    ],
+    "verify_tr": "İlk görünüm istenen kapalı durumu yansıtsın.",
+    "verify_en": "The initially collapsed disclosure stays closed until activation.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/details"
+  },
+  {
+    "id": "media-summary-caption",
+    "terms": [
+      "HTML summary caption",
+      "Açılır başlık kayıp",
+      "Disclosure caption missing"
+    ],
+    "title_tr": "HTML · Açılır başlık kayıp",
+    "title_en": "HTML · Disclosure caption missing",
+    "check_tr": "summary öğesinin details içindeki ilk çocuk konumunu incele.",
+    "check_en": "Inspect whether summary is the first child of details.",
+    "commands": [
+      "DevTools → Elements → summary caption"
+    ],
+    "verify_tr": "Sistem etiketi yerine amaçlanan başlık görüntülensin.",
+    "verify_en": "The intended caption appears instead of a generic label.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/summary"
+  },
+  {
+    "id": "media-ol-reversed",
+    "terms": [
+      "HTML ol reversed",
+      "Liste numaraları ters",
+      "List numbering reversed"
+    ],
+    "title_tr": "HTML · Liste numaraları ters",
+    "title_en": "HTML · List numbering reversed",
+    "check_tr": "reversed, start ve öğe düzeyindeki value değerlerini birlikte oku.",
+    "check_en": "Inspect reversed, start and item-level numbering overrides.",
+    "commands": [
+      "DevTools → Elements → ol reversed"
+    ],
+    "verify_tr": "İlk numara ve sayım yönü sıralamayla eşleşsin.",
+    "verify_en": "Initial numbering and direction agree with the ranking.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/ol"
+  },
+  {
+    "id": "media-time-datetime",
+    "terms": [
+      "HTML time datetime",
+      "Makine tarihi yanlış",
+      "Machine date differs"
+    ],
+    "title_tr": "HTML · Makine tarihi yanlış",
+    "title_en": "HTML · Machine date differs",
+    "check_tr": "Görünen tarihi datetime değerinin saat dilimiyle karşılaştır.",
+    "check_en": "Compare visible time with the datetime value and its offset.",
+    "commands": [
+      "DevTools → Elements → time datetime"
+    ],
+    "verify_tr": "Okuyucu ve yazılım aynı etkinlik anını alsın.",
+    "verify_en": "Readers and software identify the same event instant.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/time"
+  },
+  {
+    "id": "layout-flex-basis",
+    "terms": [
+      "CSS flex-basis",
+      "Kart başlangıç genişliği yanlış",
+      "Wrong flex starting width",
+      "flex-basis"
+    ],
+    "title_tr": "CSS · Kart başlangıç genişliği yanlış",
+    "title_en": "CSS · Wrong flex starting width",
+    "check_tr": "flex-basis ile ana eksen boyutunun önceliğini karşılaştır.",
+    "check_en": "Compare flex basis precedence with main-axis sizing.",
+    "commands": [
+      "DevTools → Computed → flex-basis"
+    ],
+    "verify_tr": "Esnek dağıtımdan önce kart beklenen ölçüde başlasın.",
+    "verify_en": "The initial card size is correct before free-space distribution.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/flex-basis"
+  },
+  {
+    "id": "layout-flex-grow",
+    "terms": [
+      "CSS flex-grow",
+      "Boş alan eşit dağılmıyor",
+      "Unequal free space distribution",
+      "flex-grow"
+    ],
+    "title_tr": "CSS · Boş alan eşit dağılmıyor",
+    "title_en": "CSS · Unequal free space distribution",
+    "check_tr": "Başlangıç genişliklerini ve büyüme katsayılarını ayır.",
+    "check_en": "Separate starting widths from positive growth factors.",
+    "commands": [
+      "DevTools → Computed → flex-grow"
+    ],
+    "verify_tr": "Ek alan belirlenen oranda paylaşılsın.",
+    "verify_en": "Extra space follows the configured proportions.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/flex-grow"
+  },
+  {
+    "id": "layout-flex-wrap",
+    "terms": [
+      "CSS flex-wrap",
+      "Butonlar alt satıra inmiyor",
+      "Buttons never wrap",
+      "flex-wrap"
+    ],
+    "title_tr": "CSS · Butonlar alt satıra inmiyor",
+    "title_en": "CSS · Buttons never wrap",
+    "check_tr": "Satır sarma kuralını öğelerin toplam genişliğiyle kıyasla.",
+    "check_en": "Compare wrapping mode with combined button widths.",
+    "commands": [
+      "DevTools → Computed → flex-wrap"
+    ],
+    "verify_tr": "Dar araç çubuğunda düğmeler yeni satıra geçsin.",
+    "verify_en": "Narrow toolbars place excess buttons on another line.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/flex-wrap"
+  },
+  {
+    "id": "layout-align-items",
+    "terms": [
+      "CSS align-items",
+      "Kartlar boyuna uzuyor",
+      "Cards stretch vertically",
+      "align-items"
+    ],
+    "title_tr": "CSS · Kartlar boyuna uzuyor",
+    "title_en": "CSS · Cards stretch vertically",
+    "check_tr": "Çapraz eksende stretch ve otomatik yüksekliği birlikte incele.",
+    "check_en": "Inspect cross-axis stretch alongside automatic height.",
+    "commands": [
+      "DevTools → Computed → align-items"
+    ],
+    "verify_tr": "Kısa kart içerik yüksekliğini korusun.",
+    "verify_en": "Short cards keep their intrinsic height.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/align-items"
+  },
+  {
+    "id": "layout-justify-content",
+    "terms": [
+      "CSS justify-content",
+      "Ortalanmayan flex içerik",
+      "Flex centering fails",
+      "justify-content"
+    ],
+    "title_tr": "CSS · Ortalanmayan flex içerik",
+    "title_en": "CSS · Flex centering fails",
+    "check_tr": "Ana eksen yönünü ve otomatik kenarların tükettiği alanı belirle.",
+    "check_en": "Identify the main axis and free space absorbed by auto margins.",
+    "commands": [
+      "DevTools → Computed → justify-content"
+    ],
+    "verify_tr": "Grubun iki yanında amaçlanan eşit boşluk bulunsun.",
+    "verify_en": "The centered group has equal space on either side.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/justify-content"
+  },
+  {
+    "id": "layout-grid-auto-flow",
+    "terms": [
+      "CSS grid-auto-flow",
+      "Izgara sırası değişiyor",
+      "Grid order changes",
+      "grid-auto-flow"
+    ],
+    "title_tr": "CSS · Izgara sırası değişiyor",
+    "title_en": "CSS · Grid order changes",
+    "check_tr": "Yoğun yerleştirmede sonraki öğelerin eski boşluklara dolup dolmadığına bak.",
+    "check_en": "Check whether dense packing backfills earlier holes.",
+    "commands": [
+      "DevTools → Computed → grid-auto-flow"
+    ],
+    "verify_tr": "Görsel sıra tasarlanan okuma düzenini korusun.",
+    "verify_en": "Visual order follows the designed reading sequence.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-auto-flow"
+  },
+  {
+    "id": "layout-grid-template-areas",
+    "terms": [
+      "CSS grid-template-areas",
+      "Izgara şablonu geçersiz",
+      "Invalid grid template",
+      "grid-template-areas"
+    ],
+    "title_tr": "CSS · Izgara şablonu geçersiz",
+    "title_en": "CSS · Invalid grid template",
+    "check_tr": "Satırların aynı uzunlukta ve adlandırılmış alanların dikdörtgen olduğunu denetle.",
+    "check_en": "Check for equal track counts and rectangular named regions.",
+    "commands": [
+      "DevTools → Computed → grid-template-areas"
+    ],
+    "verify_tr": "Her ad tanımlanan tek dikdörtgene yerleşsin.",
+    "verify_en": "Each name resolves to one rectangular region.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-template-areas"
+  },
+  {
+    "id": "layout-row-gap",
+    "terms": [
+      "CSS row-gap",
+      "Satır aralığı beklenenden büyük",
+      "Excessive row spacing",
+      "row-gap"
+    ],
+    "title_tr": "CSS · Satır aralığı beklenenden büyük",
+    "title_en": "CSS · Excessive row spacing",
+    "check_tr": "Satır boşluğu üzerine eklenen dış kenarları ve alan dağıtımını ölç.",
+    "check_en": "Measure margins and distributed space added to the row gap.",
+    "commands": [
+      "DevTools → Computed → row-gap"
+    ],
+    "verify_tr": "İki satır arasındaki gerçek mesafe tasarım ölçüsünde olsun.",
+    "verify_en": "Measured row separation matches the design spacing.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/gap"
+  },
+  {
+    "id": "layout-aspect-ratio",
+    "terms": [
+      "CSS aspect-ratio",
+      "Kare kutu dikdörtgen",
+      "Square tile distorted",
+      "aspect-ratio"
+    ],
+    "title_tr": "CSS · Kare kutu dikdörtgen",
+    "title_en": "CSS · Square tile distorted",
+    "check_tr": "İki eksene de kesin ölçü verilerek tercih edilen oranın etkisiz kalıp kalmadığına bak.",
+    "check_en": "Check whether two definite dimensions override the preferred ratio.",
+    "commands": [
+      "DevTools → Computed → aspect-ratio"
+    ],
+    "verify_tr": "Esnek genişlikte kutunun eni boyuna eşit kalsın.",
+    "verify_en": "The tile keeps equal sides across fluid widths.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/aspect-ratio"
+  },
+  {
+    "id": "layout-flex-order",
+    "terms": [
+      "CSS flex order",
+      "Araç çubuğu sırası bozuk",
+      "Toolbar order unexpected"
+    ],
+    "title_tr": "CSS · Araç çubuğu sırası bozuk",
+    "title_en": "CSS · Toolbar order unexpected",
+    "check_tr": "Kardeş öğelerin order değerlerini belge sırasından ayır.",
+    "check_en": "Distinguish sibling order values from document order.",
+    "commands": [
+      "DevTools → Computed → flex order"
+    ],
+    "verify_tr": "Eşit öncelikteki öğeler kaynak sırasını korusun.",
+    "verify_en": "Equal-priority controls retain source order.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/order"
+  },
+  {
+    "id": "type-line-height",
+    "terms": [
+      "CSS line-height",
+      "Metin satırları çakışıyor",
+      "Text lines overlap",
+      "line-height"
+    ],
+    "title_tr": "CSS · Metin satırları çakışıyor",
+    "title_en": "CSS · Text lines overlap",
+    "check_tr": "Alt öğenin yazı boyutunu devralınan sabit satır yüksekliğiyle kıyasla.",
+    "check_en": "Compare child font size to inherited fixed line height.",
+    "commands": [
+      "DevTools → Computed → line-height"
+    ],
+    "verify_tr": "Büyük harfler ve aksanlar komşu satıra taşmasın.",
+    "verify_en": "Tall glyphs and accents clear adjacent lines.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/line-height"
+  },
+  {
+    "id": "type-white-space",
+    "terms": [
+      "CSS white-space",
+      "Satır sonları kayboluyor",
+      "Line breaks disappear",
+      "white-space"
+    ],
+    "title_tr": "CSS · Satır sonları kayboluyor",
+    "title_en": "CSS · Line breaks disappear",
+    "check_tr": "Kaynak satır sonlarıyla boşluk daraltma davranışını karşılaştır.",
+    "check_en": "Compare source newlines with whitespace collapsing behavior.",
+    "commands": [
+      "DevTools → Computed → white-space"
+    ],
+    "verify_tr": "Adresin elle ayrılmış satırları korunsun.",
+    "verify_en": "Manual address breaks remain visible.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/white-space"
+  },
+  {
+    "id": "type-text-overflow",
+    "terms": [
+      "CSS text-overflow",
+      "Üç nokta çıkmıyor",
+      "Ellipsis missing",
+      "text-overflow"
+    ],
+    "title_tr": "CSS · Üç nokta çıkmıyor",
+    "title_en": "CSS · Ellipsis missing",
+    "check_tr": "Satırın gerçekten taştığını ve yatay kesme koşulunu kontrol et.",
+    "check_en": "Check actual line overflow and horizontal clipping.",
+    "commands": [
+      "DevTools → Computed → text-overflow"
+    ],
+    "verify_tr": "Sadece sığmayan tek satır üç noktayla bitsin.",
+    "verify_en": "Only overflowing single lines end in an ellipsis.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-overflow"
+  },
+  {
+    "id": "type-overflow-wrap",
+    "terms": [
+      "CSS overflow-wrap",
+      "Uzun bağlantı taşıyor",
+      "Long URL overflows",
+      "overflow-wrap"
+    ],
+    "title_tr": "CSS · Uzun bağlantı taşıyor",
+    "title_en": "CSS · Long URL overflows",
+    "check_tr": "Bölünemez dizinin nerede kırılabildiğini ve kutu sınırlarını incele.",
+    "check_en": "Inspect available break opportunities within the URL and box bounds.",
+    "commands": [
+      "DevTools → Computed → overflow-wrap"
+    ],
+    "verify_tr": "Bağlantı karakter kaybı olmadan satırlara ayrılsın.",
+    "verify_en": "The URL wraps without losing characters.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overflow-wrap"
+  },
+  {
+    "id": "type-hyphens-auto",
+    "terms": [
+      "CSS hyphens auto",
+      "Otomatik heceleme çalışmıyor",
+      "Automatic hyphenation fails"
+    ],
+    "title_tr": "CSS · Otomatik heceleme çalışmıyor",
+    "title_en": "CSS · Automatic hyphenation fails",
+    "check_tr": "Belgenin lang değerini tarayıcının heceleme desteğiyle eşleştir.",
+    "check_en": "Match content language to browser hyphenation support.",
+    "commands": [
+      "DevTools → Computed → hyphens auto"
+    ],
+    "verify_tr": "Desteklenen dilde uygun hece sınırları kullanılsın.",
+    "verify_en": "A supported language breaks words at suitable syllable boundaries.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/hyphens"
+  },
+  {
+    "id": "type-text-transform",
+    "terms": [
+      "CSS text-transform",
+      "Türkçe i yanlış büyüyor",
+      "Turkish uppercase incorrect",
+      "text-transform"
+    ],
+    "title_tr": "CSS · Türkçe i yanlış büyüyor",
+    "title_en": "CSS · Turkish uppercase incorrect",
+    "check_tr": "Metnin etkin dilini ve büyük harf dönüşümünü beraber incele.",
+    "check_en": "Check the effective text language and capitalization rule.",
+    "commands": [
+      "DevTools → Computed → text-transform"
+    ],
+    "verify_tr": "Türkçe küçük i büyük İ olarak görünsün.",
+    "verify_en": "Turkish lowercase i displays as dotted uppercase İ.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-transform"
+  },
+  {
+    "id": "type-font-weight",
+    "terms": [
+      "CSS font-weight",
+      "Kalın yazı aynı görünüyor",
+      "Bold weight unchanged",
+      "font-weight"
+    ],
+    "title_tr": "CSS · Kalın yazı aynı görünüyor",
+    "title_en": "CSS · Bold weight unchanged",
+    "check_tr": "İstenen ağırlığı yüklü font yüzleri ve değişken aralıkla karşılaştır.",
+    "check_en": "Compare the requested weight against loaded faces and variable ranges.",
+    "commands": [
+      "DevTools → Computed → font-weight"
+    ],
+    "verify_tr": "Normal ve kalın metin farklı hedef ağırlıkları kullansın.",
+    "verify_en": "Regular and bold text use their distinct intended weights.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-weight"
+  },
+  {
+    "id": "type-tabular-nums",
+    "terms": [
+      "CSS tabular-nums",
+      "Sayaç rakamları kayıyor",
+      "Counter digits shift",
+      "tabular-nums"
+    ],
+    "title_tr": "CSS · Sayaç rakamları kayıyor",
+    "title_en": "CSS · Counter digits shift",
+    "check_tr": "Seçili yazı tipinin sabit genişlikli sayı biçimi desteğini incele.",
+    "check_en": "Inspect support for tabular figures in the selected font.",
+    "commands": [
+      "DevTools → Computed → tabular-nums"
+    ],
+    "verify_tr": "Aynı basamak sayılı değerler değişirken sütun sabit kalsın.",
+    "verify_en": "The column stays fixed when equal-length numbers change.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-variant-numeric"
+  },
+  {
+    "id": "type-writing-mode",
+    "terms": [
+      "CSS writing-mode",
+      "Dikey yazı yönü yanlış",
+      "Vertical text direction wrong",
+      "writing-mode"
+    ],
+    "title_tr": "CSS · Dikey yazı yönü yanlış",
+    "title_en": "CSS · Vertical text direction wrong",
+    "check_tr": "Satır akışı ile blokların ilerleme yönünü karşılaştır.",
+    "check_en": "Compare inline flow with block progression.",
+    "commands": [
+      "DevTools → Computed → writing-mode"
+    ],
+    "verify_tr": "Dikey sütunlar hedeflenen taraftan başlayarak sıralansın.",
+    "verify_en": "Vertical columns start from the intended side.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/writing-mode"
+  },
+  {
+    "id": "type-text-decoration",
+    "terms": [
+      "CSS text-decoration",
+      "Alt çizgi kalkmıyor",
+      "Underline persists",
+      "text-decoration"
+    ],
+    "title_tr": "CSS · Alt çizgi kalkmıyor",
+    "title_en": "CSS · Underline persists",
+    "check_tr": "Bağlantının üst öğesinden yayılan çizgiyi ve çocuk stilini ayır.",
+    "check_en": "Trace decorations propagated by ancestors separately from child styles.",
+    "commands": [
+      "DevTools → Computed → text-decoration"
+    ],
+    "verify_tr": "Çizgi yalnızca hedeflenen metin aralığında görünsün.",
+    "verify_en": "Only the intended text range stays underlined.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-decoration"
+  },
+  {
+    "id": "effect-animation-name",
+    "terms": [
+      "CSS animation-name",
+      "Animasyon hiç başlamıyor",
+      "Animation never starts",
+      "animation-name"
+    ],
+    "title_tr": "CSS · Animasyon hiç başlamıyor",
+    "title_en": "CSS · Animation never starts",
+    "check_tr": "Hesaplanan animasyon adını tanımlı keyframes adıyla karşılaştır.",
+    "check_en": "Match the resolved animation name against defined keyframes.",
+    "commands": [
+      "DevTools → Styles → animation-name"
+    ],
+    "verify_tr": "Doğru anahtar kare dizisi seçilsin.",
+    "verify_en": "The intended keyframe sequence is selected.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/animation-name"
+  },
+  {
+    "id": "effect-animation-fill-mode",
+    "terms": [
+      "CSS animation-fill-mode",
+      "Animasyon başa sıçrıyor",
+      "Animation snaps back",
+      "animation-fill-mode"
+    ],
+    "title_tr": "CSS · Animasyon başa sıçrıyor",
+    "title_en": "CSS · Animation snaps back",
+    "check_tr": "Son karenin özellikleriyle animasyon sonrası dolgu davranışını karşılaştır.",
+    "check_en": "Compare final properties with the post-animation fill behavior.",
+    "commands": [
+      "DevTools → Styles → animation-fill-mode"
+    ],
+    "verify_tr": "Bitiş pozu beklenen süre boyunca görüntülensin.",
+    "verify_en": "The ending pose persists for its intended interval.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/animation-fill-mode"
+  },
+  {
+    "id": "effect-animation-play-state",
+    "terms": [
+      "CSS animation-play-state",
+      "Animasyon donuk kalıyor",
+      "Animation stays paused",
+      "animation-play-state"
+    ],
+    "title_tr": "CSS · Animasyon donuk kalıyor",
+    "title_en": "CSS · Animation stays paused",
+    "check_tr": "Etkileşim durumu değişince hangi kuralın paused verdiğini bul.",
+    "check_en": "Trace the rule retaining paused after interaction changes.",
+    "commands": [
+      "DevTools → Styles → animation-play-state"
+    ],
+    "verify_tr": "Duraklatma kalkınca hareket aynı noktadan sürsün.",
+    "verify_en": "Playback resumes from the paused position.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/animation-play-state"
+  },
+  {
+    "id": "effect-animation-iteration-count",
+    "terms": [
+      "CSS animation-iteration-count",
+      "Efekt sonsuz yineleniyor",
+      "Effect repeats forever",
+      "animation-iteration-count"
+    ],
+    "title_tr": "CSS · Efekt sonsuz yineleniyor",
+    "title_en": "CSS · Effect repeats forever",
+    "check_tr": "Ad listesindeki her animasyonu yineleme sayısıyla eşleştir.",
+    "check_en": "Map each named animation to its iteration count.",
+    "commands": [
+      "DevTools → Styles → animation-iteration-count"
+    ],
+    "verify_tr": "Tanıtım efekti kararlaştırılan döngüde bitsin.",
+    "verify_en": "The introductory effect ends after its prescribed cycles.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/animation-iteration-count"
+  },
+  {
+    "id": "effect-transition-property",
+    "terms": [
+      "CSS transition-property",
+      "Renk aniden değişiyor",
+      "Color changes abruptly",
+      "transition-property"
+    ],
+    "title_tr": "CSS · Renk aniden değişiyor",
+    "title_en": "CSS · Color changes abruptly",
+    "check_tr": "Geçiş listesinin gerçekten değişen renk özelliğini kapsadığını kontrol et.",
+    "check_en": "Check whether the transition list covers the changed color property.",
+    "commands": [
+      "DevTools → Styles → transition-property"
+    ],
+    "verify_tr": "Renk iki durum arasında kesintisiz geçsin.",
+    "verify_en": "Color blends continuously between the two states.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transition-property"
+  },
+  {
+    "id": "effect-transform-origin",
+    "terms": [
+      "CSS transform-origin",
+      "Dönüş merkezi yanlış",
+      "Rotation pivot misplaced",
+      "transform-origin"
+    ],
+    "title_tr": "CSS · Dönüş merkezi yanlış",
+    "title_en": "CSS · Rotation pivot misplaced",
+    "check_tr": "Referans kutusu içindeki yüzde merkezini hedef menteşeyle kıyasla.",
+    "check_en": "Compare the percentage origin in the reference box with the hinge.",
+    "commands": [
+      "DevTools → Styles → transform-origin"
+    ],
+    "verify_tr": "Dönen simgenin sabitlenmesi gereken köşesi yerinde kalsın.",
+    "verify_en": "The intended corner stays fixed as the icon rotates.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transform-origin"
+  },
+  {
+    "id": "effect-backface-visibility",
+    "terms": [
+      "CSS backface-visibility",
+      "Kartın arkası ters okunuyor",
+      "Mirrored card text",
+      "backface-visibility"
+    ],
+    "title_tr": "CSS · Kartın arkası ters okunuyor",
+    "title_en": "CSS · Mirrored card text",
+    "check_tr": "Ters dönen yüzün arka tarafının görünür olup olmadığını incele.",
+    "check_en": "Inspect visibility of the rear facing side during the flip.",
+    "commands": [
+      "DevTools → Styles → backface-visibility"
+    ],
+    "verify_tr": "Her açıda yalnızca okuyucuya dönük metin görünsün.",
+    "verify_en": "Only viewer-facing text is readable through the flip.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/backface-visibility"
+  },
+  {
+    "id": "effect-clip-path",
+    "terms": [
+      "CSS clip-path",
+      "Görsel köşeleri kesiliyor",
+      "Image corners clipped",
+      "clip-path"
+    ],
+    "title_tr": "CSS · Görsel köşeleri kesiliyor",
+    "title_en": "CSS · Image corners clipped",
+    "check_tr": "Kırpma şeklinin koordinatlarını referans kutusuna göre yorumla.",
+    "check_en": "Resolve the clipping shape against its reference box.",
+    "commands": [
+      "DevTools → Styles → clip-path"
+    ],
+    "verify_tr": "Şekil içinde kalan logo ayrıntıları tam görünsün.",
+    "verify_en": "Logo details inside the intended outline remain intact.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/clip-path"
+  },
+  {
+    "id": "effect-backdrop-filter",
+    "terms": [
+      "CSS backdrop-filter",
+      "Cam efekti görünmüyor",
+      "Backdrop blur invisible",
+      "backdrop-filter"
+    ],
+    "title_tr": "CSS · Cam efekti görünmüyor",
+    "title_en": "CSS · Backdrop blur invisible",
+    "check_tr": "Filtrenin arkasındaki görüntünün opak katmanla örtülüp örtülmediğini incele.",
+    "check_en": "Check whether an opaque surface hides the filtered background.",
+    "commands": [
+      "DevTools → Styles → backdrop-filter"
+    ],
+    "verify_tr": "Panelin altındaki sahne bulanık, yazısı net görünsün.",
+    "verify_en": "The scene behind the panel blurs while foreground text stays sharp.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/backdrop-filter"
+  },
+  {
+    "id": "effect-mix-blend-mode",
+    "terms": [
+      "CSS mix-blend-mode",
+      "Logo rengi değişiyor",
+      "Logo color shifts",
+      "mix-blend-mode"
+    ],
+    "title_tr": "CSS · Logo rengi değişiyor",
+    "title_en": "CSS · Logo color shifts",
+    "check_tr": "Karışım işleminin hangi zeminle aynı bağlamda çalıştığını incele.",
+    "check_en": "Identify the backdrop used by the blending operation.",
+    "commands": [
+      "DevTools → Styles → mix-blend-mode"
+    ],
+    "verify_tr": "Logo yalnızca amaçlanan zeminle karışsın.",
+    "verify_en": "The logo blends only against the intended surface.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/mix-blend-mode"
+  },
+  {
+    "id": "scroll-scroll-snap-type",
+    "terms": [
+      "CSS scroll-snap-type",
+      "Galeri hizaya oturmuyor",
+      "Gallery fails to snap",
+      "scroll-snap-type"
+    ],
+    "title_tr": "CSS · Galeri hizaya oturmuyor",
+    "title_en": "CSS · Gallery fails to snap",
+    "check_tr": "Kaydırma eksenini ve hangi kutunun gerçekten kaydığını belirle.",
+    "check_en": "Identify the actual scroller and its snapping axis.",
+    "commands": [
+      "DevTools → Computed → scroll-snap-type"
+    ],
+    "verify_tr": "Bırakıldığında galeri geçerli hizaya yerleşsin.",
+    "verify_en": "The gallery settles on a valid stop after release.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scroll-snap-type"
+  },
+  {
+    "id": "scroll-scroll-padding-top",
+    "terms": [
+      "CSS scroll-padding-top",
+      "Başlık bağlantısı gizleniyor",
+      "Anchor behind header",
+      "scroll-padding-top"
+    ],
+    "title_tr": "CSS · Başlık bağlantısı gizleniyor",
+    "title_en": "CSS · Anchor behind header",
+    "check_tr": "Kaydırma kabının üst payını sabit başlık yüksekliğiyle kıyasla.",
+    "check_en": "Compare top scroll padding to the fixed header height.",
+    "commands": [
+      "DevTools → Computed → scroll-padding-top"
+    ],
+    "verify_tr": "Bağlantı ile gidilen bölüm başlığı tamamen görünsün.",
+    "verify_en": "Anchor navigation reveals the full section heading.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scroll-padding-top"
+  },
+  {
+    "id": "scroll-overscroll-behavior",
+    "terms": [
+      "CSS overscroll-behavior",
+      "Pencere arkası kayıyor",
+      "Background scroll chains",
+      "overscroll-behavior"
+    ],
+    "title_tr": "CSS · Pencere arkası kayıyor",
+    "title_en": "CSS · Background scroll chains",
+    "check_tr": "İç liste sona ulaşınca kaydırmanın hangi üst öğeye geçtiğini izle.",
+    "check_en": "Trace scroll chaining when the inner list reaches its boundary.",
+    "commands": [
+      "DevTools → Computed → overscroll-behavior"
+    ],
+    "verify_tr": "Liste sonunda sayfanın konumu korunsun.",
+    "verify_en": "The surrounding page stays put at list boundaries.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overscroll-behavior"
+  },
+  {
+    "id": "scroll-scrollbar-gutter",
+    "terms": [
+      "CSS scrollbar-gutter",
+      "Kaydırma çubuğu düzeni itiyor",
+      "Scrollbar shifts layout",
+      "scrollbar-gutter"
+    ],
+    "title_tr": "CSS · Kaydırma çubuğu düzeni itiyor",
+    "title_en": "CSS · Scrollbar shifts layout",
+    "check_tr": "Klasik kaydırma çubuğu öncesi ve sonrası iç genişliği kıyasla.",
+    "check_en": "Compare inner widths before and after a classic scrollbar appears.",
+    "commands": [
+      "DevTools → Computed → scrollbar-gutter"
+    ],
+    "verify_tr": "İçerik uzadığında sütunların yatay konumu değişmesin.",
+    "verify_en": "Columns stay horizontally aligned as content grows.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scrollbar-gutter"
+  },
+  {
+    "id": "scroll-touch-action",
+    "terms": [
+      "CSS touch-action",
+      "Dokunarak sürükleme kesiliyor",
+      "Touch drag cancelled",
+      "touch-action"
+    ],
+    "title_tr": "CSS · Dokunarak sürükleme kesiliyor",
+    "title_en": "CSS · Touch drag cancelled",
+    "check_tr": "Dokunulan öğeden kaydırma atasına kadar izin verilen hareketleri incele.",
+    "check_en": "Inspect allowed gestures up to the scrolling ancestor.",
+    "commands": [
+      "DevTools → Computed → touch-action"
+    ],
+    "verify_tr": "Yatay sürükleme çalışırken dikey sayfa hareketi korunsun.",
+    "verify_en": "Horizontal dragging works while vertical page scrolling remains available.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/touch-action"
+  },
+  {
+    "id": "scroll-pointer-events",
+    "terms": [
+      "CSS pointer-events",
+      "Bağlantı tıklanamıyor",
+      "Link ignores clicks",
+      "pointer-events"
+    ],
+    "title_tr": "CSS · Bağlantı tıklanamıyor",
+    "title_en": "CSS · Link ignores clicks",
+    "check_tr": "Bağlantının üstündeki saydam katmanın işaretçi hedefi olup olmadığını kontrol et.",
+    "check_en": "Check whether a transparent overlay becomes the pointer target.",
+    "commands": [
+      "DevTools → Computed → pointer-events"
+    ],
+    "verify_tr": "Görünen bağlantı tıklamayı alsın, dekoratif katman almasın.",
+    "verify_en": "Clicks reach the visible link through the decoration.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/pointer-events"
+  },
+  {
+    "id": "scroll-resize-both",
+    "terms": [
+      "CSS resize both",
+      "Metin alanı büyütülemiyor",
+      "Textarea resize unavailable"
+    ],
+    "title_tr": "CSS · Metin alanı büyütülemiyor",
+    "title_en": "CSS · Textarea resize unavailable",
+    "check_tr": "Boyutlandırma yönünü ve taşma kuralını karşılaştır.",
+    "check_en": "Compare allowed resizing directions and overflow mode.",
+    "commands": [
+      "DevTools → Computed → resize both"
+    ],
+    "verify_tr": "Destekleyen tarayıcıda tutamaç izinli ekseni değiştirsin.",
+    "verify_en": "The handle changes the permitted axis in supporting browsers.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/resize"
+  },
+  {
+    "id": "scroll-break-inside",
+    "terms": [
+      "CSS break-inside",
+      "Yazdırmada kart bölünüyor",
+      "Print card split",
+      "break-inside"
+    ],
+    "title_tr": "CSS · Yazdırmada kart bölünüyor",
+    "title_en": "CSS · Print card split",
+    "check_tr": "Kart yüksekliğinin tek sayfaya sığmasını ve iç kırılma kuralını kontrol et.",
+    "check_en": "Compare the card height to printable space and its break rule.",
+    "commands": [
+      "DevTools → Computed → break-inside"
+    ],
+    "verify_tr": "Sığabilen kart tek sayfada kalsın.",
+    "verify_en": "A card that fits stays on one printed page.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/break-inside"
+  },
+  {
+    "id": "scroll-orphans-lines",
+    "terms": [
+      "CSS orphans lines",
+      "Sayfa altında tek satır",
+      "Single line at page bottom"
+    ],
+    "title_tr": "CSS · Sayfa altında tek satır",
+    "title_en": "CSS · Single line at page bottom",
+    "check_tr": "Bölünen paragrafın ilk parçasındaki satırları say.",
+    "check_en": "Count lines left in the first paragraph fragment.",
+    "commands": [
+      "DevTools → Computed → orphans lines"
+    ],
+    "verify_tr": "Desteklenen baskıda alt bölüm hedef minimum satırı içersin.",
+    "verify_en": "Supported print output keeps the minimum lines in the first fragment.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/orphans"
+  },
+  {
+    "id": "scroll-print-color-adjust",
+    "terms": [
+      "CSS print-color-adjust",
+      "Baskı renkleri soluk",
+      "Printed colors faded",
+      "print-color-adjust"
+    ],
+    "title_tr": "CSS · Baskı renkleri soluk",
+    "title_en": "CSS · Printed colors faded",
+    "check_tr": "Tarayıcı renk ekonomisiyle yazdırma tercihlerini karşılaştır.",
+    "check_en": "Compare browser color adjustment and user print settings.",
+    "commands": [
+      "DevTools → Computed → print-color-adjust"
+    ],
+    "verify_tr": "Renkler bastırıldığında bile önemli işaretler seçilsin.",
+    "verify_en": "Important markings remain distinct even when colors are suppressed.",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/print-color-adjust"
+  },
+  {
+    "id": "wcag-page-language",
+    "terms": [
+      "WCAG page language",
+      "Yanlış telaffuz dili",
+      "Page pronounced incorrectly"
+    ],
+    "title_tr": "WCAG · Yanlış telaffuz dili",
+    "title_en": "WCAG · Page pronounced incorrectly",
+    "check_tr": "Kök lang etiketini baskın metin diliyle eşleştir.",
+    "check_en": "Compare root lang with the predominant language.",
+    "commands": [
+      "Accessibility review → page language"
+    ],
+    "verify_tr": "Ekran okuyucu ana dilde başlasın.",
+    "verify_en": "Speech starts in the primary page language.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-page.html"
+  },
+  {
+    "id": "wcag-skip-link",
+    "terms": [
+      "WCAG skip link",
+      "Menüyü atlayamıyorum",
+      "Cannot skip navigation"
+    ],
+    "title_tr": "WCAG · Menüyü atlayamıyorum",
+    "title_en": "WCAG · Cannot skip navigation",
+    "check_tr": "İlk geçiş bağlantısının hedefini ana içerikle eşleştir.",
+    "check_en": "Check where the initial bypass link lands.",
+    "commands": [
+      "Accessibility review → skip link"
+    ],
+    "verify_tr": "Tekrarlanan menüyü geçerek ana bölüme erişilsin.",
+    "verify_en": "Users can bypass repeated links to reach main content.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/bypass-blocks.html"
+  },
+  {
+    "id": "wcag-link-purpose",
+    "terms": [
+      "WCAG link purpose",
+      "Belirsiz bağlantılar",
+      "Ambiguous read more links"
+    ],
+    "title_tr": "WCAG · Belirsiz bağlantılar",
+    "title_en": "WCAG · Ambiguous read more links",
+    "check_tr": "Aynı metinli bağlantıların programatik bağlamını karşılaştır.",
+    "check_en": "Compare programmatic context for identically worded links.",
+    "commands": [
+      "Accessibility review → link purpose"
+    ],
+    "verify_tr": "Bağlantı amacı metinden veya ilgili bağlamdan anlaşılsın.",
+    "verify_en": "Text or its associated context identifies each destination.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html"
+  },
+  {
+    "id": "wcag-error-identification",
+    "terms": [
+      "WCAG error identification",
+      "Hatalı alan belirsiz",
+      "Invalid field unclear"
+    ],
+    "title_tr": "WCAG · Hatalı alan belirsiz",
+    "title_en": "WCAG · Invalid field unclear",
+    "check_tr": "Otomatik hatanın hangi alanı ve kusuru metinle belirttiğini incele.",
+    "check_en": "Check whether text names the invalid field and explains the error.",
+    "commands": [
+      "Accessibility review → error identification"
+    ],
+    "verify_tr": "Hatalı değer yalnız renge gerek kalmadan bulunabilsin.",
+    "verify_en": "The faulty input can be located without color alone.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-identification.html"
+  },
+  {
+    "id": "wcag-keyboard-access",
+    "terms": [
+      "WCAG keyboard access",
+      "Fare zorunlu",
+      "Mouse required"
+    ],
+    "title_tr": "WCAG · Fare zorunlu",
+    "title_en": "WCAG · Mouse required",
+    "check_tr": "Her eylemin klavye eşdeğerini ve zaman bağımlılığını incele.",
+    "check_en": "Inspect keyboard equivalents and timing dependencies for each action.",
+    "commands": [
+      "Accessibility review → keyboard access"
+    ],
+    "verify_tr": "Uygulanabilir görevler işaretçi kullanmadan tamamlansın.",
+    "verify_en": "Applicable tasks complete without a pointer.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html"
+  },
+  {
+    "id": "wcag-text-zoom",
+    "terms": [
+      "WCAG text zoom",
+      "Büyütülen metin kesiliyor",
+      "Text clipped at zoom"
+    ],
+    "title_tr": "WCAG · Büyütülen metin kesiliyor",
+    "title_en": "WCAG · Text clipped at zoom",
+    "check_tr": "Yüzde 200 metin boyutunda sabit yükseklikli kutuları incele.",
+    "check_en": "Inspect fixed-height boxes at 200 percent text size.",
+    "commands": [
+      "Accessibility review → text zoom"
+    ],
+    "verify_tr": "Kapsamdaki metin büyürken içerik ve işlev korunmuş olsun.",
+    "verify_en": "Applicable text enlarges without losing content or function.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html"
+  },
+  {
+    "id": "wcag-color-only",
+    "terms": [
+      "WCAG color only",
+      "Yalnız renkle uyarı",
+      "Color only warning"
+    ],
+    "title_tr": "WCAG · Yalnız renkle uyarı",
+    "title_en": "WCAG · Color only warning",
+    "check_tr": "Renk farkı olmadan başarı ve hata işaretlerini karşılaştır.",
+    "check_en": "Compare success and failure cues without their hues.",
+    "commands": [
+      "Accessibility review → color only"
+    ],
+    "verify_tr": "Her durum metin veya ek görsel ipucuyla ayırt edilsin.",
+    "verify_en": "Text or another visible cue distinguishes each state.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/use-of-color.html"
+  },
+  {
+    "id": "wcag-time-limit",
+    "terms": [
+      "WCAG time limit",
+      "Oturum süresi yetersiz",
+      "Task timeout too short"
+    ],
+    "title_tr": "WCAG · Oturum süresi yetersiz",
+    "title_en": "WCAG · Task timeout too short",
+    "check_tr": "Zaman sınırını uzatma seçeneklerini ve uygulanabilir istisnaları incele.",
+    "check_en": "Review timing controls and applicable exceptions.",
+    "commands": [
+      "Accessibility review → time limit"
+    ],
+    "verify_tr": "Kapsamdaki görev için kullanıcıya gerekli süre ayarı sunulsun.",
+    "verify_en": "The applicable task offers an appropriate timing adjustment.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html"
+  },
+  {
+    "id": "wcag-video-captions",
+    "terms": [
+      "WCAG video captions",
+      "Konuşma altyazısız",
+      "Recorded dialogue lacks captions"
+    ],
+    "title_tr": "WCAG · Konuşma altyazısız",
+    "title_en": "WCAG · Recorded dialogue lacks captions",
+    "check_tr": "Kaydın konuşma ve anlamlı ses olaylarını altyazı metniyle karşılaştır.",
+    "check_en": "Compare speech and meaningful audio cues with recorded captions.",
+    "commands": [
+      "Accessibility review → video captions"
+    ],
+    "verify_tr": "İlgili ses bilgisi zamanında metin olarak da aktarılsın.",
+    "verify_en": "Captions convey relevant sound information at the corresponding time.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded.html"
+  },
+  {
+    "id": "wcag-drag-alternative",
+    "terms": [
+      "WCAG drag alternative",
+      "Sürükleme zorunlu",
+      "Drag required"
+    ],
+    "title_tr": "WCAG · Sürükleme zorunlu",
+    "title_en": "WCAG · Drag required",
+    "check_tr": "Sıralama işleminin sürüklemesiz tek işaretçi seçeneğini ara.",
+    "check_en": "Look for a non-dragging single-pointer alternative to reordering.",
+    "commands": [
+      "Accessibility review → drag alternative"
+    ],
+    "verify_tr": "İstisna dışındaki öğeler tıklama veya dokunmayla taşınabilsin.",
+    "verify_en": "Non-exempt items can move using clicks or taps.",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/dragging-movements.html"
+  },
+  {
+    "id": "aria-accordion-expanded",
+    "terms": [
+      "ARIA accordion expanded",
+      "Akordeon durumu hatalı",
+      "Wrong accordion state"
+    ],
+    "title_tr": "ARIA · Akordeon durumu hatalı",
+    "title_en": "ARIA · Wrong accordion state",
+    "check_tr": "Başlık düğmesindeki aria-expanded değerini panel görünürlüğüyle eşleştir.",
+    "check_en": "Match the heading button's expanded state with panel visibility.",
+    "commands": [
+      "DevTools → Accessibility → accordion expanded"
+    ],
+    "verify_tr": "Açık bölüm genişletilmiş olarak duyurulsun.",
+    "verify_en": "The visible section is announced as expanded.",
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/accordion/"
+  },
+  {
+    "id": "aria-tablist",
+    "terms": [
+      "ARIA tablist",
+      "Sekme paneli karışıyor",
+      "Tab opens wrong panel"
+    ],
+    "title_tr": "ARIA · Sekme paneli karışıyor",
+    "title_en": "ARIA · Tab opens wrong panel",
+    "check_tr": "Etkin sekmenin controls bağlantısını panel kimliğiyle karşılaştır.",
+    "check_en": "Compare the active tab's controls target to the panel ID.",
+    "commands": [
+      "DevTools → Accessibility → tablist"
+    ],
+    "verify_tr": "Seçili sekme ilişkili paneli tanımlasın.",
+    "verify_en": "The selected tab identifies the corresponding panel.",
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/tabs/"
+  },
+  {
+    "id": "aria-mixed-checkbox",
+    "terms": [
+      "ARIA mixed checkbox",
+      "Kısmi seçim okunmuyor",
+      "Partial selection missing"
+    ],
+    "title_tr": "ARIA · Kısmi seçim okunmuyor",
+    "title_en": "ARIA · Partial selection missing",
+    "check_tr": "Üst kutunun mixed durumunu alt seçimlerle kıyasla.",
+    "check_en": "Compare the parent's mixed state with selected children.",
+    "commands": [
+      "DevTools → Accessibility → mixed checkbox"
+    ],
+    "verify_tr": "Kısmen seçili grup tam seçimden ayırt edilsin.",
+    "verify_en": "A partial group is distinct from a fully selected group.",
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/"
+  },
+  {
+    "id": "aria-combobox-active",
+    "terms": [
+      "ARIA combobox active",
+      "Öneri odağı kayıp",
+      "Suggestion focus missing"
+    ],
+    "title_tr": "ARIA · Öneri odağı kayıp",
+    "title_en": "ARIA · Suggestion focus missing",
+    "check_tr": "Aktif alt öğe kimliğinin görünen öneriyi gösterdiğini incele.",
+    "check_en": "Check whether the active descendant identifies the highlighted suggestion.",
+    "commands": [
+      "DevTools → Accessibility → combobox active"
+    ],
+    "verify_tr": "Ok tuşuyla vurgulanan öneri doğru duyurulsun.",
+    "verify_en": "The highlighted suggestion is announced during arrow navigation.",
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/combobox/"
+  },
+  {
+    "id": "aria-slider-value",
+    "terms": [
+      "ARIA slider value",
+      "Kaydırıcı değeri anlamsız",
+      "Slider value unclear"
+    ],
+    "title_tr": "ARIA · Kaydırıcı değeri anlamsız",
+    "title_en": "ARIA · Slider value unclear",
+    "check_tr": "Sayısal değeri kullanıcıya sunulan birim ve değer metniyle kıyasla.",
+    "check_en": "Compare numeric value with unit and accessible value text.",
+    "commands": [
+      "DevTools → Accessibility → slider value"
+    ],
+    "verify_tr": "Seçili sıcaklık doğru birimle bildirilsin.",
+    "verify_en": "The selected temperature is announced with its unit.",
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/slider/"
+  },
+  {
+    "id": "aria-switch-checked",
+    "terms": [
+      "ARIA switch checked",
+      "Anahtar durumu ters",
+      "Switch state reversed"
+    ],
+    "title_tr": "ARIA · Anahtar durumu ters",
+    "title_en": "ARIA · Switch state reversed",
+    "check_tr": "Açık görünümle programatik checked durumunu karşılaştır.",
+    "check_en": "Compare the visual on state with the exposed checked state.",
+    "commands": [
+      "DevTools → Accessibility → switch checked"
+    ],
+    "verify_tr": "Açık ve kapalı durumlar sabit etiketle doğru bildirilsin.",
+    "verify_en": "Both switch states are announced accurately under a stable label.",
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/switch/"
+  },
+  {
+    "id": "aria-tooltip-description",
+    "terms": [
+      "ARIA tooltip description",
+      "İpucu açıklanmıyor",
+      "Tooltip not announced"
+    ],
+    "title_tr": "ARIA · İpucu açıklanmıyor",
+    "title_en": "ARIA · Tooltip not announced",
+    "check_tr": "Tetikleyicinin describedby hedefinin ipucu kimliği olduğunu doğrula.",
+    "check_en": "Inspect the trigger's describedby relationship to the tooltip.",
+    "commands": [
+      "DevTools → Accessibility → tooltip description"
+    ],
+    "verify_tr": "Klavye odağında açıklama tetikleyiciyle birlikte erişilsin.",
+    "verify_en": "The description is available when the trigger receives keyboard focus.",
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/tooltip/"
+  },
+  {
+    "id": "aria-breadcrumb-current",
+    "terms": [
+      "ARIA breadcrumb current",
+      "Geçerli sayfa belirsiz",
+      "Current breadcrumb unclear"
+    ],
+    "title_tr": "ARIA · Geçerli sayfa belirsiz",
+    "title_en": "ARIA · Current breadcrumb unclear",
+    "check_tr": "Konum yolunun erişilebilir adını ve mevcut sayfa işaretini incele.",
+    "check_en": "Inspect the trail label and current page indication.",
+    "commands": [
+      "DevTools → Accessibility → breadcrumb current"
+    ],
+    "verify_tr": "Konum yolundaki geçerli öğe açıkça belirlensin.",
+    "verify_en": "The trail identifies the current location clearly.",
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/breadcrumb/"
+  },
+  {
+    "id": "aria-treeitem-expanded",
+    "terms": [
+      "ARIA treeitem expanded",
+      "Ağaç dalı açılamıyor",
+      "Tree branch stuck"
+    ],
+    "title_tr": "ARIA · Ağaç dalı açılamıyor",
+    "title_en": "ARIA · Tree branch stuck",
+    "check_tr": "Dal ve yaprak rollerini, genişleme durumunu ve sağ ok davranışını ayır.",
+    "check_en": "Distinguish parent and leaf roles, expanded state and Right Arrow action.",
+    "commands": [
+      "DevTools → Accessibility → treeitem expanded"
+    ],
+    "verify_tr": "Kapalı dal açılabilsin ve yaprak sahte genişleme bildirmesin.",
+    "verify_en": "Closed branches open and leaves expose no false expansion state.",
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/treeview/"
+  },
+  {
+    "id": "aria-carousel-pause",
+    "terms": [
+      "ARIA carousel pause",
+      "Dönen galeri durmuyor",
+      "Carousel keeps rotating"
+    ],
+    "title_tr": "ARIA · Dönen galeri durmuyor",
+    "title_en": "ARIA · Carousel keeps rotating",
+    "check_tr": "Durdurma denetimini ve klavye odağı girdiğindeki dönüş durumunu kontrol et.",
+    "check_en": "Inspect rotation controls and what happens when focus enters.",
+    "commands": [
+      "DevTools → Accessibility → carousel pause"
+    ],
+    "verify_tr": "Kullanıcı yeniden başlatana kadar odakla duran slaytlar sabit kalsın.",
+    "verify_en": "Focus-stopped slides stay still until the user restarts rotation.",
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/carousel/"
+  },
+  {
+    "id": "g2-sprite2d-region-rect",
+    "terms": [
+      "Godot Sprite2D region_rect",
+      "Atlas yanlış kesiliyor",
+      "Atlas crop incorrect"
+    ],
+    "title_tr": "Godot · Atlas yanlış kesiliyor",
+    "title_en": "Godot · Atlas crop incorrect",
+    "check_tr": "Bölge koordinatlarını kaynak doku sınırlarıyla karşılaştır.",
+    "check_en": "Compare region coordinates with source texture bounds.",
+    "commands": [
+      "Scene → Inspector → Sprite2D region_rect"
+    ],
+    "verify_tr": "Yalnızca amaçlanan karo çizilsin.",
+    "verify_en": "Only the intended tile appears.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_sprite2d.html"
+  },
+  {
+    "id": "g2-animatedsprite2d-speed-scale",
+    "terms": [
+      "Godot AnimatedSprite2D speed_scale",
+      "Kare animasyonu duruyor",
+      "Sprite playback stopped"
+    ],
+    "title_tr": "Godot · Kare animasyonu duruyor",
+    "title_en": "Godot · Sprite playback stopped",
+    "check_tr": "Oynatma hızı çarpanını ve etkin SpriteFrames dizisini incele.",
+    "check_en": "Check the speed multiplier and active sprite frame sequence.",
+    "commands": [
+      "Scene → Inspector → AnimatedSprite2D speed_scale"
+    ],
+    "verify_tr": "Kareler öngörülen hızla ilerlesin.",
+    "verify_en": "Frames advance at the expected playback rate.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_animatedsprite2d.html"
+  },
+  {
+    "id": "g2-camera2d-limits",
+    "terms": [
+      "Godot Camera2D limits",
+      "Kamera haritayı aşıyor",
+      "Camera leaves map"
+    ],
+    "title_tr": "Godot · Kamera haritayı aşıyor",
+    "title_en": "Godot · Camera leaves map",
+    "check_tr": "Kamera sınırlarını ve son ofseti harita ölçüleriyle kıyasla.",
+    "check_en": "Compare camera limits and final offset against map bounds.",
+    "commands": [
+      "Scene → Inspector → Camera2D limits"
+    ],
+    "verify_tr": "Harita kenarında boş dünya görünmesin.",
+    "verify_en": "Map edges reveal no unintended void.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_camera2d.html"
+  },
+  {
+    "id": "g2-tilemaplayer-local-to-map",
+    "terms": [
+      "Godot TileMapLayer local_to_map",
+      "Yanlış hücre seçiliyor",
+      "Wrong tile selected"
+    ],
+    "title_tr": "Godot · Yanlış hücre seçiliyor",
+    "title_en": "Godot · Wrong tile selected",
+    "check_tr": "Dünya koordinatının hücre hesabından önce katmana çevrildiğini kontrol et.",
+    "check_en": "Check world-to-layer conversion before cell lookup.",
+    "commands": [
+      "Script Editor → Find in Files → local_to_map"
+    ],
+    "verify_tr": "Taşınmış katmanda işaretlenen hücre seçilsin.",
+    "verify_en": "The pointed cell is selected on a translated layer.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_tilemaplayer.html"
+  },
+  {
+    "id": "g2-y-sort-enabled",
+    "terms": [
+      "Godot y_sort_enabled",
+      "Karakter ağacın arkasında",
+      "Character behind tree",
+      "y_sort_enabled"
+    ],
+    "title_tr": "Godot · Karakter ağacın arkasında",
+    "title_en": "Godot · Character behind tree",
+    "check_tr": "Y sıralaması ile kardeşlerin Z düzeyini karşılaştır.",
+    "check_en": "Compare Y sorting with sibling Z indices.",
+    "commands": [
+      "Scene → Inspector → y_sort_enabled"
+    ],
+    "verify_tr": "Karakter gövde hizasını geçince örtüşme sırası değişsin.",
+    "verify_en": "Overlap reverses when crossing the tree base.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_canvasitem.html"
+  },
+  {
+    "id": "g2-parallax2d-repeat-size",
+    "terms": [
+      "Godot Parallax2D repeat_size",
+      "Arka plan dikişi",
+      "Parallax seam visible"
+    ],
+    "title_tr": "Godot · Arka plan dikişi",
+    "title_en": "Godot · Parallax seam visible",
+    "check_tr": "Tekrar genişliğini ölçekli görselin gerçek genişliğiyle eşleştir.",
+    "check_en": "Match repeat width with the scaled texture span.",
+    "commands": [
+      "Scene → Inspector → Parallax2D repeat_size"
+    ],
+    "verify_tr": "Kesintisiz kaydırmada boş şerit oluşmasın.",
+    "verify_en": "Continuous scrolling reveals no gap at the repeat boundary.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_parallax2d.html"
+  },
+  {
+    "id": "g2-pathfollow2d-loop",
+    "terms": [
+      "Godot PathFollow2D loop",
+      "Yol sonunda sıçrama",
+      "Path endpoint jump"
+    ],
+    "title_tr": "Godot · Yol sonunda sıçrama",
+    "title_en": "Godot · Path endpoint jump",
+    "check_tr": "Döngü ayarını eğrinin uç noktalarıyla karşılaştır.",
+    "check_en": "Compare loop mode to curve endpoints.",
+    "commands": [
+      "Scene → Inspector → PathFollow2D loop"
+    ],
+    "verify_tr": "Açık yol sonuna gelince beklenmeyen sarma olmasın.",
+    "verify_en": "A non-looping route ends without wrapping.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_pathfollow2d.html"
+  },
+  {
+    "id": "g2-line2d-joint-mode",
+    "terms": [
+      "Godot Line2D joint_mode",
+      "Çizgi köşesi sivri",
+      "Line corner spike"
+    ],
+    "title_tr": "Godot · Çizgi köşesi sivri",
+    "title_en": "Godot · Line corner spike",
+    "check_tr": "Birleşim türüyle keskin açı sınırını kıyasla.",
+    "check_en": "Inspect joint mode and sharp angle limit.",
+    "commands": [
+      "Scene → Inspector → Line2D joint_mode"
+    ],
+    "verify_tr": "Dar dönüşte taşan sivri uç kalmasın.",
+    "verify_en": "Tight bends have no protruding spike.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_line2d.html"
+  },
+  {
+    "id": "g2-polygon2d-uv",
+    "terms": [
+      "Godot Polygon2D uv",
+      "Çokgen dokusu kayık",
+      "Polygon texture offset"
+    ],
+    "title_tr": "Godot · Çokgen dokusu kayık",
+    "title_en": "Godot · Polygon texture offset",
+    "check_tr": "Köşe sırasını UV çiftlerinin sırasıyla karşılaştır.",
+    "check_en": "Compare polygon vertex order with its UV pairs.",
+    "commands": [
+      "Scene → Inspector → Polygon2D uv"
+    ],
+    "verify_tr": "Doku köşeleri tanımlı noktalara otursun.",
+    "verify_en": "Texture corners align with assigned vertices.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_polygon2d.html"
+  },
+  {
+    "id": "g2-canvaslayer-layer",
+    "terms": [
+      "Godot CanvasLayer layer",
+      "Gösterge sahne altında",
+      "HUD below scenery"
+    ],
+    "title_tr": "Godot · Gösterge sahne altında",
+    "title_en": "Godot · HUD below scenery",
+    "check_tr": "Gösterge katman numarasını dünya katmanıyla kıyasla.",
+    "check_en": "Compare HUD canvas layer to world canvas layer.",
+    "commands": [
+      "Scene → Inspector → CanvasLayer layer"
+    ],
+    "verify_tr": "Dünya nesneleri sayaçları örtmesin.",
+    "verify_en": "World objects no longer cover counters.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_canvaslayer.html"
+  },
+  {
+    "id": "g3-surface-override",
+    "terms": [
+      "Godot surface override",
+      "Model malzemesi değişmiyor",
+      "Mesh material unchanged"
+    ],
+    "title_tr": "Godot · Model malzemesi değişmiyor",
+    "title_en": "Godot · Mesh material unchanged",
+    "check_tr": "Yüzey geçersiz kılmasını genel material_override ile karşılaştır.",
+    "check_en": "Compare surface overrides with the global material override.",
+    "commands": [
+      "3D Scene → Inspector → surface override"
+    ],
+    "verify_tr": "Hedef yüzey istenen materyali kullansın.",
+    "verify_en": "The target surface uses its intended material.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_meshinstance3d.html"
+  },
+  {
+    "id": "g3-camera3d-near",
+    "terms": [
+      "Godot Camera3D near",
+      "Yakın nesne kesiliyor",
+      "Near object clipped"
+    ],
+    "title_tr": "Godot · Yakın nesne kesiliyor",
+    "title_en": "Godot · Near object clipped",
+    "check_tr": "Ön kesme mesafesini en yakın görünür parçayla kıyasla.",
+    "check_en": "Compare near clipping distance with the closest visible geometry.",
+    "commands": [
+      "3D Scene → Inspector → Camera3D near"
+    ],
+    "verify_tr": "Kokpit normal görüşte eksiksiz çizilsin.",
+    "verify_en": "The cockpit remains intact in its normal view.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_camera3d.html"
+  },
+  {
+    "id": "g3-omni-range",
+    "terms": [
+      "Godot omni_range",
+      "Lamba yere ulaşmıyor",
+      "Lamp misses floor",
+      "omni_range"
+    ],
+    "title_tr": "Godot · Lamba yere ulaşmıyor",
+    "title_en": "Godot · Lamp misses floor",
+    "check_tr": "Dünya ölçeğinde ışık menziliyle zemin mesafesini kıyasla.",
+    "check_en": "Compare light range with floor distance in world units.",
+    "commands": [
+      "3D Scene → Inspector → omni_range"
+    ],
+    "verify_tr": "Zemin hedeflenen yarıçapta aydınlansın.",
+    "verify_en": "Floor lighting reaches its intended radius.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_omnilight3d.html"
+  },
+  {
+    "id": "g3-spot-angle",
+    "terms": [
+      "Godot spot_angle",
+      "Far huzmesi dar",
+      "Headlight cone narrow",
+      "spot_angle"
+    ],
+    "title_tr": "Godot · Far huzmesi dar",
+    "title_en": "Godot · Headlight cone narrow",
+    "check_tr": "Işık konisinin açısını yönü ve hedef genişliğiyle karşılaştır.",
+    "check_en": "Compare cone angle and direction against target width.",
+    "commands": [
+      "3D Scene → Inspector → spot_angle"
+    ],
+    "verify_tr": "Far hedef şeridi aydınlatsın.",
+    "verify_en": "The beam spans the intended lane.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_spotlight3d.html"
+  },
+  {
+    "id": "g3-directional-shadow-max-distance",
+    "terms": [
+      "Godot directional_shadow_max_distance",
+      "Uzak gölge kayboluyor",
+      "Distant shadows vanish",
+      "directional_shadow_max_distance"
+    ],
+    "title_tr": "Godot · Uzak gölge kayboluyor",
+    "title_en": "Godot · Distant shadows vanish",
+    "check_tr": "Gölge sınırını kamera ile gölgeli alan arasındaki mesafeyle karşılaştır.",
+    "check_en": "Compare shadow range with camera distance to the affected area.",
+    "commands": [
+      "3D Scene → Inspector → directional_shadow_max_distance"
+    ],
+    "verify_tr": "Beklenen görüş aralığında gölge sürekliliği korunsun.",
+    "verify_en": "Shadows remain continuous through the intended view range.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_directionallight3d.html"
+  },
+  {
+    "id": "g3-reflectionprobe-size",
+    "terms": [
+      "Godot ReflectionProbe size",
+      "Yansıma bölgede kopuyor",
+      "Reflection boundary visible"
+    ],
+    "title_tr": "Godot · Yansıma bölgede kopuyor",
+    "title_en": "Godot · Reflection boundary visible",
+    "check_tr": "Sonda kutusunu yansıtıcı yüzeyin hareket alanıyla eşleştir.",
+    "check_en": "Compare probe bounds with the reflective object's travel region.",
+    "commands": [
+      "3D Scene → Inspector → ReflectionProbe size"
+    ],
+    "verify_tr": "Sınır geçişinde yansıma aniden kesilmesin.",
+    "verify_en": "Reflections avoid abrupt cutoffs during movement.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_reflectionprobe.html"
+  },
+  {
+    "id": "g3-visibility-range-begin",
+    "terms": [
+      "Godot visibility_range_begin",
+      "Model uzakta beliriyor",
+      "Mesh appears only far away",
+      "visibility_range_begin"
+    ],
+    "title_tr": "Godot · Model uzakta beliriyor",
+    "title_en": "Godot · Mesh appears only far away",
+    "check_tr": "Başlangıç görünürlük mesafesini yakın kamera mesafesiyle kıyasla.",
+    "check_en": "Compare the visibility range start with close camera positions.",
+    "commands": [
+      "3D Scene → Inspector → visibility_range_begin"
+    ],
+    "verify_tr": "Yakın ve uzak modeller arası boşluk kalmasın.",
+    "verify_en": "Near and distant models cover the handover distance.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_geometryinstance3d.html"
+  },
+  {
+    "id": "g3-multimeshinstance3d-multimesh",
+    "terms": [
+      "Godot MultiMeshInstance3D multimesh",
+      "Ağaç grubu görünmüyor",
+      "Instanced trees missing"
+    ],
+    "title_tr": "Godot · Ağaç grubu görünmüyor",
+    "title_en": "Godot · Instanced trees missing",
+    "check_tr": "Atanan MultiMesh kaynağıyla çizilecek örgüyü kontrol et.",
+    "check_en": "Inspect the assigned MultiMesh and its source mesh.",
+    "commands": [
+      "3D Scene → Inspector → MultiMeshInstance3D multimesh"
+    ],
+    "verify_tr": "Ağaç örnekleri tanımlı konumlarda çizilsin.",
+    "verify_en": "Tree instances render at their assigned transforms.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_multimeshinstance3d.html"
+  },
+  {
+    "id": "g3-decal-cull-mask",
+    "terms": [
+      "Godot Decal cull_mask",
+      "Çıkartma yanlış yüzeyde",
+      "Decal on wrong surface"
+    ],
+    "title_tr": "Godot · Çıkartma yanlış yüzeyde",
+    "title_en": "Godot · Decal on wrong surface",
+    "check_tr": "İzdüşüm maskesini alıcı nesnelerin görsel katmanlarıyla eşleştir.",
+    "check_en": "Compare decal mask against receiving objects' visual layers.",
+    "commands": [
+      "3D Scene → Inspector → Decal cull_mask"
+    ],
+    "verify_tr": "Yol işareti araç gövdesine yansımasın.",
+    "verify_en": "Road markings do not project onto vehicle bodies.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_decal.html"
+  },
+  {
+    "id": "g3-spring-length",
+    "terms": [
+      "Godot spring_length",
+      "Takip kamerası duvara giriyor",
+      "Chase camera crosses walls",
+      "spring_length"
+    ],
+    "title_tr": "Godot · Takip kamerası duvara giriyor",
+    "title_en": "Godot · Chase camera crosses walls",
+    "check_tr": "Yay kolunun çarpışma maskesiyle duvar katmanını ve kamera hiyerarşisini incele.",
+    "check_en": "Check arm collision mask against wall layers and camera parenting.",
+    "commands": [
+      "3D Scene → Inspector → spring_length"
+    ],
+    "verify_tr": "Engelde kamera yaklaşsın, boşlukta takip mesafesine dönsün.",
+    "verify_en": "The camera retracts near obstacles and restores follow distance in open space.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_springarm3d.html"
+  },
+  {
+    "id": "gui-toggle-mode",
+    "terms": [
+      "Godot toggle_mode",
+      "Seçim hemen kalkıyor",
+      "Button loses selection",
+      "toggle_mode"
+    ],
+    "title_tr": "Godot · Seçim hemen kalkıyor",
+    "title_en": "Godot · Button loses selection",
+    "check_tr": "Basılı durumun kalıcı olması için kullanılan geçiş modunu incele.",
+    "check_en": "Inspect whether toggle mode retains the pressed state.",
+    "commands": [
+      "UI → Inspector → toggle_mode"
+    ],
+    "verify_tr": "İkinci etkinleştirmeye kadar seçim görünsün.",
+    "verify_en": "The button remains selected until the second activation.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_basebutton.html"
+  },
+  {
+    "id": "gui-allow-unpress",
+    "terms": [
+      "Godot allow_unpress",
+      "Grup seçimsiz kalıyor",
+      "Button group empty",
+      "allow_unpress"
+    ],
+    "title_tr": "Godot · Grup seçimsiz kalıyor",
+    "title_en": "Godot · Button group empty",
+    "check_tr": "Grubun boş seçime izin verip vermediğini incele.",
+    "check_en": "Check whether the group permits deselecting its active button.",
+    "commands": [
+      "UI → Inspector → allow_unpress"
+    ],
+    "verify_tr": "Zorunlu seçim grubunda bir düğme seçili kalsın.",
+    "verify_en": "A required group retains one active button.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_buttongroup.html"
+  },
+  {
+    "id": "gui-autowrap-mode",
+    "terms": [
+      "Godot autowrap_mode",
+      "Etiket satır kırmıyor",
+      "Label refuses wrapping",
+      "autowrap_mode"
+    ],
+    "title_tr": "Godot · Etiket satır kırmıyor",
+    "title_en": "Godot · Label refuses wrapping",
+    "check_tr": "Otomatik sarma yöntemini kullanılabilir etiket genişliğiyle kıyasla.",
+    "check_en": "Compare autowrap mode with available label width.",
+    "commands": [
+      "UI → Inspector → autowrap_mode"
+    ],
+    "verify_tr": "Uzun görev adı etiket içinde satırlara ayrılsın.",
+    "verify_en": "Long quest names wrap within label bounds.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_label.html"
+  },
+  {
+    "id": "gui-bbcode-enabled",
+    "terms": [
+      "Godot bbcode_enabled",
+      "Etiket kodları görünüyor",
+      "Markup appears literally",
+      "bbcode_enabled"
+    ],
+    "title_tr": "Godot · Etiket kodları görünüyor",
+    "title_en": "Godot · Markup appears literally",
+    "check_tr": "Zengin metin işleme durumunu kaynak biçimiyle karşılaştır.",
+    "check_en": "Check markup processing against the supplied text format.",
+    "commands": [
+      "UI → Inspector → bbcode_enabled"
+    ],
+    "verify_tr": "Biçim kodu yerine hedef vurgu görünsün.",
+    "verify_en": "Formatting produces emphasis rather than literal tags.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_richtextlabel.html"
+  },
+  {
+    "id": "gui-lineedit-editable",
+    "terms": [
+      "Godot LineEdit editable",
+      "Ad alanı yazı almıyor",
+      "Name field read only"
+    ],
+    "title_tr": "Godot · Ad alanı yazı almıyor",
+    "title_en": "Godot · Name field read only",
+    "check_tr": "Düzenlenebilirlik bayrağını klavye odağından ayrı incele.",
+    "check_en": "Inspect editability separately from keyboard focus.",
+    "commands": [
+      "UI → Inspector → LineEdit editable"
+    ],
+    "verify_tr": "Odaklı ad alanı normal karakterleri kabul etsin.",
+    "verify_en": "The focused name field accepts normal characters.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_lineedit.html"
+  },
+  {
+    "id": "gui-stretch-mode",
+    "terms": [
+      "Godot stretch_mode",
+      "Simge orantısız",
+      "Icon proportions wrong",
+      "stretch_mode"
+    ],
+    "title_tr": "Godot · Simge orantısız",
+    "title_en": "Godot · Icon proportions wrong",
+    "check_tr": "Doku oranı ile genişletme ve germe kurallarını karşılaştır.",
+    "check_en": "Compare texture ratio with expansion and stretch rules.",
+    "commands": [
+      "UI → Inspector → stretch_mode"
+    ],
+    "verify_tr": "Yuvarlak simge geniş panelde de yuvarlak kalsın.",
+    "verify_en": "Round icons stay circular in a wide panel.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_texturerect.html"
+  },
+  {
+    "id": "gui-follow-focus",
+    "terms": [
+      "Godot follow_focus",
+      "Seçili satır görünmüyor",
+      "Focused row outside view",
+      "follow_focus"
+    ],
+    "title_tr": "Godot · Seçili satır görünmüyor",
+    "title_en": "Godot · Focused row outside view",
+    "check_tr": "Klavye odağını izleme ayarıyla kaydırma bölgesini incele.",
+    "check_en": "Inspect focus following and viewport boundaries.",
+    "commands": [
+      "UI → Inspector → follow_focus"
+    ],
+    "verify_tr": "Klavye ile seçilen satır görünür bölgeye gelsin.",
+    "verify_en": "Keyboard selection scrolls the focused row into view.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_scrollcontainer.html"
+  },
+  {
+    "id": "gui-gridcontainer-columns",
+    "terms": [
+      "Godot GridContainer columns",
+      "Envanter sütunu yanlış",
+      "Inventory column count wrong"
+    ],
+    "title_tr": "Godot · Envanter sütunu yanlış",
+    "title_en": "Godot · Inventory column count wrong",
+    "check_tr": "Sütun sayısıyla doğrudan Control çocuklarını karşılaştır.",
+    "check_en": "Compare configured columns to direct Control children.",
+    "commands": [
+      "UI → Inspector → GridContainer columns"
+    ],
+    "verify_tr": "Beklenen yuva sayısından sonra yeni satır başlasın.",
+    "verify_en": "Each inventory row breaks at the intended slot count.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_gridcontainer.html"
+  },
+  {
+    "id": "gui-show-percentage",
+    "terms": [
+      "Godot show_percentage",
+      "Can değeri yüzde değil",
+      "Health percent absent",
+      "show_percentage"
+    ],
+    "title_tr": "Godot · Can değeri yüzde değil",
+    "title_en": "Godot · Health percent absent",
+    "check_tr": "Yüzde görünürlüğünü Range alt ve üst sınırlarıyla birlikte incele.",
+    "check_en": "Inspect percentage visibility and the underlying range endpoints.",
+    "commands": [
+      "UI → Inspector → show_percentage"
+    ],
+    "verify_tr": "Yarı dolu çubuk yüzde 50 göstersin.",
+    "verify_en": "A half-filled health bar displays fifty percent.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_progressbar.html"
+  },
+  {
+    "id": "gui-get-selected-id",
+    "terms": [
+      "Godot get_selected_id",
+      "Yanlış seçenek kaydoluyor",
+      "Wrong option saved",
+      "get_selected_id"
+    ],
+    "title_tr": "Godot · Yanlış seçenek kaydoluyor",
+    "title_en": "Godot · Wrong option saved",
+    "check_tr": "Öğe kimliğiyle listedeki geçici sıra numarasını karşılaştır.",
+    "check_en": "Compare stable item ID with transient list index.",
+    "commands": [
+      "Script Editor → Find in Files → get_selected_id"
+    ],
+    "verify_tr": "Liste sıralansa da aynı dil seçili gelsin.",
+    "verify_en": "The same language remains selected after reordering.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_optionbutton.html"
+  },
+  {
+    "id": "node-get-node",
+    "terms": [
+      "Godot get_node",
+      "Düğüm yolu bulunamıyor",
+      "Node path unresolved",
+      "get_node"
+    ],
+    "title_tr": "Godot · Düğüm yolu bulunamıyor",
+    "title_en": "Godot · Node path unresolved",
+    "check_tr": "Göreli NodePath başlangıcını çağıran düğümden izle.",
+    "check_en": "Resolve the relative NodePath from its caller.",
+    "commands": [
+      "Script Editor → Find in Files → get_node"
+    ],
+    "verify_tr": "Yol çalışan sahnedeki doğru örneğe ulaşsın.",
+    "verify_en": "The path resolves to the intended live instance.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_node.html"
+  },
+  {
+    "id": "node-ready-order",
+    "terms": [
+      "Godot ready order",
+      "Çocuk erken okunuyor",
+      "Child accessed early"
+    ],
+    "title_tr": "Godot · Çocuk erken okunuyor",
+    "title_en": "Godot · Child accessed early",
+    "check_tr": "Üst ve çocuk düğümlerin ağaca giriş ve hazır olma sırasını karşılaştır.",
+    "check_en": "Compare parent and child entry order with readiness order.",
+    "commands": [
+      "Script Editor → Find in Files → _ready"
+    ],
+    "verify_tr": "İlk okumada çocuk verisi hazır bulunsun.",
+    "verify_en": "Child data is initialized before first access.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_node.html"
+  },
+  {
+    "id": "node-queue-free",
+    "terms": [
+      "Godot queue_free",
+      "Silinen düşman kullanılıyor",
+      "Freed enemy referenced",
+      "queue_free"
+    ],
+    "title_tr": "Godot · Silinen düşman kullanılıyor",
+    "title_en": "Godot · Freed enemy referenced",
+    "check_tr": "Bekleyen silme ile daha geç çalışan geri çağrının zamanını kıyasla.",
+    "check_en": "Compare queued deletion with a later callback referencing the enemy.",
+    "commands": [
+      "Script Editor → Find in Files → queue_free"
+    ],
+    "verify_tr": "Silinen örnek sonraki hedef güncellemesinde kullanılmasın.",
+    "verify_en": "The next targeting update excludes deleted enemies.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_node.html"
+  },
+  {
+    "id": "node-change-scene-to-file",
+    "terms": [
+      "Godot change_scene_to_file",
+      "Yeni sahne boş",
+      "New scene unavailable",
+      "change_scene_to_file"
+    ],
+    "title_tr": "Godot · Yeni sahne boş",
+    "title_en": "Godot · New scene unavailable",
+    "check_tr": "Sahne değişimi tamamlanmadan current_scene okuması var mı bak.",
+    "check_en": "Look for current_scene reads before scene change completes.",
+    "commands": [
+      "Script Editor → Find in Files → change_scene_to_file"
+    ],
+    "verify_tr": "İlk erişimde yeni sahnenin kökü hazır olsun.",
+    "verify_en": "The new scene root exists at first access.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_scenetree.html"
+  },
+  {
+    "id": "node-packedscene-instantiate",
+    "terms": [
+      "Godot PackedScene instantiate",
+      "Üretilen nesne yok",
+      "Spawned instance absent"
+    ],
+    "title_tr": "Godot · Üretilen nesne yok",
+    "title_en": "Godot · Spawned instance absent",
+    "check_tr": "Oluşturulan örneğin etkin ağaca eklenme adımını izle.",
+    "check_en": "Trace attachment of the instantiated node to the active tree.",
+    "commands": [
+      "Script Editor → Find in Files → instantiate"
+    ],
+    "verify_tr": "Her üretim bir canlı çocuk eklesin.",
+    "verify_en": "Each spawn adds one live child.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_packedscene.html"
+  },
+  {
+    "id": "node-resource-local-to-scene",
+    "terms": [
+      "Godot resource_local_to_scene",
+      "Örnekler birlikte değişiyor",
+      "Instances share changes",
+      "resource_local_to_scene"
+    ],
+    "title_tr": "Godot · Örnekler birlikte değişiyor",
+    "title_en": "Godot · Instances share changes",
+    "check_tr": "Aynı Resource referansının sahne örneklerinde yeniden kullanılıp kullanılmadığına bak.",
+    "check_en": "Check whether scene instances reuse the same resource reference.",
+    "commands": [
+      "Resource → Inspector → Local To Scene"
+    ],
+    "verify_tr": "Tek örneğin rengi değişince kardeşleri korunmuş olsun.",
+    "verify_en": "A color edit on one instance leaves siblings unchanged.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_resource.html"
+  },
+  {
+    "id": "node-timer-one-shot",
+    "terms": [
+      "Godot Timer one_shot",
+      "Sayaç tek sefer çalışıyor",
+      "Timer fires once"
+    ],
+    "title_tr": "Godot · Sayaç tek sefer çalışıyor",
+    "title_en": "Godot · Timer fires once",
+    "check_tr": "Tek atımlık ayarla yeniden başlatma beklentisini karşılaştır.",
+    "check_en": "Compare one-shot behavior against the expected restart cycle.",
+    "commands": [
+      "Timer → Inspector → One Shot"
+    ],
+    "verify_tr": "Yinelenen olay her süre sonunda yeniden gelsin.",
+    "verify_en": "The repeating event fires after each interval.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_timer.html"
+  },
+  {
+    "id": "node-rng-seed",
+    "terms": [
+      "Godot RNG seed",
+      "Rastgele sıra aynı",
+      "Random sequence repeats"
+    ],
+    "title_tr": "Godot · Rastgele sıra aynı",
+    "title_en": "Godot · Random sequence repeats",
+    "check_tr": "Üretecin her çekiliş öncesinde aynı tohumla kurulmasını araştır.",
+    "check_en": "Look for reseeding with the same value before every draw.",
+    "commands": [
+      "Script Editor → Find in Files → seed"
+    ],
+    "verify_tr": "Tekrarlanabilir test dışında dizi her çekilişte başa dönmesin.",
+    "verify_en": "Outside deterministic tests the sequence advances between draws.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_randomnumbergenerator.html"
+  },
+  {
+    "id": "node-set-parallel",
+    "terms": [
+      "Godot set_parallel",
+      "Efektler sırayla oynuyor",
+      "Tweens run sequentially",
+      "set_parallel"
+    ],
+    "title_tr": "Godot · Efektler sırayla oynuyor",
+    "title_en": "Godot · Tweens run sequentially",
+    "check_tr": "Paralel gruplamanın hangi izlerden önce yapıldığını belirle.",
+    "check_en": "Identify where parallel grouping begins in the track sequence.",
+    "commands": [
+      "Script Editor → Find in Files → set_parallel"
+    ],
+    "verify_tr": "Birlikte tasarlanan ölçek ve saydamlık aynı anda başlasın.",
+    "verify_en": "Scale and opacity tracks begin together as designed.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_tween.html"
+  },
+  {
+    "id": "node-get-nodes-in-group",
+    "terms": [
+      "Godot get_nodes_in_group",
+      "Grupta nesne eksik",
+      "Missing group member",
+      "get_nodes_in_group"
+    ],
+    "title_tr": "Godot · Grupta nesne eksik",
+    "title_en": "Godot · Missing group member",
+    "check_tr": "Grup adını etkin ağaçtaki üyelik ve sorgu zamanıyla eşleştir.",
+    "check_en": "Match group spelling against active membership and query timing.",
+    "commands": [
+      "Script Editor → Find in Files → get_nodes_in_group"
+    ],
+    "verify_tr": "Yeni katılan hedef grup sorgusunda bir kez görünsün.",
+    "verify_en": "The newly joined target appears once in group results.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_scenetree.html"
+  },
+  {
+    "id": "fx-visibility-aabb",
+    "terms": [
+      "Godot visibility_aabb",
+      "Parçacıklar aniden kayboluyor",
+      "Particles disappear abruptly",
+      "visibility_aabb"
+    ],
+    "title_tr": "Godot · Parçacıklar aniden kayboluyor",
+    "title_en": "Godot · Particles disappear abruptly",
+    "check_tr": "Görünürlük kutusunu uçuş yollarının kapladığı alanla kıyasla.",
+    "check_en": "Compare visibility bounds with the full particle trajectory.",
+    "commands": [
+      "Inspector → visibility_aabb"
+    ],
+    "verify_tr": "Yayıcı ekranı terk etse de görünür kıvılcımlar çizilsin.",
+    "verify_en": "Visible sparks persist when the emitter leaves the frame.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_gpuparticles3d.html"
+  },
+  {
+    "id": "fx-local-coords",
+    "terms": [
+      "Godot local_coords",
+      "Duman aracı izliyor",
+      "Smoke follows vehicle",
+      "local_coords"
+    ],
+    "title_tr": "Godot · Duman aracı izliyor",
+    "title_en": "Godot · Smoke follows vehicle",
+    "check_tr": "Yayılmış parçacıkların yerel veya dünya uzayını kullandığını incele.",
+    "check_en": "Determine the coordinate space used by emitted particles.",
+    "commands": [
+      "Inspector → local_coords"
+    ],
+    "verify_tr": "Eski duman yeni araç konumuna taşınmasın.",
+    "verify_en": "Existing smoke remains behind the moving vehicle.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_gpuparticles2d.html"
+  },
+  {
+    "id": "fx-initial-velocity",
+    "terms": [
+      "Godot initial_velocity",
+      "Yağmur durağan",
+      "Rain appears stationary",
+      "initial_velocity"
+    ],
+    "title_tr": "Godot · Yağmur durağan",
+    "title_en": "Godot · Rain appears stationary",
+    "check_tr": "Başlangıç hız aralığını yön ve yerçekimiyle karşılaştır.",
+    "check_en": "Compare initial velocity range against emission direction and gravity.",
+    "commands": [
+      "Inspector → initial_velocity"
+    ],
+    "verify_tr": "Damlalar beklenen yönde aşağı ilerlesin.",
+    "verify_en": "Droplets travel downward along the intended path.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_particleprocessmaterial.html"
+  },
+  {
+    "id": "fx-explosiveness",
+    "terms": [
+      "Godot explosiveness",
+      "Patlama yavaş yayılıyor",
+      "Burst emits gradually"
+    ],
+    "title_tr": "Godot · Patlama yavaş yayılıyor",
+    "title_en": "Godot · Burst emits gradually",
+    "check_tr": "Parçacık çıkış zamanlarının ömür boyunca dağılımını incele.",
+    "check_en": "Inspect how emission times spread across particle lifetime.",
+    "commands": [
+      "Inspector → explosiveness"
+    ],
+    "verify_tr": "Patlama parçaları tek kısa anda başlasın.",
+    "verify_en": "Burst particles launch in one short interval.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_cpuparticles2d.html"
+  },
+  {
+    "id": "fx-max-polyphony",
+    "terms": [
+      "Godot max_polyphony",
+      "Hızlı efekt kesiliyor",
+      "Rapid sound interrupted",
+      "max_polyphony"
+    ],
+    "title_tr": "Godot · Hızlı efekt kesiliyor",
+    "title_en": "Godot · Rapid sound interrupted",
+    "check_tr": "Eşzamanlı oynatma sınırını üst üste binen seslerle kıyasla.",
+    "check_en": "Compare simultaneous playback limits with overlapping clips.",
+    "commands": [
+      "Inspector → max_polyphony"
+    ],
+    "verify_tr": "Hızlı iki vuruş beklenen süre boyunca birlikte duyulsun.",
+    "verify_en": "Two rapid strikes overlap for their intended durations.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer.html"
+  },
+  {
+    "id": "fx-unit-size",
+    "terms": [
+      "Godot unit_size",
+      "Konumsal ses çok zayıf",
+      "Spatial sound faint",
+      "unit_size"
+    ],
+    "title_tr": "Godot · Konumsal ses çok zayıf",
+    "title_en": "Godot · Spatial sound faint",
+    "check_tr": "Dinleyici uzaklığını zayıflama modeli ve birim ölçeğiyle eşleştir.",
+    "check_en": "Compare listener distance with attenuation model and unit scale.",
+    "commands": [
+      "Inspector → unit_size"
+    ],
+    "verify_tr": "Yakın ve uzak motor sesleri amaçlanan şiddet farkını versin.",
+    "verify_en": "Nearby and distant engines have the intended loudness contrast.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_audiostreamplayer3d.html"
+  },
+  {
+    "id": "fx-videostreamplayer-autoplay",
+    "terms": [
+      "Godot VideoStreamPlayer autoplay",
+      "Ara sahne başlamıyor",
+      "Cutscene fails to start"
+    ],
+    "title_tr": "Godot · Ara sahne başlamıyor",
+    "title_en": "Godot · Cutscene fails to start",
+    "check_tr": "Video akışı atamasını otomatik oynatma ve duraklama durumuyla eşleştir.",
+    "check_en": "Check stream assignment alongside autoplay and pause flags.",
+    "commands": [
+      "Inspector → VideoStreamPlayer autoplay"
+    ],
+    "verify_tr": "Ara sahne girişte ilk kareden oynasın.",
+    "verify_en": "The cutscene plays from its first frame on entry.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_videostreamplayer.html"
+  },
+  {
+    "id": "fx-animation-finished",
+    "terms": [
+      "Godot animation_finished",
+      "Bitiş olayı gelmiyor",
+      "Animation completion missing",
+      "animation_finished"
+    ],
+    "title_tr": "Godot · Bitiş olayı gelmiyor",
+    "title_en": "Godot · Animation completion missing",
+    "check_tr": "Klibin döngü durumunu bitiş sinyali beklentisiyle kıyasla.",
+    "check_en": "Compare loop mode with the expected animation completion signal.",
+    "commands": [
+      "Signals → animation_finished"
+    ],
+    "verify_tr": "Tek atımlık saldırı sonunda bekleme durumuna dönülsün.",
+    "verify_en": "A one-shot attack returns to idle on completion.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_animationplayer.html"
+  },
+  {
+    "id": "fx-loop-mode",
+    "terms": [
+      "Godot loop_mode",
+      "Koşu döngüsü takılıyor",
+      "Run loop stutters",
+      "loop_mode"
+    ],
+    "title_tr": "Godot · Koşu döngüsü takılıyor",
+    "title_en": "Godot · Run loop stutters",
+    "check_tr": "Başlangıç ve bitiş pozlarını klip uzunluğu ve son anahtarla karşılaştır.",
+    "check_en": "Compare endpoint poses to clip duration and final key time.",
+    "commands": [
+      "Inspector → loop_mode"
+    ],
+    "verify_tr": "İki döngü arasında fazladan bekleme oluşmasın.",
+    "verify_en": "Consecutive loops meet without an unintended hold.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_animation.html"
+  },
+  {
+    "id": "fx-shader-parameter",
+    "terms": [
+      "Godot shader_parameter",
+      "Gölgelendirici değeri değişmiyor",
+      "Shader value unchanged",
+      "shader_parameter"
+    ],
+    "title_tr": "Godot · Gölgelendirici değeri değişmiyor",
+    "title_en": "Godot · Shader value unchanged",
+    "check_tr": "Uniform adını büyük küçük harf ve veri türüyle eşleştir.",
+    "check_en": "Compare uniform spelling, case and value type.",
+    "commands": [
+      "Inspector → shader_parameter"
+    ],
+    "verify_tr": "İlgili yüzey yeni parametreyi görüntülesin.",
+    "verify_en": "The affected surface reflects the new parameter.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_shadermaterial.html"
+  },
+  {
+    "id": "game-rigidbody3d-freeze",
+    "terms": [
+      "Godot RigidBody3D freeze",
+      "Kasa itilmiyor",
+      "Crate refuses motion"
+    ],
+    "title_tr": "Godot · Kasa itilmiyor",
+    "title_en": "Godot · Crate refuses motion",
+    "check_tr": "Donma bayrağını uyku ve eksen kilitlerinden ayır.",
+    "check_en": "Distinguish freeze from sleep and axis locks.",
+    "commands": [
+      "Physics → Inspector → RigidBody3D freeze"
+    ],
+    "verify_tr": "Serbest kasa yatay darbeye tepki versin.",
+    "verify_en": "An unfrozen crate responds to horizontal impulse.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_rigidbody3d.html"
+  },
+  {
+    "id": "game-continuous-cd",
+    "terms": [
+      "Godot continuous_cd",
+      "Mermi hedefi deliyor",
+      "Bullet tunnels through target",
+      "continuous_cd"
+    ],
+    "title_tr": "Godot · Mermi hedefi deliyor",
+    "title_en": "Godot · Bullet tunnels through target",
+    "check_tr": "Bir adımdaki mesafeyi hedef kalınlığı ve sürekli algılama yöntemiyle kıyasla.",
+    "check_en": "Compare per-step travel against target thickness and continuous detection.",
+    "commands": [
+      "Physics → Inspector → continuous_cd"
+    ],
+    "verify_tr": "Hızlı mermi ince hedefle teması kaydetsin.",
+    "verify_en": "A fast projectile registers contact with the thin target.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_rigidbody2d.html"
+  },
+  {
+    "id": "game-physicsmaterial-bounce",
+    "terms": [
+      "Godot PhysicsMaterial bounce",
+      "Top fazla sekiyor",
+      "Ball bounces excessively"
+    ],
+    "title_tr": "Godot · Top fazla sekiyor",
+    "title_en": "Godot · Ball bounces excessively",
+    "check_tr": "İki yüzeyin sekme katsayılarını ve soğurma ayarını incele.",
+    "check_en": "Inspect bounce coefficients and absorption on both contact materials.",
+    "commands": [
+      "Physics → Inspector → PhysicsMaterial bounce"
+    ],
+    "verify_tr": "Aynı yükseklikten bırakılan top hedef yüksekliğe dönsün.",
+    "verify_en": "An identical drop reaches the target rebound height.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_physicsmaterial.html"
+  },
+  {
+    "id": "game-use-as-traction",
+    "terms": [
+      "Godot use_as_traction",
+      "Tekerlek güç almıyor",
+      "Wheels receive no power",
+      "use_as_traction"
+    ],
+    "title_tr": "Godot · Tekerlek güç almıyor",
+    "title_en": "Godot · Wheels receive no power",
+    "check_tr": "Çekiş tekerlekleriyle araç motor kuvvetini eşleştir.",
+    "check_en": "Match driven wheel flags to vehicle engine force.",
+    "commands": [
+      "Physics → Inspector → use_as_traction"
+    ],
+    "verify_tr": "Motor kuvveti belirlenen tekerleklerden aracı ilerletsin.",
+    "verify_en": "Engine force propels the vehicle through its driven wheels.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_vehiclewheel3d.html"
+  },
+  {
+    "id": "game-raycast3d-target-position",
+    "terms": [
+      "Godot RayCast3D target_position",
+      "Işın yanlış yöne gidiyor",
+      "Ray points wrong way"
+    ],
+    "title_tr": "Godot · Işın yanlış yöne gidiyor",
+    "title_en": "Godot · Ray points wrong way",
+    "check_tr": "Yerel uç koordinatını nesnenin dönüşümüyle birlikte değerlendir.",
+    "check_en": "Interpret the local endpoint through the node transform.",
+    "commands": [
+      "Physics → Inspector → RayCast3D target_position"
+    ],
+    "verify_tr": "Dönen namluda ışın hedef yönüyle çakışsın.",
+    "verify_en": "The ray tracks aim as the barrel rotates.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_raycast3d.html"
+  },
+  {
+    "id": "game-gravity-space-override",
+    "terms": [
+      "Godot gravity_space_override",
+      "Yerçekimi bölgesi etkisiz",
+      "Gravity zone ignored",
+      "gravity_space_override"
+    ],
+    "title_tr": "Godot · Yerçekimi bölgesi etkisiz",
+    "title_en": "Godot · Gravity zone ignored",
+    "check_tr": "Alan önceliğini yerçekimi geçersiz kılma yöntemiyle karşılaştır.",
+    "check_en": "Compare area priority with gravity override mode.",
+    "commands": [
+      "Physics → Inspector → gravity_space_override"
+    ],
+    "verify_tr": "Bölgeye giren serbest cisim beklenen ivmeyi alsın.",
+    "verify_en": "A free body entering the zone experiences the expected acceleration.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_area3d.html"
+  },
+  {
+    "id": "game-angular-limit",
+    "terms": [
+      "Godot angular_limit",
+      "Menteşe fazla açılıyor",
+      "Hinge swings too far",
+      "angular_limit"
+    ],
+    "title_tr": "Godot · Menteşe fazla açılıyor",
+    "title_en": "Godot · Hinge swings too far",
+    "check_tr": "Eklem sınırlarının etkinliğini ve yerel açı aralığını kontrol et.",
+    "check_en": "Check limit enablement and the local angular range.",
+    "commands": [
+      "Physics → Inspector → angular_limit"
+    ],
+    "verify_tr": "Kapak tasarlanan uç açıda dursun.",
+    "verify_en": "The lid stops at its designed endpoint.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_hingejoint3d.html"
+  },
+  {
+    "id": "game-floor-snap-length",
+    "terms": [
+      "Godot floor_snap_length",
+      "Yokuşta havalanıyor",
+      "Character lifts downhill",
+      "floor_snap_length"
+    ],
+    "title_tr": "Godot · Yokuşta havalanıyor",
+    "title_en": "Godot · Character lifts downhill",
+    "check_tr": "Zemin yakalama uzunluğunu eğim boyunca düşüş mesafesiyle karşılaştır.",
+    "check_en": "Compare floor snap length against descent per step.",
+    "commands": [
+      "Physics → Inspector → floor_snap_length"
+    ],
+    "verify_tr": "Normal inişte ayaklar rampayı takip etsin.",
+    "verify_en": "Feet follow the ramp during normal descent.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_characterbody3d.html"
+  },
+  {
+    "id": "game-avoidance-layers",
+    "terms": [
+      "Godot avoidance_layers",
+      "Ajan engeli umursamıyor",
+      "Agent ignores obstacle",
+      "avoidance_layers"
+    ],
+    "title_tr": "Godot · Ajan engeli umursamıyor",
+    "title_en": "Godot · Agent ignores obstacle",
+    "check_tr": "Kaçınma katmanlarını ajan maskesiyle eşleştir, rota hesabından ayır.",
+    "check_en": "Check avoidance layers against agent masks separately from pathfinding.",
+    "commands": [
+      "Physics → Inspector → avoidance_layers"
+    ],
+    "verify_tr": "Yakın ajanın güvenli hızı engelde yön değiştirsin.",
+    "verify_en": "The nearby agent's safe velocity diverts around the obstacle.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_navigationobstacle3d.html"
+  },
+  {
+    "id": "game-contact-monitor",
+    "terms": [
+      "Godot contact_monitor",
+      "Temas sinyali gelmiyor",
+      "Body contact not reported",
+      "contact_monitor"
+    ],
+    "title_tr": "Godot · Temas sinyali gelmiyor",
+    "title_en": "Godot · Body contact not reported",
+    "check_tr": "Temas izleme bayrağını ve kaydedilen en yüksek temas sayısını denetle.",
+    "check_en": "Check contact monitoring and maximum reported contacts.",
+    "commands": [
+      "Physics → Inspector → contact_monitor"
+    ],
+    "verify_tr": "Fiziksel çarpma beklenen gövde olayıyla bildirilsin.",
+    "verify_en": "Physical impact produces the expected body notification.",
+    "url": "https://docs.godotengine.org/en/stable/classes/class_rigidbody3d.html"
+  },
+  {
+    "id": "activity-launchmode",
+    "terms": [
+      "Android launchMode",
+      "Etkinlik tekrar açılıyor",
+      "Activity opens twice",
+      "launchMode"
+    ],
+    "title_tr": "Android · Etkinlik tekrar açılıyor",
+    "title_en": "Android · Activity opens twice",
+    "check_tr": "Görev yığınındaki örnekleri başlatma modu ve Intent bayraklarıyla karşılaştır.",
+    "check_en": "Compare task instances with launch mode and intent flags.",
+    "commands": [
+      "Android Studio → launchMode"
+    ],
+    "verify_tr": "Tekrar giriş amaçlanan görev geçmişini korusun.",
+    "verify_en": "Reentry preserves the intended task history.",
+    "url": "https://developer.android.com/guide/components/activities/tasks-and-back-stack"
+  },
+  {
+    "id": "activity-onstop",
+    "terms": [
+      "Android onStop",
+      "Görünmeyen ekran çalışıyor",
+      "Hidden screen keeps working",
+      "onStop"
+    ],
+    "title_tr": "Android · Görünmeyen ekran çalışıyor",
+    "title_en": "Android · Hidden screen keeps working",
+    "check_tr": "Başlatılan gözlemin durdurulma yaşam döngüsü olayını bul.",
+    "check_en": "Identify the lifecycle event that ends visible-only observation.",
+    "commands": [
+      "Android Studio → onStop"
+    ],
+    "verify_tr": "Gizli ekran görünürlük gerektiren işi bırakmış olsun.",
+    "verify_en": "A hidden screen stops visibility-bound work.",
+    "url": "https://developer.android.com/guide/components/activities/activity-lifecycle"
+  },
+  {
+    "id": "activity-onpause",
+    "terms": [
+      "Android onPause",
+      "Çoklu pencerede video duruyor",
+      "Video pauses in split screen",
+      "onPause"
+    ],
+    "title_tr": "Android · Çoklu pencerede video duruyor",
+    "title_en": "Android · Video pauses in split screen",
+    "check_tr": "Odak kaybıyla tam görünmezliği yaşam döngüsünde ayır.",
+    "check_en": "Distinguish loss of focus from loss of visibility.",
+    "commands": [
+      "Android Studio → onPause"
+    ],
+    "verify_tr": "Görünür bölünmüş pencerede beklendiği gibi oynatılsın.",
+    "verify_en": "Playback follows the intended visible split-window policy.",
+    "url": "https://developer.android.com/guide/components/activities/activity-lifecycle"
+  },
+  {
+    "id": "activity-activityresultlauncher",
+    "terms": [
+      "Android ActivityResultLauncher",
+      "Seçim sonucu kayıp",
+      "Picker result lost",
+      "ActivityResultLauncher"
+    ],
+    "title_tr": "Android · Seçim sonucu kayıp",
+    "title_en": "Android · Picker result lost",
+    "check_tr": "Sonuç kaydının yeniden oluşturma sırasında aynı sırada yapıldığını incele.",
+    "check_en": "Check registration order across activity recreation.",
+    "commands": [
+      "Android Studio → ActivityResultLauncher"
+    ],
+    "verify_tr": "Gelen seçim doğru geri çağrıya bir kez düşsün.",
+    "verify_en": "The returned selection reaches its original callback once.",
+    "url": "https://developer.android.com/training/basics/intents/result"
+  },
+  {
+    "id": "activity-viewlifecycleowner",
+    "terms": [
+      "Android viewLifecycleOwner",
+      "Fragment görünüm hatası",
+      "Stale fragment view",
+      "viewLifecycleOwner"
+    ],
+    "title_tr": "Android · Fragment görünüm hatası",
+    "title_en": "Android · Stale fragment view",
+    "check_tr": "Gözlemci ömrünü onDestroyView sınırıyla karşılaştır.",
+    "check_en": "Compare observer lifetime with the onDestroyView boundary.",
+    "commands": [
+      "Android Studio → viewLifecycleOwner"
+    ],
+    "verify_tr": "Yıkılmış görünüme yeni veri gönderilmesin.",
+    "verify_en": "New updates never target a destroyed view.",
+    "url": "https://developer.android.com/guide/fragments/lifecycle"
+  },
+  {
+    "id": "activity-addtobackstack",
+    "terms": [
+      "Android addToBackStack",
+      "Geri tuşu ekranı atlıyor",
+      "Back skips fragment",
+      "addToBackStack"
+    ],
+    "title_tr": "Android · Geri tuşu ekranı atlıyor",
+    "title_en": "Android · Back skips fragment",
+    "check_tr": "İşlemin geri yığınına kaydolduğunu ve yöneticisini incele.",
+    "check_en": "Inspect transaction back-stack registration and its manager.",
+    "commands": [
+      "Android Studio → addToBackStack"
+    ],
+    "verify_tr": "Geri eylemi beklenen önceki parçaya dönsün.",
+    "verify_en": "Back restores the intended previous fragment.",
+    "url": "https://developer.android.com/guide/fragments/transactions"
+  },
+  {
+    "id": "activity-popupto",
+    "terms": [
+      "Android popUpTo",
+      "Giriş ekranına geri dönüyor",
+      "Login remains in history",
+      "popUpTo"
+    ],
+    "title_tr": "Android · Giriş ekranına geri dönüyor",
+    "title_en": "Android · Login remains in history",
+    "check_tr": "Yığın temizleme hedefini inclusive seçeneğiyle eşleştir.",
+    "check_en": "Compare the pop target with the inclusive option.",
+    "commands": [
+      "Android Studio → popUpTo"
+    ],
+    "verify_tr": "Oturum açıldığında eski giriş hedefi geçmişte kalmasın.",
+    "verify_en": "The completed login destination leaves navigation history.",
+    "url": "https://developer.android.com/guide/navigation/backstack"
+  },
+  {
+    "id": "activity-deep-link-routing",
+    "terms": [
+      "Android deep link routing",
+      "Bağlantı yanlış ekranı açıyor",
+      "Deep link wrong destination"
+    ],
+    "title_tr": "Android · Bağlantı yanlış ekranı açıyor",
+    "title_en": "Android · Deep link wrong destination",
+    "check_tr": "Bağlantının şema, ana makine ve yolunu filtrelerle eşleştir.",
+    "check_en": "Compare link scheme, host and path with declared filters.",
+    "commands": [
+      "Android Studio → deep link routing"
+    ],
+    "verify_tr": "Örnek bağlantı yalnız beklenen uygulama hedefine çözülsün.",
+    "verify_en": "The sample link resolves to its intended app destination.",
+    "url": "https://developer.android.com/training/app-links/deep-linking"
+  },
+  {
+    "id": "activity-windowsoftinputmode",
+    "terms": [
+      "Android windowSoftInputMode",
+      "Klavye alanı kapatıyor",
+      "Keyboard hides input",
+      "windowSoftInputMode"
+    ],
+    "title_tr": "Android · Klavye alanı kapatıyor",
+    "title_en": "Android · Keyboard hides input",
+    "check_tr": "Pencere yeniden boyutlandırma kipini odaklı alan konumuyla karşılaştır.",
+    "check_en": "Compare soft-input adjustment with focused field position.",
+    "commands": [
+      "Android Studio → windowSoftInputMode"
+    ],
+    "verify_tr": "Metin girilirken alan ve imleç görünür kalsın.",
+    "verify_en": "Field and cursor stay visible while typing.",
+    "url": "https://developer.android.com/guide/topics/manifest/activity-element"
+  },
+  {
+    "id": "activity-intent-category",
+    "terms": [
+      "Android intent category",
+      "Paylaşım hedefi eksik",
+      "Share target missing"
+    ],
+    "title_tr": "Android · Paylaşım hedefi eksik",
+    "title_en": "Android · Share target missing",
+    "check_tr": "Gönderim eylemini kategori ve MIME eşleşmesiyle karşılaştır.",
+    "check_en": "Compare share action with category and MIME matching.",
+    "commands": [
+      "Android Studio → intent category"
+    ],
+    "verify_tr": "Desteklenen içerik türünde hedef listelensin.",
+    "verify_en": "The target appears for the supported content type.",
+    "url": "https://developer.android.com/guide/components/intents-filters"
+  },
+  {
+    "id": "compose-modifier-order",
+    "terms": [
+      "Compose modifier order",
+      "Dokunma alanı küçük",
+      "Tap area too small"
+    ],
+    "title_tr": "Compose · Dokunma alanı küçük",
+    "title_en": "Compose · Tap area too small",
+    "check_tr": "Padding ve clickable sırasını gerçek etkileşim sınırlarıyla kıyasla.",
+    "check_en": "Compare padding and clickable order against actual hit bounds.",
+    "commands": [
+      "Compose source → modifier order"
+    ],
+    "verify_tr": "Görsel düğmenin beklenen iç boşluğu da dokunmayı alsın.",
+    "verify_en": "Intended button padding responds to taps.",
+    "url": "https://developer.android.com/develop/ui/compose/modifiers"
+  },
+  {
+    "id": "compose-row-weight",
+    "terms": [
+      "Compose Row weight",
+      "Satırdaki düğme kayıp",
+      "Row action squeezed"
+    ],
+    "title_tr": "Compose · Satırdaki düğme kayıp",
+    "title_en": "Compose · Row action squeezed",
+    "check_tr": "Ağırlıksız çocukların tükettiği genişliği kalan alanla karşılaştır.",
+    "check_en": "Measure unweighted children before assessing remaining width.",
+    "commands": [
+      "Compose source → Row weight"
+    ],
+    "verify_tr": "Uzun metin yanında eylem kullanılabilir kalsın.",
+    "verify_en": "The row action stays usable beside long text.",
+    "url": "https://developer.android.com/develop/ui/compose/layouts/basics"
+  },
+  {
+    "id": "compose-sizein",
+    "terms": [
+      "Compose sizeIn",
+      "Boyut kuralı uygulanmıyor",
+      "Size constraint ignored",
+      "sizeIn"
+    ],
+    "title_tr": "Compose · Boyut kuralı uygulanmıyor",
+    "title_en": "Compose · Size constraint ignored",
+    "check_tr": "Üst sınırları ve değiştiricilerin geçirdiği aralıkları izle.",
+    "check_en": "Trace incoming constraints through the modifier chain.",
+    "commands": [
+      "Compose source → sizeIn"
+    ],
+    "verify_tr": "Bileşen izin verilen ölçü aralığına yerleşsin.",
+    "verify_en": "The component measures inside the permitted range.",
+    "url": "https://developer.android.com/develop/ui/compose/layouts/constraints-modifiers"
+  },
+  {
+    "id": "compose-textoverflow",
+    "terms": [
+      "Compose TextOverflow",
+      "Metin gereksiz kısalıyor",
+      "Text truncated early",
+      "TextOverflow"
+    ],
+    "title_tr": "Compose · Metin gereksiz kısalıyor",
+    "title_en": "Compose · Text truncated early",
+    "check_tr": "maxLines değerini ölçülen satır sayısıyla karşılaştır.",
+    "check_en": "Compare maxLines with measured line count.",
+    "commands": [
+      "Compose source → TextOverflow"
+    ],
+    "verify_tr": "Kısaltma yalnız izin verilen son satırda oluşsun.",
+    "verify_en": "Truncation occurs only on the last allowed line.",
+    "url": "https://developer.android.com/develop/ui/compose/text/configure-layout"
+  },
+  {
+    "id": "compose-state-hoisting",
+    "terms": [
+      "Compose state hoisting",
+      "İki kontrol uyuşmuyor",
+      "Controls out of sync"
+    ],
+    "title_tr": "Compose · İki kontrol uyuşmuyor",
+    "title_en": "Compose · Controls out of sync",
+    "check_tr": "Aynı değerin farklı durum sahiplerinde çoğaltılıp çoğaltılmadığına bak.",
+    "check_en": "Check whether separate owners duplicate one value.",
+    "commands": [
+      "Compose source → state hoisting"
+    ],
+    "verify_tr": "Her iki kontrol aynı güncel seçimi yansıtsın.",
+    "verify_en": "Both controls reflect the same current selection.",
+    "url": "https://developer.android.com/develop/ui/compose/state"
+  },
+  {
+    "id": "compose-launchedeffect",
+    "terms": [
+      "Compose LaunchedEffect",
+      "İstek yeniden başlıyor",
+      "Effect keeps restarting",
+      "LaunchedEffect"
+    ],
+    "title_tr": "Compose · İstek yeniden başlıyor",
+    "title_en": "Compose · Effect keeps restarting",
+    "check_tr": "Etki anahtarlarını değişen durumla karşılaştır.",
+    "check_en": "Compare effect keys to changing state.",
+    "commands": [
+      "Compose source → LaunchedEffect"
+    ],
+    "verify_tr": "Yalnız amaçlanan girdi değişiminde yeni iş başlasın.",
+    "verify_en": "Only an intended input change restarts the job.",
+    "url": "https://developer.android.com/develop/ui/compose/side-effects"
+  },
+  {
+    "id": "compose-disposableeffect",
+    "terms": [
+      "Compose DisposableEffect",
+      "Dinleyici birikiyor",
+      "Listeners accumulate",
+      "DisposableEffect"
+    ],
+    "title_tr": "Compose · Dinleyici birikiyor",
+    "title_en": "Compose · Listeners accumulate",
+    "check_tr": "Kayıt edilen dinleyiciyi onDispose kaldırma hedefiyle eşleştir.",
+    "check_en": "Match the registered listener with the onDispose removal target.",
+    "commands": [
+      "Compose source → DisposableEffect"
+    ],
+    "verify_tr": "Ekrandan çıkışta eski kayıt kalmasın.",
+    "verify_en": "Leaving composition releases the previous registration.",
+    "url": "https://developer.android.com/develop/ui/compose/side-effects"
+  },
+  {
+    "id": "compose-animatedvisibility",
+    "terms": [
+      "Compose AnimatedVisibility",
+      "Çıkış animasyonu yarım",
+      "Exit transition cut short",
+      "AnimatedVisibility"
+    ],
+    "title_tr": "Compose · Çıkış animasyonu yarım",
+    "title_en": "Compose · Exit transition cut short",
+    "check_tr": "Öğenin kaldırılma anını geçişe bağlı izlerin bitişiyle kıyasla.",
+    "check_en": "Compare removal time with the completion of transition-bound tracks.",
+    "commands": [
+      "Compose source → AnimatedVisibility"
+    ],
+    "verify_tr": "Öğe bağlı çıkış geçişleri bitince kaldırılsın.",
+    "verify_en": "Removal waits for registered exit transitions.",
+    "url": "https://developer.android.com/develop/ui/compose/animation/composables-modifiers"
+  },
+  {
+    "id": "compose-focusrequester",
+    "terms": [
+      "Compose FocusRequester",
+      "İlk odak alınamıyor",
+      "Initial focus fails",
+      "FocusRequester"
+    ],
+    "title_tr": "Compose · İlk odak alınamıyor",
+    "title_en": "Compose · Initial focus fails",
+    "check_tr": "Odak isteğinin hedef bağlandıktan sonra yapıldığını incele.",
+    "check_en": "Check whether focus is requested after the target attaches.",
+    "commands": [
+      "Compose source → FocusRequester"
+    ],
+    "verify_tr": "Form açılışında amaçlanan ilk alan odaklansın.",
+    "verify_en": "The intended first field receives focus on entry.",
+    "url": "https://developer.android.com/develop/ui/compose/touch-input/focus/change-focus-behavior"
+  },
+  {
+    "id": "compose-flowrow",
+    "terms": [
+      "Compose FlowRow",
+      "Etiket dizisi taşmış",
+      "Chip row overflows",
+      "FlowRow"
+    ],
+    "title_tr": "Compose · Etiket dizisi taşmış",
+    "title_en": "Compose · Chip row overflows",
+    "check_tr": "Satırdaki azami öğe sayısını kullanılabilir genişlikle kıyasla.",
+    "check_en": "Compare the item cap per line to available width.",
+    "commands": [
+      "Compose source → FlowRow"
+    ],
+    "verify_tr": "Sığmayan etiketler yeni sıraya geçsin.",
+    "verify_en": "Excess chips flow onto the next line.",
+    "url": "https://developer.android.com/develop/ui/compose/layouts/flow"
+  },
+  {
+    "id": "app-slow-frames",
+    "terms": [
+      "Android slow frames",
+      "Liste takılıyor",
+      "List scrolling stutters"
+    ],
+    "title_tr": "Android · Liste takılıyor",
+    "title_en": "Android · List scrolling stutters",
+    "check_tr": "Kaydedilmiş karelerde çizim ve yerleşim sürelerini ayır.",
+    "check_en": "Separate draw and layout time in the captured slow frames.",
+    "commands": [
+      "Android Studio → slow frames"
+    ],
+    "verify_tr": "Aynı kaydırmada geciken kare sayısı hedefi karşılasın.",
+    "verify_en": "Delayed frames meet the target on an equivalent scroll.",
+    "url": "https://developer.android.com/topic/performance/vitals/render"
+  },
+  {
+    "id": "app-heap-dump",
+    "terms": [
+      "Android heap dump",
+      "Kapanan ekran bellekte",
+      "Closed activity retained"
+    ],
+    "title_tr": "Android · Kapanan ekran bellekte",
+    "title_en": "Android · Closed activity retained",
+    "check_tr": "Mevcut yığın görüntüsünde yıkılmış etkinliğin güçlü başvuru zincirini izle.",
+    "check_en": "Trace strong references to destroyed activities in an existing heap dump.",
+    "commands": [
+      "Android Studio → heap dump"
+    ],
+    "verify_tr": "Tekrarlanan girişlerde eski etkinlik sayısı artmasın.",
+    "verify_en": "Repeated navigation does not accumulate old activities.",
+    "url": "https://developer.android.com/studio/profile/memory-profiler"
+  },
+  {
+    "id": "app-bitmap-sampling",
+    "terms": [
+      "Android bitmap sampling",
+      "Fotoğraf belleği taşıyor",
+      "Photo decoding exhausts memory"
+    ],
+    "title_tr": "Android · Fotoğraf belleği taşıyor",
+    "title_en": "Android · Photo decoding exhausts memory",
+    "check_tr": "Kaynak piksel ölçülerini hedef görünüm alanıyla karşılaştır.",
+    "check_en": "Compare source pixel dimensions against target view bounds.",
+    "commands": [
+      "Android Studio → bitmap sampling"
+    ],
+    "verify_tr": "Çözülen görsel hedefe uygun boyutta belleğe sığsın.",
+    "verify_en": "The decoded image fits memory at the intended display size.",
+    "url": "https://developer.android.com/topic/performance/graphics/load-bitmap"
+  },
+  {
+    "id": "app-workmanager-constraints",
+    "terms": [
+      "Android WorkManager constraints",
+      "Görev beklemede kalıyor",
+      "Worker remains enqueued"
+    ],
+    "title_tr": "Android · Görev beklemede kalıyor",
+    "title_en": "Android · Worker remains enqueued",
+    "check_tr": "Kısıtları karşılanmayan şarj ve ağ koşullarıyla karşılaştır.",
+    "check_en": "Compare requested constraints with unmet charging and connectivity conditions.",
+    "commands": [
+      "Android Studio → WorkManager constraints"
+    ],
+    "verify_tr": "Koşullar sağlandığında görev çalışmaya uygun hale gelsin.",
+    "verify_en": "The request becomes eligible when all constraints are met.",
+    "url": "https://developer.android.com/develop/background-work/background-tasks/persistent/getting-started/define-work"
+  },
+  {
+    "id": "app-unique-work",
+    "terms": [
+      "Android unique work",
+      "Arka plan işi tekrarlanıyor",
+      "Duplicate background jobs"
+    ],
+    "title_tr": "Android · Arka plan işi tekrarlanıyor",
+    "title_en": "Android · Duplicate background jobs",
+    "check_tr": "Benzersiz iş adını mevcut iş ilkesiyle karşılaştır.",
+    "check_en": "Compare the unique work name and existing-work policy.",
+    "commands": [
+      "Android Studio → unique work"
+    ],
+    "verify_tr": "Tek mantıksal iş için istenmeyen paralel kopya oluşmasın.",
+    "verify_en": "One logical request creates no unintended parallel duplicate.",
+    "url": "https://developer.android.com/develop/background-work/background-tasks/persistent/how-to/manage-work"
+  },
+  {
+    "id": "app-notification-channel",
+    "terms": [
+      "Android notification channel",
+      "Bildirim sessiz geliyor",
+      "Silent notification channel"
+    ],
+    "title_tr": "Android · Bildirim sessiz geliyor",
+    "title_en": "Android · Silent notification channel",
+    "check_tr": "Etkin kanalın önem düzeyini ve kullanıcı ses tercihini kontrol et.",
+    "check_en": "Compare active channel importance with the user's sound preference.",
+    "commands": [
+      "Android Studio → notification channel"
+    ],
+    "verify_tr": "Ses davranışı kanalın etkin tercihine uysun.",
+    "verify_en": "Delivery sound matches the channel's effective settings.",
+    "url": "https://developer.android.com/develop/ui/views/notifications/channels"
+  },
+  {
+    "id": "app-notification-badge",
+    "terms": [
+      "Android notification badge",
+      "Simge noktası yok",
+      "Launcher badge absent"
+    ],
+    "title_tr": "Android · Simge noktası yok",
+    "title_en": "Android · Launcher badge absent",
+    "check_tr": "Başlatıcı desteğini ve kanal rozet ayarını karşılaştır.",
+    "check_en": "Compare launcher support against channel badging settings.",
+    "commands": [
+      "Android Studio → notification badge"
+    ],
+    "verify_tr": "Desteklenen başlatıcıda uygun etkin bildirim rozetlensin.",
+    "verify_en": "An eligible active notification displays a badge on a supporting launcher.",
+    "url": "https://developer.android.com/develop/ui/views/notifications/badges"
+  },
+  {
+    "id": "app-audio-focus",
+    "terms": [
+      "Android audio focus",
+      "Oynatıcı sesi karışıyor",
+      "Players overlap audio"
+    ],
+    "title_tr": "Android · Oynatıcı sesi karışıyor",
+    "title_en": "Android · Players overlap audio",
+    "check_tr": "Ses odağı kaybında oynatıcının verdiği tepkiyi incele.",
+    "check_en": "Inspect player behavior on loss of audio focus.",
+    "commands": [
+      "Android Studio → audio focus"
+    ],
+    "verify_tr": "Kesintide oynatma beklenen şekilde kısılsın veya dursun.",
+    "verify_en": "Playback ducks or pauses as intended during interruption.",
+    "url": "https://developer.android.com/media/optimize/audio-focus"
+  },
+  {
+    "id": "app-cachedir",
+    "terms": [
+      "Android cacheDir",
+      "Önbellekten dosya kayıp",
+      "Cached file disappeared",
+      "cacheDir"
+    ],
+    "title_tr": "Android · Önbellekten dosya kayıp",
+    "title_en": "Android · Cached file disappeared",
+    "check_tr": "Geçici dosya konumuyla beklenen saklama süresini karşılaştır.",
+    "check_en": "Compare temporary storage location to required retention time.",
+    "commands": [
+      "Android Studio → cacheDir"
+    ],
+    "verify_tr": "Önbellek boşaldığında kalıcı kullanıcı verisi erişilebilir kalsın.",
+    "verify_en": "Persistent user data remains available when cache entries vanish.",
+    "url": "https://developer.android.com/training/data-storage/app-specific"
+  },
+  {
+    "id": "app-wake-lock",
+    "terms": [
+      "Android wake lock",
+      "Ekran kapalıyken pil gidiyor",
+      "Background battery drain"
+    ],
+    "title_tr": "Android · Ekran kapalıyken pil gidiyor",
+    "title_en": "Android · Background battery drain",
+    "check_tr": "Kayıtlı uyanıklık kilidi süresini işin gerçek ömrüyle kıyasla.",
+    "check_en": "Compare recorded wake-lock duration with actual job lifetime.",
+    "commands": [
+      "Android Studio → wake lock"
+    ],
+    "verify_tr": "İş tamamlanınca uygulamaya ait kilit tutulmasın.",
+    "verify_en": "No associated wake lock remains held after completion.",
+    "url": "https://developer.android.com/topic/performance/vitals/wakelock"
+  },
+  {
+    "id": "res-plurals",
+    "terms": [
+      "Android plurals",
+      "Çoğul metin yanlış",
+      "Plural phrase incorrect"
+    ],
+    "title_tr": "Android · Çoğul metin yanlış",
+    "title_en": "Android · Plural phrase incorrect",
+    "check_tr": "Miktar kaynağına verilen sayıyla biçimlendirme sayısını karşılaştır.",
+    "check_en": "Compare the plural selector quantity with the formatting argument.",
+    "commands": [
+      "Android Studio → plurals"
+    ],
+    "verify_tr": "Örnek sayılarda dilin doğru çoğul sınıfı kullanılsın.",
+    "verify_en": "Sample counts use the locale's expected plural categories.",
+    "url": "https://developer.android.com/guide/topics/resources/string-resource"
+  },
+  {
+    "id": "res-format-arguments",
+    "terms": [
+      "Android format arguments",
+      "Metin değişkenleri ters",
+      "Format arguments reversed"
+    ],
+    "title_tr": "Android · Metin değişkenleri ters",
+    "title_en": "Android · Format arguments reversed",
+    "check_tr": "Çevirideki numaralı yer tutucuları çağrı sırasıyla eşleştir.",
+    "check_en": "Map positional placeholders in translations to supplied arguments.",
+    "commands": [
+      "Android Studio → format arguments"
+    ],
+    "verify_tr": "Her dilde ad ve tutar doğru yerde görünsün.",
+    "verify_en": "Name and amount occupy the correct slots in each locale.",
+    "url": "https://developer.android.com/guide/topics/resources/string-resource"
+  },
+  {
+    "id": "res-drawable-density",
+    "terms": [
+      "Android drawable density",
+      "Simge bulanık",
+      "Density icon blurry"
+    ],
+    "title_tr": "Android · Simge bulanık",
+    "title_en": "Android · Density icon blurry",
+    "check_tr": "Seçilen yoğunluk klasörünü gerçek piksel boyutuyla eşleştir.",
+    "check_en": "Compare the chosen density bucket with actual pixel dimensions.",
+    "commands": [
+      "Android Studio → drawable density"
+    ],
+    "verify_tr": "Hedef dp boyutunda gereksiz büyütme olmasın.",
+    "verify_en": "The target dp size avoids unnecessary upscaling.",
+    "url": "https://developer.android.com/training/multiscreen/screendensities"
+  },
+  {
+    "id": "res-vector-viewport",
+    "terms": [
+      "Android vector viewport",
+      "Vektör kesiliyor",
+      "Vector artwork clipped"
+    ],
+    "title_tr": "Android · Vektör kesiliyor",
+    "title_en": "Android · Vector artwork clipped",
+    "check_tr": "Yol koordinatlarını viewportWidth ve viewportHeight sınırlarıyla kıyasla.",
+    "check_en": "Compare path coordinates with viewportWidth and viewportHeight.",
+    "commands": [
+      "Android Studio → vector viewport"
+    ],
+    "verify_tr": "Tüm vektör çizgileri amaçlanan sınırda kalsın.",
+    "verify_en": "All intended vector strokes fit the viewport.",
+    "url": "https://developer.android.com/develop/ui/views/graphics/vector-drawable-resources"
+  },
+  {
+    "id": "res-adaptive-icon",
+    "terms": [
+      "Android adaptive icon",
+      "Uygulama logosu kesiliyor",
+      "Launcher logo cropped"
+    ],
+    "title_tr": "Android · Uygulama logosu kesiliyor",
+    "title_en": "Android · Launcher logo cropped",
+    "check_tr": "Ön planın önemli ayrıntılarını uyarlanabilir simge güvenli bölgesiyle karşılaştır.",
+    "check_en": "Compare foreground details with the adaptive icon safe zone.",
+    "commands": [
+      "Android Studio → adaptive icon"
+    ],
+    "verify_tr": "Farklı başlatıcı maskelerinde marka işareti tam görünsün.",
+    "verify_en": "The brand mark survives different launcher masks.",
+    "url": "https://developer.android.com/develop/ui/views/launch/icon_design_adaptive"
+  },
+  {
+    "id": "res-splash-screen",
+    "terms": [
+      "Android splash screen",
+      "Çift açılış ekranı",
+      "Double splash screen"
+    ],
+    "title_tr": "Android · Çift açılış ekranı",
+    "title_en": "Android · Double splash screen",
+    "check_tr": "Sistem açılışından sonra özel başlangıç etkinliğinin de gösterilip gösterilmediğini incele.",
+    "check_en": "Check whether a custom splash activity follows the system splash.",
+    "commands": [
+      "Android Studio → splash screen"
+    ],
+    "verify_tr": "Ana içeriğe tek başlangıç geçişi olsun.",
+    "verify_en": "A single launch transition leads into main content.",
+    "url": "https://developer.android.com/develop/ui/views/launch/splash-screen"
+  },
+  {
+    "id": "res-apk-splits",
+    "terms": [
+      "Android apk splits",
+      "Beklenenden fazla APK",
+      "Unexpected APK count"
+    ],
+    "title_tr": "Android · Beklenenden fazla APK",
+    "title_en": "Android · Unexpected APK count",
+    "check_tr": "Bölünmüş çıktı boyutlarını ve evrensel derleme seçeneğini birlikte say.",
+    "check_en": "Count split dimensions and the optional universal output.",
+    "commands": [
+      "Android Studio → apk splits"
+    ],
+    "verify_tr": "Üretilen APK listesi hedef dağıtım kümesiyle eşleşsin.",
+    "verify_en": "Generated APKs correspond to the planned delivery set.",
+    "url": "https://developer.android.com/build/configure-apk-splits"
+  },
+  {
+    "id": "res-build-speed",
+    "terms": [
+      "Android build speed",
+      "Derleme çok uzun",
+      "Build takes too long"
+    ],
+    "title_tr": "Android · Derleme çok uzun",
+    "title_en": "Android · Build takes too long",
+    "check_tr": "Mevcut derleme çözümlemesinde yapılandırma ve görev maliyetlerini ayır.",
+    "check_en": "Separate configuration cost from task execution in an existing build report.",
+    "commands": [
+      "Android Studio → build speed"
+    ],
+    "verify_tr": "Benzer artımlı derlemede yavaş aşama süre hedefini karşılasın.",
+    "verify_en": "The slow phase meets its budget on a comparable incremental build.",
+    "url": "https://developer.android.com/build/optimize-your-build"
+  },
+  {
+    "id": "res-apk-analyzer",
+    "terms": [
+      "Android apk analyzer",
+      "APK boyutu arttı",
+      "APK size increased"
+    ],
+    "title_tr": "Android · APK boyutu arttı",
+    "title_en": "Android · APK size increased",
+    "check_tr": "İki çıktıda kaynak, DEX ve yerel kitaplık boyut farklarını karşılaştır.",
+    "check_en": "Compare resource, DEX and native library deltas across two artifacts.",
+    "commands": [
+      "Android Studio → apk analyzer"
+    ],
+    "verify_tr": "Toplam artış belirli dosya gruplarıyla açıklanabilsin.",
+    "verify_en": "Specific file groups account for the total growth.",
+    "url": "https://developer.android.com/studio/build/apk-analyzer"
+  },
+  {
+    "id": "res-module-namespace",
+    "terms": [
+      "Android module namespace",
+      "R sınıfı çözülemiyor",
+      "R class unresolved"
+    ],
+    "title_tr": "Android · R sınıfı çözülemiyor",
+    "title_en": "Android · R class unresolved",
+    "check_tr": "Modülün namespace değerini içe aktarılan R paket adıyla karşılaştır.",
+    "check_en": "Compare the module namespace with the imported R package.",
+    "commands": [
+      "Android Studio → module namespace"
+    ],
+    "verify_tr": "Kaynak başvurusu ilgili modülün R sınıfına çözülsün.",
+    "verify_en": "The resource reference resolves against the owning module's R class.",
+    "url": "https://developer.android.com/build/configure-app-module"
+  },
+  {
+    "id": "mesh-merge-by-distance",
+    "terms": [
+      "Blender merge by distance",
+      "Çift köşe kaldı",
+      "Duplicate vertices remain"
+    ],
+    "title_tr": "Blender · Çift köşe kaldı",
+    "title_en": "Blender · Duplicate vertices remain",
+    "check_tr": "Çakışan noktalar arasındaki mesafeyi birleştirme eşiğiyle kıyasla.",
+    "check_en": "Compare separation of coincident vertices with the merge threshold.",
+    "commands": [
+      "Edit Mode → merge by distance"
+    ],
+    "verify_tr": "Aynı konum tek köşe kullansın, komşu ayrıntılar korunsun.",
+    "verify_en": "Coincident points share one vertex while nearby detail survives.",
+    "url": "https://docs.blender.org/manual/en/5.0/modeling/meshes/editing/mesh/cleanup.html"
+  },
+  {
+    "id": "mesh-extrude-faces",
+    "terms": [
+      "Blender extrude faces",
+      "İç yüzey oluşuyor",
+      "Extrusion creates internal faces"
+    ],
+    "title_tr": "Blender · İç yüzey oluşuyor",
+    "title_en": "Blender · Extrusion creates internal faces",
+    "check_tr": "Bitişik yüzlerin ayrı ayrı mı bölge olarak mı uzatıldığını incele.",
+    "check_en": "Check whether adjacent faces extrude individually or as a region.",
+    "commands": [
+      "Edit Mode → extrude faces"
+    ],
+    "verify_tr": "Ortak kenarda istenmeyen iç duvar kalmasın.",
+    "verify_en": "No unintended internal wall remains along shared edges.",
+    "url": "https://docs.blender.org/manual/en/5.0/modeling/meshes/editing/face/extrude_faces.html"
+  },
+  {
+    "id": "mesh-inset-faces",
+    "terms": [
+      "Blender inset faces",
+      "Çerçeve kalınlığı farklı",
+      "Uneven inset border"
+    ],
+    "title_tr": "Blender · Çerçeve kalınlığı farklı",
+    "title_en": "Blender · Uneven inset border",
+    "check_tr": "Eşit ofset seçeneğiyle nesnenin ölçek eksenlerini karşılaştır.",
+    "check_en": "Compare even offset behavior and object axis scales.",
+    "commands": [
+      "Edit Mode → inset faces"
+    ],
+    "verify_tr": "Panel çerçevesi kenarlarda aynı kalınlıkta olsun.",
+    "verify_en": "The panel frame maintains uniform edge thickness.",
+    "url": "https://docs.blender.org/manual/en/5.0/modeling/meshes/editing/face/inset_faces.html"
+  },
+  {
+    "id": "mesh-bevel-segments",
+    "terms": [
+      "Blender bevel segments",
+      "Pah köşeli",
+      "Faceted bevel"
+    ],
+    "title_tr": "Blender · Pah köşeli",
+    "title_en": "Blender · Faceted bevel",
+    "check_tr": "Kesit parça sayısını pah genişliği ve profil eğrisiyle karşılaştır.",
+    "check_en": "Compare segment count with bevel width and profile curvature.",
+    "commands": [
+      "Edit Mode → bevel segments"
+    ],
+    "verify_tr": "Kenar hedef yakınlıkta düzgün bir yay göstersin.",
+    "verify_en": "The edge forms a smooth arc at the intended viewing distance.",
+    "url": "https://docs.blender.org/manual/en/5.0/modeling/meshes/editing/edge/bevel.html"
+  },
+  {
+    "id": "mesh-loop-cut",
+    "terms": [
+      "Blender loop cut",
+      "Halka kesimi duruyor",
+      "Loop cut stops"
+    ],
+    "title_tr": "Blender · Halka kesimi duruyor",
+    "title_en": "Blender · Loop cut stops",
+    "check_tr": "Kesimin durduğu yerde üçgenleri ve dörtgen dışı yüzleri ara.",
+    "check_en": "Inspect triangles and non-quad faces at the stopping point.",
+    "commands": [
+      "Edit Mode → loop cut"
+    ],
+    "verify_tr": "Kesim beklenen dörtgen şeridi boyunca ilerlesin.",
+    "verify_en": "The cut crosses the intended strip of quads.",
+    "url": "https://docs.blender.org/manual/en/5.0/modeling/meshes/tools/loop.html"
+  },
+  {
+    "id": "mesh-dissolve-edges",
+    "terms": [
+      "Blender dissolve edges",
+      "Kenar silince delik açılıyor",
+      "Deleting edges leaves holes"
+    ],
+    "title_tr": "Blender · Kenar silince delik açılıyor",
+    "title_en": "Blender · Deleting edges leaves holes",
+    "check_tr": "Kenar silme ile yüzü koruyarak çözme sonuçlarını ayır.",
+    "check_en": "Distinguish edge deletion from dissolving edges into the surface.",
+    "commands": [
+      "Edit Mode → dissolve edges"
+    ],
+    "verify_tr": "Gereksiz kenar kalkarken kapalı yüzey korunsun.",
+    "verify_en": "The redundant edge disappears while the surface stays closed.",
+    "url": "https://docs.blender.org/manual/en/5.0/modeling/meshes/editing/mesh/delete.html"
+  },
+  {
+    "id": "mesh-mirror-clipping",
+    "terms": [
+      "Blender mirror clipping",
+      "Simetri çizgisi ayrılıyor",
+      "Mirror seam open"
+    ],
+    "title_tr": "Blender · Simetri çizgisi ayrılıyor",
+    "title_en": "Blender · Mirror seam open",
+    "check_tr": "Aynalama düzlemiyle merkez noktalarının uzaklığını ve birleşme sınırını kıyasla.",
+    "check_en": "Compare center vertex distance to the mirror plane and merge limit.",
+    "commands": [
+      "Edit Mode → mirror clipping"
+    ],
+    "verify_tr": "Orta çizgide iki kabuk tek sürekli yüzey oluştursun.",
+    "verify_en": "The mirrored halves share a continuous center seam.",
+    "url": "https://docs.blender.org/manual/en/5.0/modeling/modifiers/generate/mirror.html"
+  },
+  {
+    "id": "mesh-array-offset",
+    "terms": [
+      "Blender array offset",
+      "Tekrar aralığı değişiyor",
+      "Array spacing varies"
+    ],
+    "title_tr": "Blender · Tekrar aralığı değişiyor",
+    "title_en": "Blender · Array spacing varies",
+    "check_tr": "Göreli adımın nesne kutusu büyüklüğüne bağlılığını incele.",
+    "check_en": "Check how relative offset depends on bounding-box size.",
+    "commands": [
+      "Edit Mode → array offset"
+    ],
+    "verify_tr": "Çit parçaları hedef merkez aralığında sıralansın.",
+    "verify_en": "Fence pieces maintain the required center spacing.",
+    "url": "https://docs.blender.org/manual/en/5.0/modeling/modifiers/generate/array.html"
+  },
+  {
+    "id": "mesh-solidify-thickness",
+    "terms": [
+      "Blender solidify thickness",
+      "Kabuk kendini kesiyor",
+      "Shell intersects itself"
+    ],
+    "title_tr": "Blender · Kabuk kendini kesiyor",
+    "title_en": "Blender · Shell intersects itself",
+    "check_tr": "Kalınlığı dar içbükey bölgelerin boşluğuyla karşılaştır.",
+    "check_en": "Compare thickness against clearance inside tight concave regions.",
+    "commands": [
+      "Edit Mode → solidify thickness"
+    ],
+    "verify_tr": "Kabuk köşelerde karşı yüzeye geçmesin.",
+    "verify_en": "The shell avoids crossing the opposite wall at corners.",
+    "url": "https://docs.blender.org/manual/en/5.0/modeling/modifiers/generate/solidify.html"
+  },
+  {
+    "id": "mesh-subdivision-surface",
+    "terms": [
+      "Blender subdivision surface",
+      "Keskin biçim yuvarlanıyor",
+      "Sharp silhouette softens"
+    ],
+    "title_tr": "Blender · Keskin biçim yuvarlanıyor",
+    "title_en": "Blender · Sharp silhouette softens",
+    "check_tr": "Destek halkalarının köşelere mesafesini ve kenar sertliğini incele.",
+    "check_en": "Inspect support loop spacing and edge crease near corners.",
+    "commands": [
+      "Edit Mode → subdivision surface"
+    ],
+    "verify_tr": "Alt bölüm sonrası amaçlanan sert hat korunsun.",
+    "verify_en": "The intended hard outline survives subdivision.",
+    "url": "https://docs.blender.org/manual/en/5.0/modeling/modifiers/generate/subdivision_surface.html"
+  },
+  {
+    "id": "anim-keyframe-channels",
+    "terms": [
+      "Blender keyframe channels",
+      "Poz kaydedilmiyor",
+      "Pose keys missing"
+    ],
+    "title_tr": "Blender · Poz kaydedilmiyor",
+    "title_en": "Blender · Pose keys missing",
+    "check_tr": "Anahtarlanan kanalları gerçekten değişen dönüşüm bileşenleriyle karşılaştır.",
+    "check_en": "Match keyed channels to the transform components that changed.",
+    "commands": [
+      "Animation → keyframe channels"
+    ],
+    "verify_tr": "İlgili karede konum ve dönüş geri gelsin.",
+    "verify_en": "The keyed frame restores the intended location and rotation.",
+    "url": "https://docs.blender.org/manual/en/5.0/animation/keyframes/introduction.html"
+  },
+  {
+    "id": "anim-f-curve-interpolation",
+    "terms": [
+      "Blender f curve interpolation",
+      "Hareket aniden atlıyor",
+      "Motion steps abruptly"
+    ],
+    "title_tr": "Blender · Hareket aniden atlıyor",
+    "title_en": "Blender · Motion steps abruptly",
+    "check_tr": "Aralıktaki ilk anahtarın sabit enterpolasyon kullanmasını incele.",
+    "check_en": "Inspect the outgoing key's constant interpolation mode.",
+    "commands": [
+      "Animation → f curve interpolation"
+    ],
+    "verify_tr": "İki konum arasındaki hareket beklenen ara değerlere uğrasın.",
+    "verify_en": "Motion includes the intended intermediate values.",
+    "url": "https://docs.blender.org/manual/en/5.0/editors/graph_editor/fcurves/properties.html"
+  },
+  {
+    "id": "anim-cycles-modifier",
+    "terms": [
+      "Blender cycles modifier",
+      "Döngü devam etmiyor",
+      "Curve cycle stops"
+    ],
+    "title_tr": "Blender · Döngü devam etmiyor",
+    "title_en": "Blender · Curve cycle stops",
+    "check_tr": "İlk ve son anahtar dışındaki tekrar ayarlarını incele.",
+    "check_en": "Inspect repeat settings outside the keyed interval.",
+    "commands": [
+      "Animation → cycles modifier"
+    ],
+    "verify_tr": "Son anahtardan sonra amaçlanan periyot yinelensin.",
+    "verify_en": "The intended period repeats beyond the final key.",
+    "url": "https://docs.blender.org/manual/en/5.0/editors/graph_editor/fcurves/modifiers.html"
+  },
+  {
+    "id": "anim-nla-strip",
+    "terms": [
+      "Blender nla strip",
+      "Klip süresi değişti",
+      "NLA clip duration changed"
+    ],
+    "title_tr": "Blender · Klip süresi değişti",
+    "title_en": "Blender · NLA clip duration changed",
+    "check_tr": "Eylem aralığını şerit ölçeği ve tekrar sayısıyla karşılaştır.",
+    "check_en": "Compare the action range with strip scale and repeat count.",
+    "commands": [
+      "Animation → nla strip"
+    ],
+    "verify_tr": "Şerit planlanan karede bitsin.",
+    "verify_en": "The strip ends on the scheduled frame.",
+    "url": "https://docs.blender.org/manual/en/5.0/editors/nla/sidebar.html"
+  },
+  {
+    "id": "anim-track-to",
+    "terms": [
+      "Blender track to",
+      "Nesne ters bakıyor",
+      "Object faces away"
+    ],
+    "title_tr": "Blender · Nesne ters bakıyor",
+    "title_en": "Blender · Object faces away",
+    "check_tr": "İzleme ekseninin işaretini ve yukarı ekseni karşılaştır.",
+    "check_en": "Inspect signed tracking axis and up axis.",
+    "commands": [
+      "Animation → track to"
+    ],
+    "verify_tr": "Modelin ön tarafı hedefi izlesin.",
+    "verify_en": "The model's forward direction follows the target.",
+    "url": "https://docs.blender.org/manual/en/5.0/animation/constraints/tracking/track_to.html"
+  },
+  {
+    "id": "anim-child-of-inverse",
+    "terms": [
+      "Blender child of inverse",
+      "Bağlantıda nesne sıçrıyor",
+      "Parent switch jumps"
+    ],
+    "title_tr": "Blender · Bağlantıda nesne sıçrıyor",
+    "title_en": "Blender · Parent switch jumps",
+    "check_tr": "Ters dönüşümün önceki dünya konumunu dengeleyip dengelemediğini incele.",
+    "check_en": "Check whether the inverse offsets the previous world transform.",
+    "commands": [
+      "Animation → child of inverse"
+    ],
+    "verify_tr": "Ebeveyn geçişinde eldeki eşya yerinde kalsın.",
+    "verify_en": "The held prop stays in place during a parent switch.",
+    "url": "https://docs.blender.org/manual/en/latest/animation/constraints/relationship/child_of.html"
+  },
+  {
+    "id": "anim-ik-pole-target",
+    "terms": [
+      "Blender ik pole target",
+      "Diz ters bükülüyor",
+      "Knee bends backward"
+    ],
+    "title_tr": "Blender · Diz ters bükülüyor",
+    "title_en": "Blender · Knee bends backward",
+    "check_tr": "Kutup hedefi ve açı yönünü bacağın bükülme düzlemiyle kıyasla.",
+    "check_en": "Compare pole target and angle with the leg's bend plane.",
+    "commands": [
+      "Animation → ik pole target"
+    ],
+    "verify_tr": "Ayak hareketinde diz kararlı biçimde öne bükülsün.",
+    "verify_en": "The knee bends forward consistently through foot movement.",
+    "url": "https://docs.blender.org/manual/en/5.0/animation/constraints/tracking/ik_solver.html"
+  },
+  {
+    "id": "anim-limit-rotation",
+    "terms": [
+      "Blender limit rotation",
+      "Eklem sınırı yanlış",
+      "Rotation limit incorrect"
+    ],
+    "title_tr": "Blender · Eklem sınırı yanlış",
+    "title_en": "Blender · Rotation limit incorrect",
+    "check_tr": "Kısıt uzayını yerel eksenler ve açısal sınırlarla karşılaştır.",
+    "check_en": "Compare constraint space with local axes and angular limits.",
+    "commands": [
+      "Animation → limit rotation"
+    ],
+    "verify_tr": "Eklem izinli açılarda serbest, uçlarda sınırlı olsun.",
+    "verify_en": "The joint moves freely inside its allowed angular interval.",
+    "url": "https://docs.blender.org/manual/en/5.0/animation/constraints/transform/limit_rotation.html"
+  },
+  {
+    "id": "anim-driver-variable",
+    "terms": [
+      "Blender driver variable",
+      "Sürücü değer üretmiyor",
+      "Driver gives no value"
+    ],
+    "title_tr": "Blender · Sürücü değer üretmiyor",
+    "title_en": "Blender · Driver gives no value",
+    "check_tr": "Değişkenin nesne hedefini ve özellik yolunu izleyerek kaynağı doğrula.",
+    "check_en": "Trace the variable target object and property path.",
+    "commands": [
+      "Animation → driver variable"
+    ],
+    "verify_tr": "Hedef özellik girdiyi tanımlı bağıntıyla izlesin.",
+    "verify_en": "The controlled property tracks its input through the expected relationship.",
+    "url": "https://docs.blender.org/manual/en/5.0/animation/drivers/drivers_panel.html"
+  },
+  {
+    "id": "anim-shape-key",
+    "terms": [
+      "Blender shape key",
+      "Yüz ifadesi zayıf",
+      "Weak facial expression"
+    ],
+    "title_tr": "Blender · Yüz ifadesi zayıf",
+    "title_en": "Blender · Weak facial expression",
+    "check_tr": "Anahtar etkisini ve varsa sınırlayıcı köşe grubunu incele.",
+    "check_en": "Inspect shape influence and any restricting vertex group.",
+    "commands": [
+      "Animation → shape key"
+    ],
+    "verify_tr": "Tam etki yalnız hedef yüz bölgesini biçimlendirsin.",
+    "verify_en": "Full influence affects only the intended facial region.",
+    "url": "https://docs.blender.org/manual/en/5.0/animation/shape_keys/introduction.html"
+  },
+  {
+    "id": "shader-metallic",
+    "terms": [
+      "Blender metallic",
+      "Metal plastik gibi",
+      "Metal looks plastic"
+    ],
+    "title_tr": "Blender · Metal plastik gibi",
+    "title_en": "Blender · Metal looks plastic",
+    "check_tr": "Metallic kanalını metal yüzey maskesi ve yansıma ortamıyla kıyasla.",
+    "check_en": "Inspect metallic input against the metal mask and reflection environment.",
+    "commands": [
+      "Shader Editor → metallic"
+    ],
+    "verify_tr": "Metal kısımlar çevre rengini yansıtsın.",
+    "verify_en": "Metal regions reflect the environment visibly.",
+    "url": "https://docs.blender.org/manual/en/5.0/render/shader_nodes/shader/principled.html"
+  },
+  {
+    "id": "shader-roughness",
+    "terms": [
+      "Blender roughness",
+      "Yansıma fazla keskin",
+      "Reflection too sharp"
+    ],
+    "title_tr": "Blender · Yansıma fazla keskin",
+    "title_en": "Blender · Reflection too sharp",
+    "check_tr": "Pürüzlülük değerinin parlaklık haritasıyla ters yorumlanmadığını kontrol et.",
+    "check_en": "Check that glossiness is interpreted inversely to roughness.",
+    "commands": [
+      "Shader Editor → roughness"
+    ],
+    "verify_tr": "Mat alanın ışık lekesi yayvan görünsün.",
+    "verify_en": "Matte areas have broader highlights.",
+    "url": "https://docs.blender.org/manual/en/5.0/render/shader_nodes/shader/principled.html"
+  },
+  {
+    "id": "shader-transmission-weight",
+    "terms": [
+      "Blender transmission weight",
+      "Cam opak",
+      "Glass appears opaque"
+    ],
+    "title_tr": "Blender · Cam opak",
+    "title_en": "Blender · Glass appears opaque",
+    "check_tr": "Geçirgenlik girişini malzeme karışımı ve etkin motorla birlikte incele.",
+    "check_en": "Inspect transmission input, material mixing and active renderer.",
+    "commands": [
+      "Shader Editor → transmission weight"
+    ],
+    "verify_tr": "Camın arkasındaki yüzey beklenen kırılmayla görünsün.",
+    "verify_en": "Geometry behind glass shows the intended refraction.",
+    "url": "https://docs.blender.org/manual/en/5.0/render/shader_nodes/shader/principled.html"
+  },
+  {
+    "id": "shader-subsurface-weight",
+    "terms": [
+      "Blender subsurface weight",
+      "Cilt balmumu gibi",
+      "Skin looks waxy"
+    ],
+    "title_tr": "Blender · Cilt balmumu gibi",
+    "title_en": "Blender · Skin looks waxy",
+    "check_tr": "Saçılma yarıçapını model ölçeği ve yüzey altı ağırlığıyla karşılaştır.",
+    "check_en": "Compare scattering radius against model scale and subsurface weight.",
+    "commands": [
+      "Shader Editor → subsurface weight"
+    ],
+    "verify_tr": "İnce bölgeler ışığı geçirirken yüz ayrıntıları korunsun.",
+    "verify_en": "Thin areas diffuse light while retaining facial detail.",
+    "url": "https://docs.blender.org/manual/en/5.0/render/shader_nodes/shader/principled.html"
+  },
+  {
+    "id": "shader-normal-map-node",
+    "terms": [
+      "Blender normal map node",
+      "Kabartma ters görünüyor",
+      "Normal detail inverted"
+    ],
+    "title_tr": "Blender · Kabartma ters görünüyor",
+    "title_en": "Blender · Normal detail inverted",
+    "check_tr": "Normal verisinin renk uzayıyla haritanın teğet yönünü incele.",
+    "check_en": "Check data color space and tangent convention of the normal texture.",
+    "commands": [
+      "Shader Editor → normal map node"
+    ],
+    "verify_tr": "Çıkıntılar ışık değişiminde çukur gibi görünmesin.",
+    "verify_en": "Raised details keep convex shading under moving light.",
+    "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/displacement/normal_map.html"
+  },
+  {
+    "id": "shader-bump-distance",
+    "terms": [
+      "Blender bump distance",
+      "Yüzey pütürü fazla",
+      "Bump relief excessive"
+    ],
+    "title_tr": "Blender · Yüzey pütürü fazla",
+    "title_en": "Blender · Bump relief excessive",
+    "check_tr": "Yükseklik değişimini Distance ve Strength etkileriyle kıyasla.",
+    "check_en": "Compare height variation with distance and strength controls.",
+    "commands": [
+      "Shader Editor → bump distance"
+    ],
+    "verify_tr": "Yakın planda ince doku biçimi bozmadan seçilsin.",
+    "verify_en": "Fine relief remains visible without overwhelming the form.",
+    "url": "https://docs.blender.org/manual/en/5.0/render/shader_nodes/displacement/bump.html"
+  },
+  {
+    "id": "shader-color-ramp",
+    "terms": [
+      "Blender color ramp",
+      "Geçişte bantlaşma",
+      "Ramp shows bands"
+    ],
+    "title_tr": "Blender · Geçişte bantlaşma",
+    "title_en": "Blender · Ramp shows bands",
+    "check_tr": "Renk duraklarını ve aralarındaki enterpolasyon kipini incele.",
+    "check_en": "Inspect color stops and interpolation between them.",
+    "commands": [
+      "Shader Editor → color ramp"
+    ],
+    "verify_tr": "Sürekli geçişte istenmeyen basamak kalmasın.",
+    "verify_en": "A smooth gradient has no unintended steps.",
+    "url": "https://docs.blender.org/manual/en/4.4/interface/controls/templates/color_ramp.html"
+  },
+  {
+    "id": "shader-noise-texture",
+    "terms": [
+      "Blender noise texture",
+      "Desen ölçeği yanlış",
+      "Noise scale wrong"
+    ],
+    "title_tr": "Blender · Desen ölçeği yanlış",
+    "title_en": "Blender · Noise scale wrong",
+    "check_tr": "Gürültü ölçeğini gelen koordinat aralığıyla karşılaştır.",
+    "check_en": "Compare noise scale to the incoming coordinate range.",
+    "commands": [
+      "Shader Editor → noise texture"
+    ],
+    "verify_tr": "Ahşap deseninin tane aralığı hedef ölçüye uysun.",
+    "verify_en": "Wood grain spacing matches the intended size.",
+    "url": "https://docs.blender.org/manual/en/5.0/render/shader_nodes/textures/noise.html"
+  },
+  {
+    "id": "shader-texture-coordinate",
+    "terms": [
+      "Blender texture coordinate",
+      "Doku hareketle kayıyor",
+      "Texture swims during motion"
+    ],
+    "title_tr": "Blender · Doku hareketle kayıyor",
+    "title_en": "Blender · Texture swims during motion",
+    "check_tr": "Koordinat kaynağının nesneye mi başka bir referansa mı bağlı olduğunu izle.",
+    "check_en": "Trace whether coordinates follow the object or another reference.",
+    "commands": [
+      "Shader Editor → texture coordinate"
+    ],
+    "verify_tr": "Hareket eden yüzeyde desen sabit dursun.",
+    "verify_en": "The pattern stays attached to moving geometry.",
+    "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/input/texture_coordinate.html"
+  },
+  {
+    "id": "shader-material-output",
+    "terms": [
+      "Blender material output",
+      "Malzeme sonucu boş",
+      "Material output empty"
+    ],
+    "title_tr": "Blender · Malzeme sonucu boş",
+    "title_en": "Blender · Material output empty",
+    "check_tr": "Etkin çıkışın motor hedefini ve Surface bağlantısını kontrol et.",
+    "check_en": "Inspect the active output's renderer target and surface link.",
+    "commands": [
+      "Shader Editor → material output"
+    ],
+    "verify_tr": "Seçilen motor amaçlanan yüzey ağını kullansın.",
+    "verify_en": "The selected renderer consumes the intended surface network.",
+    "url": "https://docs.blender.org/manual/en/5.0/render/shader_nodes/output/material.html"
+  },
+  {
+    "id": "render-adaptive-sampling",
+    "terms": [
+      "Blender adaptive sampling",
+      "Gölgeler kumlu",
+      "Noisy shadows"
+    ],
+    "title_tr": "Blender · Gölgeler kumlu",
+    "title_en": "Blender · Noisy shadows",
+    "check_tr": "Gürültü eşiğini örnek üst sınırı ve karanlık alanlarla kıyasla.",
+    "check_en": "Compare noise threshold and sample cap against dark regions.",
+    "commands": [
+      "Properties → adaptive sampling"
+    ],
+    "verify_tr": "Düz gölgelerde rastgele noktalar kabul düzeyinde kalsın.",
+    "verify_en": "Flat shadows stay within the target noise level.",
+    "url": "https://docs.blender.org/manual/en/5.0/render/cycles/render_settings/sampling.html"
+  },
+  {
+    "id": "render-depth-of-field",
+    "terms": [
+      "Blender depth of field",
+      "Odak nesnesi bulanık",
+      "Focus subject blurred"
+    ],
+    "title_tr": "Blender · Odak nesnesi bulanık",
+    "title_en": "Blender · Focus subject blurred",
+    "check_tr": "Odak nesnesi veya mesafesini kamera ile hedef arasındaki uzaklıkla eşleştir.",
+    "check_en": "Match focus object or distance to camera-to-subject spacing.",
+    "commands": [
+      "Properties → depth of field"
+    ],
+    "verify_tr": "Netlik düzlemi konu üzerinden geçsin.",
+    "verify_en": "The plane of focus crosses the intended subject.",
+    "url": "https://docs.blender.org/manual/en/5.0/render/cameras.html"
+  },
+  {
+    "id": "render-focal-length",
+    "terms": [
+      "Blender focal length",
+      "Kadraj aşırı dar",
+      "Camera framing tight"
+    ],
+    "title_tr": "Blender · Kadraj aşırı dar",
+    "title_en": "Blender · Camera framing tight",
+    "check_tr": "Odak uzaklığıyla sensör boyutunun görüş açısına etkisini karşılaştır.",
+    "check_en": "Compare lens length and sensor dimensions against field of view.",
+    "commands": [
+      "Properties → focal length"
+    ],
+    "verify_tr": "Kamera konumu korunurken istenen kompozisyon sığsın.",
+    "verify_en": "The desired composition fits at the chosen camera position.",
+    "url": "https://docs.blender.org/manual/en/5.0/render/cameras.html"
+  },
+  {
+    "id": "render-resolution-percentage",
+    "terms": [
+      "Blender resolution percentage",
+      "Çıktı yarı boyutta",
+      "Output half size"
+    ],
+    "title_tr": "Blender · Çıktı yarı boyutta",
+    "title_en": "Blender · Output half size",
+    "check_tr": "Taban çözünürlüğü etkin çözünürlük yüzdesiyle çarp.",
+    "check_en": "Multiply base dimensions by effective resolution percentage.",
+    "commands": [
+      "Properties → resolution percentage"
+    ],
+    "verify_tr": "Dosya piksel ölçüleri teslim hedefiyle eşleşsin.",
+    "verify_en": "Rendered pixel dimensions match the delivery target.",
+    "url": "https://docs.blender.org/manual/en/5.0/render/output/properties/format.html"
+  },
+  {
+    "id": "render-frame-step",
+    "terms": [
+      "Blender frame step",
+      "Kareler atlanıyor",
+      "Frames skipped"
+    ],
+    "title_tr": "Blender · Kareler atlanıyor",
+    "title_en": "Blender · Frames skipped",
+    "check_tr": "Başlangıç ve bitiş aralığında kare adımını incele.",
+    "check_en": "Inspect the step across the start and end frame range.",
+    "commands": [
+      "Properties → frame step"
+    ],
+    "verify_tr": "Beklenen kare numaralarının tümü dizide yer alsın.",
+    "verify_en": "The image sequence includes each intended frame number.",
+    "url": "https://docs.blender.org/manual/en/5.0/render/output/properties/frame_range.html"
+  },
+  {
+    "id": "render-frame-rate",
+    "terms": [
+      "Blender frame rate",
+      "Video süresi farklı",
+      "Video duration differs"
+    ],
+    "title_tr": "Blender · Video süresi farklı",
+    "title_en": "Blender · Video duration differs",
+    "check_tr": "Kare sayısını etkin saniyelik kare oranına böl.",
+    "check_en": "Divide frame count by effective frames per second.",
+    "commands": [
+      "Properties → frame rate"
+    ],
+    "verify_tr": "Klip süresi kurgu zamanıyla eşleşsin.",
+    "verify_en": "Clip duration matches the edit timeline.",
+    "url": "https://docs.blender.org/manual/en/5.0/render/output/properties/format.html"
+  },
+  {
+    "id": "render-film-transparent",
+    "terms": [
+      "Blender film transparent",
+      "Arka plan siyah",
+      "Black background instead of alpha"
+    ],
+    "title_tr": "Blender · Arka plan siyah",
+    "title_en": "Blender · Black background instead of alpha",
+    "check_tr": "Film saydamlığı ile çıktı biçiminin alfa desteğini birlikte incele.",
+    "check_en": "Compare transparent film with output format alpha support.",
+    "commands": [
+      "Properties → film transparent"
+    ],
+    "verify_tr": "Kaydedilen görüntünün boş alanlarında alfa sıfır olsun.",
+    "verify_en": "Empty rendered regions retain zero alpha in the saved image.",
+    "url": "https://docs.blender.org/manual/en/5.0/render/cycles/render_settings/film.html"
+  },
+  {
+    "id": "render-view-transform",
+    "terms": [
+      "Blender view transform",
+      "Renkler yıkanmış",
+      "Colors look washed out"
+    ],
+    "title_tr": "Blender · Renkler yıkanmış",
+    "title_en": "Blender · Colors look washed out",
+    "check_tr": "Görüntü dönüşümüyle pozlama ve hedef ekranı karşılaştır.",
+    "check_en": "Compare view transform, exposure and target display.",
+    "commands": [
+      "Properties → view transform"
+    ],
+    "verify_tr": "Aynı renk yönetiminde önizleme ve teslim tutarlı görünsün.",
+    "verify_en": "Preview and delivery agree under matching color management.",
+    "url": "https://docs.blender.org/manual/en/5.0/render/color_management/displays_views.html"
+  },
+  {
+    "id": "render-shutter",
+    "terms": [
+      "Blender shutter",
+      "Hareket izi uzun",
+      "Motion trails too long"
+    ],
+    "title_tr": "Blender · Hareket izi uzun",
+    "title_en": "Blender · Motion trails too long",
+    "check_tr": "Obtüratör süresini kare başına yer değiştirmeyle kıyasla.",
+    "check_en": "Compare shutter duration with displacement per frame.",
+    "commands": [
+      "Properties → shutter"
+    ],
+    "verify_tr": "Hareketli ürün ayrıntıları okunur kalsın.",
+    "verify_en": "Product details remain legible in motion.",
+    "url": "https://docs.blender.org/manual/en/5.0/render/cycles/render_settings/motion_blur.html"
+  },
+  {
+    "id": "render-view-layer",
+    "terms": [
+      "Blender view layer",
+      "Koleksiyon renderda eksik",
+      "Collection absent in render"
+    ],
+    "title_tr": "Blender · Koleksiyon renderda eksik",
+    "title_en": "Blender · Collection absent in render",
+    "check_tr": "Etkin görünüm katmanındaki koleksiyon dışlamalarını incele.",
+    "check_en": "Inspect collection exclusions in the active view layer.",
+    "commands": [
+      "Properties → view layer"
+    ],
+    "verify_tr": "Teslim katmanında amaçlanan nesne kümesi bulunsun.",
+    "verify_en": "The delivery layer contains the intended object set.",
+    "url": "https://docs.blender.org/manual/en/5.0/render/layers/introduction.html"
+  }
+]

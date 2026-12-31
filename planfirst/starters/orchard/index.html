@@ -1,0 +1,118 @@
+<!doctype html><html lang="tr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bahçe · Orchard</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<style>
+*{box-sizing:border-box}body{margin:0;display:grid;place-items:center;min-height:100svh;background:#f7f4e3;color:#183c2a;font:600 16px system-ui,sans-serif}main{width:min(96vw,515px,68svh);min-width:min(300px,96vw);padding:10px}header,.line,.keys{display:flex;align-items:center;justify-content:space-between;gap:10px}button{color:inherit;background:white;border:1px solid #d2dac3;padding:9px 14px;font:inherit;border-radius:15px;min-height:44px;cursor:pointer;touch-action:manipulation}
+button:hover{background:#e9f3ce}button:focus-visible,canvas:focus-visible{outline:3px solid #b4491e;outline-offset:2px}h1{font-size:1.65rem;letter-spacing:-.06em;margin:6px 0}.line{font-size:.92rem;margin:10px 0}#lives{color:#b23b22;letter-spacing:2px;font-size:1.1rem}canvas{display:block;width:100%;height:auto;touch-action:none;border-radius:23px;background:#f8de95}#field{position:relative;box-shadow:0 10px 30px #5e54231a;border-radius:23px}
+#menu{position:absolute;bottom:16%;left:8%;right:8%;padding:16px;background:#fffef1f5;text-align:center;border-radius:22px;box-shadow:0 6px 22px #3e362d29}
+#menu h2{font:700 clamp(1.4rem,4vh,2rem) Georgia;margin:0 0 8px;letter-spacing:-.04em}p{font-weight:500;margin:8px auto 14px;max-width:29ch;font-size:.92rem;line-height:1.45}
+#start{color:white;background:#17583c;padding:11px 28px}#start:hover{background:#294535}.keys{margin:10px 0 0}.keys button{flex:1;user-select:none;touch-action:none}.keys button:disabled{opacity:.55;cursor:default}.hint{font-size:.82rem;line-height:1.4;text-align:center;color:#485a47;margin-top:10px}
+</style></head><body><main>
+<header><h1 id="name">Elma Bahçesi</h1><button id="lang">EN</button></header>
+<div class="line"><span id="points"></span><span id="lives"></span><span id="best"></span></div>
+<div id="field"><canvas width="880" height="1000" tabindex="0" aria-label="Elma topla / Catch apples"></canvas>
+<section id="menu" aria-live="polite"><h2 id="title"></h2><p id="tip"></p><button id="start"></button></section></div>
+<div class="keys"><button id="left" aria-label="Sol / Left">←</button><button id="pause"></button><button id="right" aria-label="Sağ / Right">→</button></div>
+<div class="hint" id="hint"></div></main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id), canvas=document.querySelector('canvas'),g=canvas.getContext('2d');
+const bg=document.createElement('canvas');bg.width=880;bg.height=1000;
+g.scale(2,2);
+function oval(x,y,w,h,color,r=0){
+ g.fillStyle=color;g.beginPath();g.ellipse(x,y,w,h,r,0,Math.PI*2);g.fill()
+}
+function path(color,...pts){g.fillStyle=color;g.beginPath();g.moveTo(...pts[0]);for(const p of pts.slice(1))g.lineTo(...p);g.closePath();g.fill()}
+function rect(x,y,w,h,c){g.fillStyle=c;g.fillRect(x,y,w,h)}
+function landscape(){
+ const sky=g.createLinearGradient(0,0,0,370);sky.addColorStop(0,'#9ad2ce');sky.addColorStop(.64,'#fff1b3');sky.addColorStop(1,'#ffd07d');rect(0,0,440,500,sky);
+ oval(320,118,50,50,'#fff5ae');oval(320,118,40,40,'#fffcd5');
+ for(const [x,y] of [[80,115],[215,165],[427,125]])for(let i=0;i<5;i++)oval(x+i*19,y-12*Math.sin(i),29,12,'#fff8dd');
+ oval(338,352,232,135,'#94af72');oval(34,384,272,161,'#759b65');
+ oval(400,417,218,153,'#b7bf61');oval(190,440,328,146,'#d7ce78');
+ for(let i=0;i<14;i++){
+  const x=19+i*33,y=268+Math.sin(i)*27;
+  rect(x-2,y,5,41,'#67402d');oval(x,y,23,25,'#466744');oval(x-6,y-7,17,20,'#728844');
+ }
+ rect(255,258,71,45,'#fff0bb');rect(311,258,20,45,'#d28b53');rect(307,224,8,28,'#fff3ca');
+ path('#b24028',[244,261],[290,225],[339,261]);rect(272,278,16,25,'#614534');rect(299,275,10,13,'#674022');
+ oval(130,406,400,100,'#93b64e');oval(342,464,417,132,'#bbcc58');
+ for(let i=0;i<34;i++){const x=(i*107)%447;const y=334+Math.sin(i/4)*12;rect(x,y,7,31,'#bd8c54');rect(x,y,3,31,'#efc881')}
+ rect(0,350,440,6,'#fff2bf');
+ for(const side of [0,440]){
+  path('#5a4229',[side-41,-20],[side+45,-20],[side+14,362],[side+36,414],[side-36,414],[side-14,362]);
+  for(let j=0;j<9;j++)oval(side+(side?1:-1)*Math.sin(j)*25,j*21,52,39,j%2?'#286145':'#467a3c');
+ }
+ for(let j=0;j<18;j++){let x=j*28;oval(x,5+Math.sin(j)*12,44,45,'#366438');oval(x+6,-10+Math.sin(j)*10,38,42,'#578f42')}
+ oval(215,499,328,96,'#83ae48');oval(198,490,280,70,'#d8b56d');
+ for(let j=0;j<110;j++){let x=(j*79)%441,y=380+Math.sin(j*29)*28;
+  oval(x,y,2,5,j%3?'#658e3a':'#fef5c6',j)}
+ bg.getContext('2d').drawImage(canvas,0,0)
+}
+function apple(x,y,spin=0){
+ g.save();g.translate(x,y);g.rotate(spin);rect(-1,-20,3,13,'#633c24');oval(6,-17,8,4,'#326a32',-.47);
+ const c=g.createRadialGradient(-7,-6,1,1,0,17);c.addColorStop(0,'#ffaf58');c.addColorStop(.52,'#ef4228');c.addColorStop(1,'#ae271e');
+ oval(-5,0,11,14,c,-.2);oval(5,0,11,14,c,.2);oval(-7,-7,3,5,'#fff4d7',.42);g.restore()
+}
+function basket(x){
+ oval(x,467,52,7,'#74512755');path('#703716',[x-46,427],[x+46,427],[x+37,462],[x-37,462]);
+ for(let j=-4;j<=4;j++)path(j%2?'#f2b957':'#cf7a2e',[x+j*9-4,430],[x+j*9+4,430],[x+j*8+4,459],[x+j*8-4,459]);
+ rect(x-48,425,96,8,'#8e451f');rect(x-47,425,94,4,'#ffcd6a');rect(x-40,450,80,5,'#8f502a');rect(x-40,450,80,2,'#f8bd50')
+}
+let tr=true,mode='ready',score=0,best=0,lives=3,x=220,target=220,dir=0,time=0,fall=[],spark=[],next=.32;
+const t=(a,b)=>tr?a:b;
+function labels(){
+ document.documentElement.lang=tr?'tr':'en';el('lang').textContent=t('EN','TR');el('name').textContent=t('Elma Bahçesi','Apple Orchard');
+ el('points').textContent=t('Puan ','Score ')+score;el('best').textContent=t('En iyi ','Best ')+best;
+ el('lives').textContent='♥'.repeat(lives)+'♡'.repeat(3-lives);el('lives').setAttribute('aria-label',lives+t(' can',' lives'));
+ el('menu').hidden=mode==='play';el('pause').disabled=mode!=='play';el('pause').textContent=t('Duraklat','Pause');
+ el('hint').textContent=t('Sepeti sürükle veya ← → kullan. Boşluk tuşuyla duraklat.','Drag the basket or use ← →. Press Space to pause.');
+ el('title').textContent=mode==='over'?t('Hasat bitti','Harvest complete'):mode==='pause'?t('Mola','Paused'):t('İlk hasat','First harvest');
+ el('tip').textContent=mode==='over'?score+t(' elma topladın.',' apples caught.'):t('Elmaları sepete topla. Üçünü kaçırırsan tur biter.','Catch the falling apples. Three misses end the round.');
+ el('start').textContent=mode==='pause'?t('Devam','Resume'):mode==='over'?t('Tekrar oyna','Play again'):t('Başla','Start')
+}
+function start(){
+ if(mode!=='pause'){score=0;lives=3;x=target=220;fall=[];spark=[];time=0;next=.32}
+ mode='play';labels();canvas.focus({preventScroll:true})
+}
+function pause(){dir=0;if(mode==='play'){mode='pause';labels()}}
+function step(dt){
+ if(mode!=='play')return;
+ time+=dt;next-=dt;
+ if(dir)target=x+dir*410*dt;
+ target=Math.max(48,Math.min(392,target));x+=Math.sign(target-x)*Math.min(Math.abs(target-x),dt*650);
+ if(next<=0){fall.push({x:44+352*Math.random(),y:14,v:70+Math.min(130,time*2.5)});next=Math.max(.70,1.38-time*.012)}
+ for(const a of fall){
+  const prev=a.y;a.v+=198*dt;a.y+=a.v*dt;
+  if(prev<412&&a.y>=412&&Math.abs(a.x-x)<49){
+   a.dead=true;score++;best=Math.max(best,score);labels();
+   for(let j=0;j<9;j++)spark.push({x:a.x,y:417,vx:(j-4)*23,vy:-80-Math.random()*90,age:0});
+  }else if(a.y>505){a.dead=true;lives--;if(!lives){mode='over';dir=0}labels();if(!lives)break}
+ }
+ fall=fall.filter(a=>!a.dead);
+ for(const p of spark){p.vy+=480*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.age+=dt}
+ spark=spark.filter(p=>p.age<.52)
+}
+function draw(){
+ g.drawImage(bg,0,0,440,500);
+ if(mode==='ready'){apple(101,164,-.25);apple(328,209,.32);apple(212,87,.26)}
+ for(const a of fall)apple(a.x,a.y,.24*Math.sin(a.y/43));basket(x);
+ for(const p of spark)oval(p.x,p.y,3,3,'#ffef9a')
+}
+let last=0;
+function frame(now){let t=Math.min(.06,(now-last)/1000);last=now;if(mode==='play'){while(t>0){const d=Math.min(t,1/120);step(d);t-=d}draw()}requestAnimationFrame(frame)}
+el('lang').onclick=()=>{tr=!tr;labels()};el('start').onclick=start;el('pause').onclick=pause;
+for(const [id,delta] of [['left',-1],['right',1]]){
+ const b=el(id);b.onpointerdown=e=>{b.setPointerCapture(e.pointerId);dir=delta};b.onlostpointercapture=()=>{dir=0};b.onclick=e=>{if(e.detail===0)target=x+delta*56}
+}
+function aim(e){const r=canvas.getBoundingClientRect();target=(e.clientX-r.left)*440/r.width}
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);aim(e)};
+canvas.onpointermove=e=>{if(canvas.hasPointerCapture(e.pointerId))aim(e)};
+addEventListener('keydown',e=>{
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){dir=e.key==='ArrowLeft'?-1:1;e.preventDefault()}
+ if(e.code==='Space'&&!e.repeat&&e.target.tagName!=='BUTTON'){e.preventDefault();mode==='play'?pause():start()}
+});
+addEventListener('keyup',e=>{if(e.key.startsWith('Arrow'))dir=0});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()});
+addEventListener('blur',pause);landscape();draw();labels();requestAnimationFrame(frame);
+</script></body></html>

@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "atasoy-plan-first": {
+      "command": "/absolute/path/to/.venv/bin/planfirst",
+      "args": [
+        "mcp",
+        "--root", "/absolute/path/to/project",
+        "--state-dir", "/private/path/outside-project",
+        "--memory",
+        "--models", "/private/path/models.json",
+        "--local-only",
+        "--usage-file", "/private/path/trials.csv"
+      ]
+    }
+  }
+}

@@ -1,0 +1,522 @@
+[
+  {
+    "expected": "ip-address",
+    "query": "Ubuntu kablolu ağa bağlanıyor ama neden IP alamıyor?",
+    "release_040": [
+      "ip-address",
+      "ethernet-speed"
+    ],
+    "release_050": [
+      "ip-address",
+      "ethernet-speed"
+    ]
+  },
+  {
+    "expected": "service-startup",
+    "query": "Systemd servisimi her açılışta elle başlatmam gerekiyor, neden?",
+    "release_040": [
+      "systemd-service"
+    ],
+    "release_050": [
+      "systemd-service",
+      "service-startup",
+      "sd-refuse-manual-start"
+    ]
+  },
+  {
+    "expected": "keyboard-layout",
+    "query": "Linux konsolunda Türkçe klavye düzenini nereden kontrol edebilirim?",
+    "release_040": [],
+    "release_050": []
+  },
+  {
+    "expected": "zombie-process",
+    "query": "Linux'ta kapanan program neden hâlâ defunct görünüyor?",
+    "release_040": [
+      "zombie-process"
+    ],
+    "release_050": [
+      "zombie-process"
+    ]
+  },
+  {
+    "expected": "monitor-mode",
+    "query": "X11 altında monitörüm neden 144 Hz yerine 60 Hz çalışıyor?",
+    "release_040": [],
+    "release_050": []
+  },
+  {
+    "expected": "inodes",
+    "query": "Diskte yer var ama yeni dosya açamıyorum, inode bitmiş midir?",
+    "release_040": [
+      "inodes",
+      "disk-space",
+      "noexec-mount"
+    ],
+    "release_050": [
+      "disk-space",
+      "inodes",
+      "journal-size"
+    ]
+  },
+  {
+    "expected": "md-raid",
+    "query": "Linux RAID dizimde hangi disk devreden çıkmış nasıl öğrenirim?",
+    "release_040": [],
+    "release_050": []
+  },
+  {
+    "expected": "locale-missing",
+    "query": "Ubuntu'da Türkçe dilini seçince neden locale uyarısı geliyor?",
+    "release_040": [],
+    "release_050": [
+      "locale-missing",
+      "java-string-equalsignorecase"
+    ]
+  },
+  {
+    "expected": "link-counters",
+    "query": "Linux ağ kartımda hatalı paket sayısını nasıl izlerim?",
+    "release_040": [],
+    "release_050": [
+      "link-counters"
+    ]
+  },
+  {
+    "expected": "usb",
+    "query": "Ubuntu USB belleğimi görmüyor, takıldığını nasıl kontrol ederim?",
+    "release_040": [
+      "usb",
+      "android-usb"
+    ],
+    "release_050": [
+      "usb",
+      "android-usb"
+    ]
+  },
+  {
+    "expected": "gradle-jdk",
+    "query": "Gradle için uygun Java sürümünü nasıl belirlerim?",
+    "release_040": [
+      "gradle-jdk"
+    ],
+    "release_050": [
+      "gradle-jdk",
+      "gradle-wrapper",
+      "gradle-catalog"
+    ]
+  },
+  {
+    "expected": "apk-id",
+    "query": "Yeni APK kurunca eski uygulamamın yanına neden ikinci simge geldi?",
+    "release_040": [
+      "apk-minsdk",
+      "apk-downgrade"
+    ],
+    "release_050": []
+  },
+  {
+    "expected": "docker-arch",
+    "query": "Docker imajım Intel'de çalışırken ARM sunucuda neden açılmıyor?",
+    "release_040": [
+      "docker-exec"
+    ],
+    "release_050": [
+      "docker-port",
+      "docker-exec",
+      "docker-context"
+    ]
+  },
+  {
+    "expected": "docker-port",
+    "query": "Docker konteyneri çalışıyor ama localhost üzerinden neden ulaşamıyorum?",
+    "release_040": [
+      "docker-state"
+    ],
+    "release_050": [
+      "docker-state"
+    ]
+  },
+  {
+    "expected": "pkgconfig-module",
+    "query": "Libcurl kurulu olduğu halde pkg-config neden bulamıyor?",
+    "release_040": [
+      "pkgconfig-module"
+    ],
+    "release_050": [
+      "pkgconfig-module",
+      "glibc-version"
+    ]
+  },
+  {
+    "expected": "apk-debug",
+    "query": "Dağıttığım Android paketinin debuggable özelliğine nereden bakabilirim?",
+    "release_040": [
+      "apk-debug"
+    ],
+    "release_050": [
+      "apk-debug"
+    ]
+  },
+  {
+    "expected": "python-wheel",
+    "query": "Pip indirdiğim whl dosyasına neden geçersiz arşiv diyor?",
+    "release_040": [],
+    "release_050": [
+      "python-wheel"
+    ]
+  },
+  {
+    "expected": "git-eol",
+    "query": "Windows'ta Git neden sürekli LF ve CRLF uyarısı veriyor?",
+    "release_040": [
+      "git-eol",
+      "script-line-endings"
+    ],
+    "release_050": [
+      "git-eol",
+      "script-line-endings"
+    ]
+  },
+  {
+    "expected": "sqlite-health",
+    "query": "SQLite veritabanımın bozulup bozulmadığını nasıl anlarım?",
+    "release_040": [],
+    "release_050": []
+  },
+  {
+    "expected": "java-modules",
+    "query": "Java uygulamam açılırken neden java.sql modülü eksik diyor?",
+    "release_040": [
+      "java-modules",
+      "sql-count"
+    ],
+    "release_050": [
+      "java-modules",
+      "sql-count",
+      "node-syntax"
+    ]
+  },
+  {
+    "expected": "directory-growth",
+    "query": "Linux'ta hangi klasör diski dolduruyor nasıl bulurum?",
+    "release_040": [],
+    "release_050": []
+  },
+  {
+    "expected": "vm-steal",
+    "query": "VPS'te işlemciden kaybettiğim steal süresini nasıl ölçerim?",
+    "release_040": [],
+    "release_050": [
+      "vm-steal",
+      "cpu"
+    ]
+  },
+  {
+    "expected": "calendar-schedule",
+    "query": "Systemd zamanlayıcımın gelecek çalışma tarihlerini nasıl hesaplarım?",
+    "release_040": [
+      "systemd-service"
+    ],
+    "release_050": [
+      "sd-runtime-directory",
+      "systemd-service"
+    ]
+  },
+  {
+    "expected": "strange-names",
+    "query": "Linux'ta aynı görünen iki dosyanın adında gizli karakter var mı?",
+    "release_040": [
+      "strange-names",
+      "sparse-size",
+      "hard-link"
+    ],
+    "release_050": [
+      "hidden-glob",
+      "strange-names",
+      "sparse-size"
+    ]
+  },
+  {
+    "expected": "file-creation-mask",
+    "query": "Bash üzerinden açtığım dosyalara grubum neden yazamıyor?",
+    "release_040": [],
+    "release_050": []
+  },
+  {
+    "expected": "unit-tasks",
+    "query": "Systemd altında çalışan uygulamam görev sınırına mı takılıyor?",
+    "release_040": [
+      "unit-tasks",
+      "filename-limit",
+      "unit-cpu-quota"
+    ],
+    "release_050": [
+      "filename-limit",
+      "unit-tasks",
+      "sd-cpuweight"
+    ]
+  },
+  {
+    "expected": "backup-compare",
+    "query": "Linux'ta yedeğimin kaynakla birebir eşleştiğini nasıl kontrol ederim?",
+    "release_040": [],
+    "release_050": [
+      "backup-compare"
+    ]
+  },
+  {
+    "expected": "gzip-test",
+    "query": "İndirdiğim gzip arşivinin yarıda kesildiğini nasıl anlarım?",
+    "release_040": [],
+    "release_050": []
+  },
+  {
+    "expected": "debian-versions",
+    "query": "Debian'da iki paket sürümünden hangisinin daha güncel olduğunu nasıl öğrenirim?",
+    "release_040": [
+      "debian-versions",
+      "npm-lock"
+    ],
+    "release_050": [
+      "npm-lock",
+      "package-owner",
+      "debian-versions"
+    ]
+  },
+  {
+    "expected": "user-linger",
+    "query": "SSH oturumundan çıkınca kişisel systemd servisim neden kapanıyor?",
+    "release_040": [
+      "systemd-service"
+    ],
+    "release_050": [
+      "systemd-service",
+      "sd-binds-to",
+      "sd-runtime-max-usec"
+    ]
+  },
+  {
+    "expected": "git-submodule",
+    "query": "Git alt modülüm ana deponun beklediği commit'te mi?",
+    "release_040": [
+      "git-submodule",
+      "git-detached",
+      "git-shallow"
+    ],
+    "release_050": [
+      "git-submodule",
+      "git-detached",
+      "git-shallow"
+    ]
+  },
+  {
+    "expected": "pytest-fixture",
+    "query": "Pytest neden fixture kullanırken ScopeMismatch hatası çıkarıyor?",
+    "release_040": [
+      "pytest-fixture"
+    ],
+    "release_050": [
+      "pytest-fixture"
+    ]
+  },
+  {
+    "expected": "compose-path",
+    "query": "Docker Compose override dosyamdaki göreli yol neden başka dizine gidiyor?",
+    "release_040": [
+      "compose-path",
+      "docker-workdir",
+      "node-relative"
+    ],
+    "release_050": [
+      "compose-path",
+      "docker-workdir",
+      "android-lazy"
+    ]
+  },
+  {
+    "expected": "sqlite-snapshot",
+    "query": "SQLite dosyasını taşıyınca en yeni kayıtlar nereye kayboldu?",
+    "release_040": [
+      "sqlite-snapshot"
+    ],
+    "release_050": [
+      "sqlite-snapshot",
+      "sqlite-auto",
+      "godot-saves"
+    ]
+  },
+  {
+    "expected": "sqlite-orphans",
+    "query": "SQLite içinde yabancı anahtarı boşa düşen satırları nasıl bulurum?",
+    "release_040": [
+      "sqlite-orphans"
+    ],
+    "release_050": [
+      "sqlite-orphans"
+    ]
+  },
+  {
+    "expected": "rust-type",
+    "query": "Rust derleyicisi neden String yerine str bekliyor?",
+    "release_040": [],
+    "release_050": [
+      "cmake-config"
+    ]
+  },
+  {
+    "expected": "pytest-root",
+    "query": "Pytest hangi ayar dosyasını okuyor nasıl öğrenebilirim?",
+    "release_040": [
+      "pytest-root"
+    ],
+    "release_050": [
+      "pytest-root"
+    ]
+  },
+  {
+    "expected": "archive-members",
+    "query": "Linux'ta ar ile oluşturduğum kütüphaneye bütün nesneler eklenmiş mi?",
+    "release_040": [],
+    "release_050": []
+  },
+  {
+    "expected": "elf-needed",
+    "query": "ELF programının ihtiyaç duyduğu paylaşımlı kütüphaneleri nasıl listelerim?",
+    "release_040": [
+      "elf-needed"
+    ],
+    "release_050": [
+      "library-cache",
+      "elf-needed",
+      "archive-members"
+    ]
+  },
+  {
+    "expected": "git-root",
+    "query": "Git şu an hangi klasörü depo kökü sayıyor?",
+    "release_040": [
+      "git-root",
+      "git-ignore"
+    ],
+    "release_050": [
+      "git-root",
+      "git-ignore",
+      "git-count-objects"
+    ]
+  },
+  {
+    "expected": "godot-ui",
+    "query": "Godot arayüzüm geniş ekranlı telefonda neden sağa kayıyor?",
+    "release_040": [
+      "web-box",
+      "godot-ui",
+      "godot-version"
+    ],
+    "release_050": [
+      "godot-ui",
+      "web-box",
+      "pci-driver"
+    ]
+  },
+  {
+    "expected": "godot-camera",
+    "query": "Godot oyununda açılışta hangi kameranın etkin olduğunu nasıl anlarım?",
+    "release_040": [
+      "fstab-entry",
+      "godot-saves",
+      "godot-version"
+    ],
+    "release_050": [
+      "fstab-entry",
+      "godot-saves",
+      "godot-camera"
+    ]
+  },
+  {
+    "expected": "web-vh",
+    "query": "Mobil Chrome'da 100vh kullandığım bölümün altı neden kesiliyor?",
+    "release_040": [
+      "web-vh"
+    ],
+    "release_050": [
+      "web-vh"
+    ]
+  },
+  {
+    "expected": "android-a11y",
+    "query": "Compose listemde TalkBack aynı öğeyi neden tekrar seslendiriyor?",
+    "release_040": [
+      "android-a11y"
+    ],
+    "release_050": [
+      "android-a11y"
+    ]
+  },
+  {
+    "expected": "blender-modifiers",
+    "query": "Blender'da modelim render alınca neden önizlemeden farklı şekilleniyor?",
+    "release_040": [
+      "blender-modifiers",
+      "blender-gltf"
+    ],
+    "release_050": [
+      "blender-modifiers",
+      "render-frame-rate",
+      "render-adaptive-sampling"
+    ]
+  },
+  {
+    "expected": "web-shift",
+    "query": "Web sitemde görseller açılınca metinler neden aşağı sıçrıyor?",
+    "release_040": [],
+    "release_050": [
+      "a11y-image",
+      "web-flex",
+      "web-font"
+    ]
+  },
+  {
+    "expected": "web-label",
+    "query": "HTML formunda etikete tıklayınca neden başka kutu etkinleşiyor?",
+    "release_040": [],
+    "release_050": [
+      "forms-checkbox-value"
+    ]
+  },
+  {
+    "expected": "android-insets",
+    "query": "Android'de kaydet butonum neden gezinme çubuğunun altında kalıyor?",
+    "release_040": [
+      "android-insets"
+    ],
+    "release_050": [
+      "android-insets",
+      "app-workmanager-constraints"
+    ]
+  },
+  {
+    "expected": "web-box",
+    "query": "CSS'te padding eklediğim div neden sayfadan taşıyor?",
+    "release_040": [
+      "web-box"
+    ],
+    "release_050": [
+      "web-box",
+      "scroll-scroll-padding-top",
+      "type-overflow-wrap"
+    ]
+  },
+  {
+    "expected": "gradle-catalog",
+    "query": "Gradle neden libs.versions.toml içindeki kütüphane kısaltmamı tanımıyor?",
+    "release_040": [
+      "gradle-catalog",
+      "gradle-modules"
+    ],
+    "release_050": [
+      "gradle-catalog",
+      "gradle-modules"
+    ]
+  }
+]

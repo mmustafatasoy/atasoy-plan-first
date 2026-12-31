@@ -1,0 +1,849 @@
+[
+  {
+    "expected": "sparse-size",
+    "query": "Linux’ta sanal makinenin diski 80 GB görünüyor ama klasörün tamamı 12 GB yer kaplıyor. Hangisi gerçek boyut?",
+    "release_040": [
+      "journal-size",
+      "inodes"
+    ],
+    "release_050": [
+      "sparse-size",
+      "journal-size",
+      "docker-disk"
+    ]
+  },
+  {
+    "expected": "port-conflict",
+    "query": "Kendi bilgisayarımda uygulamayı açarken 8080 zaten kullanımda diyor. Orayı hangi program tutuyor?",
+    "release_040": [],
+    "release_050": [
+      "port-conflict"
+    ]
+  },
+  {
+    "expected": "mount-readonly",
+    "query": "Harici diskteki dosyaları açabiliyorum ama ne adını değiştirebiliyorum ne de yeni klasör açabiliyorum, sadece okunabilir diyor. Neden?",
+    "release_040": [],
+    "release_050": [
+      "mount-readonly"
+    ]
+  },
+  {
+    "expected": "cpu",
+    "query": "Sunucuda kimse yokken bile işlemci yüzde 99’da geziyor, neyin bu kadar yük bindirdiğini nasıl anlarım?",
+    "release_040": [
+      "cpu",
+      "thermal-readings"
+    ],
+    "release_050": [
+      "cpu",
+      "thermal-readings",
+      "sd-cpuweight"
+    ]
+  },
+  {
+    "expected": "command-path",
+    "query": "Programın yenisini kurdum ama terminale adını yazınca hâlâ eskisi açılıyor. Bash nereden çalıştırıyor bunu?",
+    "release_040": [],
+    "release_050": [
+      "command-path",
+      "dns",
+      "bash-checkhash"
+    ]
+  },
+  {
+    "expected": "script-line-endings",
+    "query": "Windows’ta düzenlediğim sh dosyasını Ubuntu’ya attım, ilk satırda bash’in sonunda garip bir M var ve çalışmıyor. Ne olmuş olabilir?",
+    "release_040": [
+      "script-line-endings"
+    ],
+    "release_050": [
+      "script-line-endings",
+      "python-csv-dictreader",
+      "bash-expand-aliases"
+    ]
+  },
+  {
+    "expected": "docker-context",
+    "query": "Docker’da kendi laptopumdaki servisleri görmek istiyorum ama iş yerindeki sunucunun konteynerleri geliyor. Nereye bağlıyım ben?",
+    "release_040": [],
+    "release_050": [
+      "docker-context",
+      "unit-memory",
+      "docker-port"
+    ]
+  },
+  {
+    "expected": "godot-version",
+    "query": "Godot’u güncelledim, simgeye basınca yeni sürüm geliyor ama terminalden açınca eski editör çıkıyor. Neden iki tane var?",
+    "release_040": [
+      "godot-version",
+      "apk-downgrade",
+      "inodes"
+    ],
+    "release_050": [
+      "godot-version",
+      "godot-jitter",
+      "godot-signals"
+    ]
+  },
+  {
+    "expected": "godot-resource",
+    "query": "Godot’ta sahneyi açınca köy tabelası duruyor ama APK kurunca resmin yerinde boşluk var. Paketlerken mi atlıyor?",
+    "release_040": [
+      "inodes",
+      "noexec-mount",
+      "godot-frame"
+    ],
+    "release_050": [
+      "godot-resource",
+      "godot-frame",
+      "g2-animatedsprite2d-speed-scale"
+    ]
+  },
+  {
+    "expected": "sqlite-tables",
+    "query": "SQLite dosyasını açtım, kullanıcılar tablosu yok diyor ama ben onu daha önce oluşturmuştum. Yanlış veritabanına mı bakıyorum?",
+    "release_040": [],
+    "release_050": [
+      "sqlite-tables",
+      "sqlite-auto",
+      "sqlite-orphans"
+    ]
+  },
+  {
+    "expected": "pip-check",
+    "query": "Pip ile bir kütüphaneyi yükselttim, öbürü bu sürümü kabul etmiyor. Başka hangi paketlerde böyle sorun var nasıl anlarım?",
+    "release_040": [],
+    "release_050": [
+      "pip-check",
+      "python-import",
+      "pip-resolve"
+    ]
+  },
+  {
+    "expected": "actions-revision",
+    "query": "GitHub’da son değişikliğim duruyor ama otomatik derlemeden çıkan uygulamada eski kod var. Hangi commit derlenmiş görebilir miyim?",
+    "release_040": [
+      "actions-cancel",
+      "inodes",
+      "noexec-mount"
+    ],
+    "release_050": [
+      "actions-revision",
+      "actions-cancel",
+      "sd-stop-when-unneeded"
+    ]
+  },
+  {
+    "expected": "hidden-glob",
+    "query": "Terminalde yıldızla klasördeki her şeyi listeledim, başında nokta olanlar niye gelmedi?",
+    "release_040": [],
+    "release_050": [
+      "hidden-glob",
+      "bash-globstar",
+      "java-string-codepointat"
+    ]
+  },
+  {
+    "expected": "multibyte-size",
+    "query": "Ç ve ğ yazınca metin hâlâ iki harf ama dosya dört bayt olmuş. Fazladan karakter mi ekliyor?",
+    "release_040": [
+      "multibyte-size"
+    ],
+    "release_050": [
+      "multibyte-size",
+      "sqlite-length",
+      "python-str-find"
+    ]
+  },
+  {
+    "expected": "backup-tree",
+    "query": "Yedeği geri aldım, bazı alt klasörler boş görünüyor. Aslıyla tek tek açmadan karşılaştırabilir miyim?",
+    "release_040": [
+      "backup-tree",
+      "blender-normals",
+      "git-submodule"
+    ],
+    "release_050": [
+      "backup-tree",
+      "find-emptydir",
+      "node-js-path-join"
+    ]
+  },
+  {
+    "expected": "compressed-ram",
+    "query": "Zram için 8 GB ayırdım diye görünüyor ama RAM’de o kadar düşüş olmadı. Gerçekte ne kadar bellek harcıyor?",
+    "release_040": [
+      "compressed-ram",
+      "memory",
+      "unit-memory"
+    ],
+    "release_050": [
+      "compressed-ram",
+      "memory",
+      "unit-memory"
+    ]
+  },
+  {
+    "expected": "cpu-affinity",
+    "query": "Makine 16 çekirdekli, uygulamaya baktığımda sadece 0 ve 1 numaralı çekirdekte çalışmasına izin verilmiş. Nereden kontrol ederim?",
+    "release_040": [],
+    "release_050": [
+      "cpu-affinity",
+      "sd-allowed-cpus",
+      "permissions"
+    ]
+  },
+  {
+    "expected": "uptime-since",
+    "query": "Gece ben uyurken sunucu yeniden başlamış olabilir, en son açıldığı saati öğrenebilir miyim?",
+    "release_040": [
+      "uptime-since"
+    ],
+    "release_050": [
+      "uptime-since",
+      "python-datetime-fromisoformat"
+    ]
+  },
+  {
+    "expected": "java-main",
+    "query": "Java programını jar olarak aldım ama açarken hangi sınıftan başlayacağını bulamıyor. Paketin içinde bu bilgi nerede?",
+    "release_040": [
+      "java-main"
+    ],
+    "release_050": [
+      "java-main",
+      "apt-candidate",
+      "android-duplicates"
+    ]
+  },
+  {
+    "expected": "cmake-cache",
+    "query": "Proje klasörünü başka diske taşıdım, CMake hâlâ eski dizini arıyor. Eski adresi nerede tutuyor?",
+    "release_040": [
+      "cmake-cache",
+      "godot-root",
+      "go-minimum"
+    ],
+    "release_050": [
+      "cmake-cache",
+      "find-boundary",
+      "godot-root"
+    ]
+  },
+  {
+    "expected": "git-sparse",
+    "query": "GitHub’da beş klasör var ama Git ile çekince ikisi geliyor. Sadece belli klasörleri indirecek şekilde mi ayarlanmış?",
+    "release_040": [
+      "inodes",
+      "noexec-mount",
+      "git-sparse"
+    ],
+    "release_050": [
+      "git-sparse",
+      "git-root",
+      "ci-executable"
+    ]
+  },
+  {
+    "expected": "actions-cancel",
+    "query": "GitHub Actions derleme bitmeden yeni kod gönderince ilk çalışmayı iptal ediyor. İkisi niye beraber devam etmiyor?",
+    "release_040": [
+      "actions-cancel",
+      "stopped-process",
+      "actions-workflow"
+    ],
+    "release_050": [
+      "actions-cancel",
+      "stopped-process",
+      "anim-cycles-modifier"
+    ]
+  },
+  {
+    "expected": "python-extras",
+    "query": "Python kütüphanesinin temel kısmı çalışıyor ama Excel desteği için ek kurulum istiyor. Bu özellik pakete dahil değil mi?",
+    "release_040": [],
+    "release_050": [
+      "python-extras",
+      "python-timedelta-seconds",
+      "python-path-suffix"
+    ]
+  },
+  {
+    "expected": "git-tag",
+    "query": "Git’te 1.2 sürümünün etiketini açınca bir önceki değişiklik geliyor. Etiketin hangi kayda bağlı olduğunu nasıl görürüm?",
+    "release_040": [],
+    "release_050": [
+      "git-tag",
+      "git-stash",
+      "git-staged"
+    ]
+  },
+  {
+    "expected": "godot-frame",
+    "query": "Godot oyununda kasabaya girerken tek karede takılıp hemen düzeliyor, o anda neyin vakit aldığını görebilir miyim?",
+    "release_040": [
+      "godot-jitter",
+      "godot-version"
+    ],
+    "release_050": [
+      "godot-frame",
+      "gui-toggle-mode",
+      "godot-jitter"
+    ]
+  },
+  {
+    "expected": "web-flex",
+    "query": "Flex kullandığım ürün kutusunda isim uzayınca sağdaki fiyat ekranın dışına gidiyor. Metin neden daralmıyor?",
+    "release_040": [
+      "web-flex"
+    ],
+    "release_050": [
+      "web-flex",
+      "android-rotation",
+      "app-wake-lock"
+    ]
+  },
+  {
+    "expected": "web-viewport",
+    "query": "Yaptığım site telefonda bilgisayar ekranını küçültmüşüm gibi çıkıyor, yazıları okumak için iki parmakla büyütüyorum. Neresi eksik?",
+    "release_040": [
+      "web-viewport"
+    ],
+    "release_050": [
+      "web-viewport",
+      "default-route",
+      "pci-driver"
+    ]
+  },
+  {
+    "expected": "godot-pause",
+    "query": "Godot oyununu durdurunca menü geliyor ama devam et düğmesi de donuyor. Nasıl oluyor bu?",
+    "release_040": [
+      "godot-pause",
+      "godot-version"
+    ],
+    "release_050": [
+      "godot-pause",
+      "godot-jitter",
+      "godot-frame"
+    ]
+  },
+  {
+    "expected": "web-layers",
+    "query": "Menüye z-index 9999 verdim yine de üstteki reklamın altında açılıyor. Daha ne kadar artırmam gerekiyor?",
+    "release_040": [
+      "web-layers"
+    ],
+    "release_050": [
+      "web-layers"
+    ]
+  },
+  {
+    "expected": "web-container",
+    "query": "Aynı kartı kenar sütununa alınca dar görünüme geçmesini istiyorum ama sadece tarayıcıyı küçültünce değişiyor. Kartın yer aldığı alanı nasıl esas alırım?",
+    "release_040": [
+      "inodes",
+      "backup-compare",
+      "disk-space"
+    ],
+    "release_050": [
+      "web-container",
+      "disk-space",
+      "python-collections-namedtuple"
+    ]
+  },
+  {
+    "expected": "vm-detection",
+    "query": "Kiraladığım Ubuntu sunucunun KVM mi yoksa konteyner mi olduğunu içeriden nasıl anlarım?",
+    "release_040": [],
+    "release_050": [
+      "vm-detection"
+    ]
+  },
+  {
+    "expected": "ethernet-speed",
+    "query": "Modem de bilgisayar da gigabit ama kabloyu takınca bağlantı 100 megabitte kalıyor, nereden bakayım?",
+    "release_040": [
+      "ethernet-speed"
+    ],
+    "release_050": [
+      "ethernet-speed"
+    ]
+  },
+  {
+    "expected": "apt-lock",
+    "query": "Ubuntu'da program indirirken apt kilit başka işlemde diyor, kimin tuttuğunu nasıl görürüm?",
+    "release_040": [
+      "apt-lock"
+    ],
+    "release_050": [
+      "apt-lock",
+      "file-contention"
+    ]
+  },
+  {
+    "expected": "user-quota",
+    "query": "Sunucuda 40 GB boş yer var, sadece benim hesabımla dosya atınca kota dolu diyor. Neden?",
+    "release_040": [
+      "inodes",
+      "journal-size",
+      "disk-space"
+    ],
+    "release_050": [
+      "user-quota",
+      "disk-space",
+      "inodes"
+    ]
+  },
+  {
+    "expected": "default-route",
+    "query": "İki ağ kartı takınca internet gitti, Linux dışarı çıkarken hangi ağ geçidini kullanıyor?",
+    "release_040": [],
+    "release_050": [
+      "default-route"
+    ]
+  },
+  {
+    "expected": "os-version",
+    "query": "Ubuntu sürümüne baktım 24.04 yazıyor ama terminalde 6.8 çıktı, hangisini destek ekibine vereyim?",
+    "release_040": [],
+    "release_050": [
+      "os-version",
+      "terminal-color"
+    ]
+  },
+  {
+    "expected": "radio-block",
+    "query": "Laptopta Bluetooth düğmesi hemen geri kapanıyor, uçak modu açık kalmış olabilir mi?",
+    "release_040": [
+      "radio-block",
+      "gzip-test"
+    ],
+    "release_050": [
+      "radio-block",
+      "gzip-test"
+    ]
+  },
+  {
+    "expected": "clock",
+    "query": "Bilgisayarı açınca saat üç saat geri geliyor, İstanbul ayarını nereden kontrol ederim?",
+    "release_040": [
+      "clock"
+    ],
+    "release_050": [
+      "clock",
+      "python-datetime-fold"
+    ]
+  },
+  {
+    "expected": "python-user-site",
+    "query": "Python paketini kendi hesabıma kurdum, kullanıcı dizinindeki paketler neden listeye girmiyor?",
+    "release_040": [
+      "python-user-site"
+    ],
+    "release_050": [
+      "python-user-site",
+      "python-zip",
+      "python-all"
+    ]
+  },
+  {
+    "expected": "node-syntax",
+    "query": "Node ile açtığım js dosyasında bir parantezi eksik bırakmışım, sunucuyu başlatmadan satırını bulabilir miyim?",
+    "release_040": [],
+    "release_050": [
+      "node-syntax",
+      "node-js-path-extname",
+      "node-get-nodes-in-group"
+    ]
+  },
+  {
+    "expected": "godot-root",
+    "query": "Godot editöründe oyun açılıyor ama terminalden başlatınca bu dizinde proje yok diyor, nerede durmam lazım?",
+    "release_040": [
+      "godot-audio",
+      "godot-frame",
+      "godot-camera"
+    ],
+    "release_050": [
+      "godot-root",
+      "godot-pause",
+      "godot-audio"
+    ]
+  },
+  {
+    "expected": "ci-executable",
+    "query": "Bende çalışan derleme betiğine GitHub Actions izin yok diyor, çalıştırma biti depoya gitmemiş olabilir mi?",
+    "release_040": [
+      "ci-executable",
+      "actions-workflow",
+      "actions-revision"
+    ],
+    "release_050": [
+      "ci-executable",
+      "actions-workflow-dispatch",
+      "gcc-target"
+    ]
+  },
+  {
+    "expected": "git-conflict",
+    "query": "Git'te iki dalı birleştirirken işlem yarıda kaldı, hangi dosyalarda iki tarafın da değişikliği var?",
+    "release_040": [
+      "git-conflict",
+      "git-worktree",
+      "git-diverged"
+    ],
+    "release_050": [
+      "git-conflict",
+      "git-branch-contains",
+      "git-worktree"
+    ]
+  },
+  {
+    "expected": "python-venv",
+    "query": "Terminalde Python'u çalıştırdım ama projenin venv'i yerine sistemdeki kopyayı mı açtım acaba?",
+    "release_040": [
+      "python-venv"
+    ],
+    "release_050": [
+      "python-venv",
+      "python-mock-return-value"
+    ]
+  },
+  {
+    "expected": "node-engine",
+    "query": "npm bir sürü paket kurdu ama Node versiyonu desteklenmiyor diye uyarı verdi, hangi pakete bakayım?",
+    "release_040": [
+      "package-owner",
+      "node-engine",
+      "node-exports"
+    ],
+    "release_050": [
+      "node-engine",
+      "package-owner",
+      "npm-lock"
+    ]
+  },
+  {
+    "expected": "apk-minsdk",
+    "query": "APK benim telefona kuruluyor ama eski tablette Android sürümün yetmiyor diyor, en az kaç istiyor?",
+    "release_040": [
+      "apk-minsdk",
+      "apk-downgrade",
+      "apk-id"
+    ],
+    "release_050": [
+      "apk-minsdk",
+      "apk-downgrade",
+      "gradle-jdk"
+    ]
+  },
+  {
+    "expected": "unit-memory",
+    "query": "Makinede RAM boşken systemd benim servisi hep 512 MB civarında durduruyor, servise özel bir sınır mı var?",
+    "release_040": [
+      "unit-memory",
+      "systemd-service",
+      "memory"
+    ],
+    "release_050": [
+      "unit-memory",
+      "systemd-service",
+      "sd-memory-swap-max"
+    ]
+  },
+  {
+    "expected": "cpu-frequency",
+    "query": "Ubuntu'da işlemci yük altındayken bile düşük GHz gösteriyor, güç tasarrufu mu kısıyor?",
+    "release_040": [
+      "thermal-readings"
+    ],
+    "release_050": [
+      "cpu-frequency",
+      "cpu",
+      "thermal-readings"
+    ]
+  },
+  {
+    "expected": "fifo-file",
+    "query": "Linux'ta adı dosya gibi görünüyor ama türü FIFO, cat deyince neden hiç ilerlemiyor?",
+    "release_040": [
+      "git-detached",
+      "apk-id"
+    ],
+    "release_050": [
+      "fifo-file",
+      "git-cat-file"
+    ]
+  },
+  {
+    "expected": "cross-device",
+    "query": "Uygulama geçici dosyayı ikinci diske taşırken invalid cross-device link diyor, isim değiştirmenin diskle ne ilgisi var?",
+    "release_040": [
+      "cross-device"
+    ],
+    "release_050": [
+      "cross-device",
+      "forms-email-multiple",
+      "disk-space"
+    ]
+  },
+  {
+    "expected": "dpkg-multiarch",
+    "query": "64 bit Ubuntu'da eski bir i386 deb kuramıyorum, dpkg hangi mimarileri kabul ediyor?",
+    "release_040": [],
+    "release_050": [
+      "dpkg-multiarch",
+      "deb-pre-depends",
+      "deb-depends"
+    ]
+  },
+  {
+    "expected": "adjacent-duplicates",
+    "query": "Logda aynı mesaj en az beş defa geçiyor, uniq neden araya başka satır girince tekrarları bulamıyor?",
+    "release_040": [
+      "android-lazy"
+    ],
+    "release_050": [
+      "adjacent-duplicates",
+      "android-lazy",
+      "godot-no-collision"
+    ]
+  },
+  {
+    "expected": "resource-pressure",
+    "query": "CPU yüzde otuzda ama sistem takılıyor, işler RAM veya disk beklerken ne kadar vakit kaybediyor görebilir miyim?",
+    "release_040": [
+      "cpu",
+      "noexec-mount",
+      "inodes"
+    ],
+    "release_050": [
+      "resource-pressure",
+      "unit-cpu-quota",
+      "docker-disk"
+    ]
+  },
+  {
+    "expected": "memory-hotplug",
+    "query": "Sanal sunucuya çalışırken RAM ekledim, Linux yeni kısmı görmüş ama kullanıma almamış olabilir mi?",
+    "release_040": [
+      "vm-steal",
+      "unit-memory",
+      "memory-hotplug"
+    ],
+    "release_050": [
+      "memory-hotplug",
+      "unit-memory",
+      "vm-steal"
+    ]
+  },
+  {
+    "expected": "git-worktree",
+    "query": "Git bir dala geçmeme izin vermiyor, başka bir worktree kullanıyor diyor. O klasörü nasıl bulurum?",
+    "release_040": [
+      "git-worktree",
+      "go-workspace",
+      "git-root"
+    ],
+    "release_050": [
+      "git-worktree",
+      "go-workspace",
+      "git-root"
+    ]
+  },
+  {
+    "expected": "ts-paths",
+    "query": "TypeScript'te @ ile başlayan importlar editörde doğru ama derlenen kodu Node açınca modül bulunamadı diyor, neden?",
+    "release_040": [
+      "kernel-module",
+      "node-format",
+      "python-import"
+    ],
+    "release_050": [
+      "kernel-module",
+      "ts-paths",
+      "python-import"
+    ]
+  },
+  {
+    "expected": "rust-lifetime",
+    "query": "Rust'ta bloğun içinde oluşturduğum değerin referansını dışarıda okuyunca ömrü yetmiyor diyor, hangi satıra bakayım?",
+    "release_040": [
+      "rust-lifetime"
+    ],
+    "release_050": [
+      "rust-lifetime",
+      "rust-moved",
+      "rust-option-unwrap-or"
+    ]
+  },
+  {
+    "expected": "python-requires",
+    "query": "Kütüphane Python 3.10 ile kurulmadı, projenin en az hangi Python sürümünü istediğini nereden öğrenirim?",
+    "release_040": [
+      "python-requires",
+      "python-import"
+    ],
+    "release_050": [
+      "python-requires",
+      "os-version",
+      "python-import"
+    ]
+  },
+  {
+    "expected": "npm-lock",
+    "query": "Bilgisayarda npm install geçiyor ama CI'da package-lock ile package.json birbirini tutmuyor diyor, neyi karşılaştırayım?",
+    "release_040": [
+      "npm-lock",
+      "npm-dev",
+      "apt-lock"
+    ],
+    "release_050": [
+      "npm-lock",
+      "npm-dev",
+      "apt-lock"
+    ]
+  },
+  {
+    "expected": "sqlite-columns",
+    "query": "SQLite tabloda hesaplanan alan var, sütunları listelerken o alan niye görünmüyor?",
+    "release_040": [
+      "inodes",
+      "sqlite-indexes"
+    ],
+    "release_050": [
+      "sqlite-columns",
+      "sqlite-tables",
+      "sqlite-orphans"
+    ]
+  },
+  {
+    "expected": "ts-output",
+    "query": "TypeScript derlemesi index.js dosyasını dist yerine dist/src içine koyuyor, klasör yapısını hangi ayar belirliyor?",
+    "release_040": [
+      "ts-output"
+    ],
+    "release_050": [
+      "ts-output",
+      "go-tags",
+      "sqlite-query"
+    ]
+  },
+  {
+    "expected": "rust-borrow",
+    "query": "Rust'ta listeyi okurken içine eleman ekleyemiyorum, aynı anda iki türlü ödünç aldın diyor. İlk erişim nerede bitiyor?",
+    "release_040": [
+      "rust-borrow",
+      "hard-link",
+      "android-merge"
+    ],
+    "release_050": [
+      "rust-borrow",
+      "rust-iterator-nth",
+      "rust-option-as-ref"
+    ]
+  },
+  {
+    "expected": "a11y-live",
+    "query": "Sepete ürün eklenince sayı değişiyor ama ekran okuyucu haber vermiyor, nasıl kontrol ederim?",
+    "release_040": [
+      "a11y-image",
+      "a11y-live"
+    ],
+    "release_050": [
+      "a11y-live",
+      "a11y-image"
+    ]
+  },
+  {
+    "expected": "godot-jump",
+    "query": "Godot'ta karakter yerde yürüyor ama zıplama tuşu bazen hiç tepki vermiyor, zemin algısını nasıl kontrol edebilirim?",
+    "release_040": [
+      "godot-jump",
+      "godot-missing-input",
+      "godot-no-collision"
+    ],
+    "release_050": [
+      "godot-jump",
+      "godot-missing-input",
+      "godot-no-collision"
+    ]
+  },
+  {
+    "expected": "web-cascade",
+    "query": "Tarayıcı geliştirici ekranında yazdığım CSS rengi çizilmiş, bunun yerine hangi kural uygulanıyor?",
+    "release_040": [
+      "boot-target"
+    ],
+    "release_050": [
+      "web-cascade",
+      "boot-target",
+      "effect-mix-blend-mode"
+    ]
+  },
+  {
+    "expected": "blender-normals",
+    "query": "Blender'da duvarın bir tarafı dışarıdan görünmüyor ama içine girince görünüyor, yüzlerin yönü mü bozulmuş?",
+    "release_040": [
+      "blender-normals",
+      "blender-gltf"
+    ],
+    "release_050": [
+      "blender-normals",
+      "blender-gltf"
+    ]
+  },
+  {
+    "expected": "a11y-focus",
+    "query": "Sitede Tab ile menüde geziyorum ama hangi düğmede olduğumu göremiyorum, odak işareti nereye gitti?",
+    "release_040": [
+      "a11y-focus",
+      "a11y-order"
+    ],
+    "release_050": [
+      "a11y-focus",
+      "a11y-order",
+      "python-user-site"
+    ]
+  },
+  {
+    "expected": "godot-jitter",
+    "query": "Godot'ta oyuncuyu haritanın öbür ucuna ışınlayınca bir an eski konumdan kayıp geliyor, neden?",
+    "release_040": [
+      "godot-resource",
+      "godot-version"
+    ],
+    "release_050": [
+      "godot-jitter",
+      "godot-resource",
+      "godot-saves"
+    ]
+  },
+  {
+    "expected": "godot-area",
+    "query": "Godot'ta oyuncu Area2D'nin içinden geçiyor ama bağladığım sinyal çalışmıyor, ilk neye bakmalıyım?",
+    "release_040": [
+      "godot-no-collision",
+      "godot-area",
+      "godot-delta"
+    ],
+    "release_050": [
+      "godot-no-collision",
+      "godot-area",
+      "godot-delta"
+    ]
+  },
+  {
+    "expected": "blender-origins",
+    "query": "Blender'da kapıyı açmaya çalışınca bütün kanat merkezden dönüyor, dönme noktasını nereden görebilirim?",
+    "release_040": [
+      "blender-origins"
+    ],
+    "release_050": [
+      "blender-origins"
+    ]
+  }
+]

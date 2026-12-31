@@ -1,0 +1,8 @@
+{
+  "domain": "shop.example.com",
+  "https_headers": {
+    "X-Content-Type-Options": "nosniff",
+    "Content-Security-Policy-Report-Only": "default-src 'self'",
+    "Strict-Transport-Security": "max-age=0"
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "roots": "paket uygulama kilit dosya dizin klasor disk servis hizmet sunucu aglar wifi kablosuz kablo baglanti aygit cihaz ekran ekranlar ortam yorumlayici degisken surum komut giris cikis olcek boyut yedek kopya modul mimari islemci islem bellek cekirdek baslik alan site sayfa resim metin kart menü renk secim kullanici sifre surec derleme proje kutuphane yukleme indirme sinif satir sutun tablo kayit sorgu veri indeks donus hareket oyuncu karakter sahne duvar kaynak ses muzik kamera model isik dokunma odak arayuz goruntu kutu liste hata gorev sure adim pencere deger ayar izin saat zaman kod dal degisiklik dalga domain uretim dagitim kurulum sayac test birim grafik yazi akis anahtar girdi program oge konum etiket kare derleyici oyun kitaplik depo bagimlilik guncelleme harf birlestirme kisim destek onbellek cozum saglik kullanim gunluk pil makine kotu git parca yuk dinleme once gecikme oturum yol hedef sayi cizim tus zamanlayici nokta yildiz arkadas jar",
+  "tools": "ubuntu debian linux systemd systemctl journalctl nginx apache docker kubernetes postgres sqlite mysql android git github gitlab python pytest node npm gradle java maven javascript rust cargo golang typescript blender godot unity vscode flutter bash firefox chrome terminal vscode composer cmake glibc dockerfile pipenv wayland networkmanager kotlin adb cli apk sqlite3 pip rpm gcc apt dpkg ufw ssh usb gnu dns",
+  "synonyms": {
+    "servis": [
+      "hizmet",
+      "service"
+    ],
+    "paket": [
+      "package"
+    ],
+    "indeks": [
+      "index",
+      "dizinleme"
+    ],
+    "dosya": [
+      "file"
+    ],
+    "kayit": [
+      "save"
+    ],
+    "surum": [
+      "versiyon",
+      "version",
+      "surumunun",
+      "surumunu",
+      "surumunde",
+      "surumune"
+    ],
+    "uygulama": [
+      "uygulamam",
+      "uygulamayi",
+      "uygulamasinda",
+      "app",
+      "uygulamasi",
+      "uygulamasinin",
+      "uygulamaya"
+    ],
+    "dizin": [
+      "klasor",
+      "folder",
+      "directory"
+    ],
+    "sag": [
+      "saga"
+    ],
+    "sabit": [
+      "sabitlenmiyor",
+      "kalmiyor",
+      "tutunmuyor"
+    ],
+    "tasiyor": [
+      "tasma",
+      "tasiyorlar",
+      "sigmiyor",
+      "sigmadi",
+      "tasiyor",
+      "overflow"
+    ],
+    "bulamiyor": [
+      "bulamiyorum",
+      "bulunamadi",
+      "bulunamiyor",
+      "bulamadi",
+      "bulamadim",
+      "bulamaz",
+      "kayip",
+      "yok",
+      "missing"
+    ],
+    "gorunmuyor": [
+      "goremiyorum",
+      "gozukmuyor",
+      "goremiyor",
+      "gosterilmiyor",
+      "goremiyom",
+      "gozukmedi",
+      "gorulmuyor",
+      "gormuyor"
+    ],
+    "calismiyor": [
+      "calismadi",
+      "baslamiyor",
+      "acilmiyor",
+      "acilmadi",
+      "calismiyo",
+      "calismamakta",
+      "baslatilamadi",
+      "baslamadi",
+      "tepki"
+    ],
+    "cozulmuyor": [
+      "cozemiyor",
+      "cozulemedi",
+      "cozumlenemiyor",
+      "cozumlenemedi",
+      "cozulemiyor"
+    ],
+    "takiliyor": [
+      "takilma",
+      "donuyor",
+      "kilitleniyor",
+      "takildi",
+      "dondu",
+      "donma",
+      "donuyorlar"
+    ],
+    "doldu": [
+      "dolu",
+      "tukendi",
+      "kalmadi",
+      "doluyor",
+      "full"
+    ],
+    "islemci": [
+      "cpu"
+    ],
+    "bellek": [
+      "ram",
+      "memory"
+    ],
+    "alan": [
+      "yer"
+    ],
+    "mimari": [
+      "mimariye",
+      "mimarisi",
+      "architecture"
+    ],
+    "akisi": [
+      "akisim",
+      "akisimi",
+      "akisini",
+      "akislarim",
+      "akisinda",
+      "akis"
+    ],
+    "siliniyor": [
+      "sifirlaniyor",
+      "silindi",
+      "unutuyor",
+      "kayboldu"
+    ],
+    "cihaz": [
+      "aygit",
+      "telefon",
+      "telefonda",
+      "telefonumda"
+    ],
+    "hiz": [
+      "hizli",
+      "hizlaniyor",
+      "hizinda",
+      "hizini",
+      "hizim"
+    ],
+    "sorun": [
+      "problem",
+      "ariza"
+    ],
+    "cokuyor": [
+      "coktu",
+      "cokme",
+      "kapaniyor",
+      "kapanma",
+      "atıyor",
+      "crash",
+      "crashes"
+    ],
+    "izin": [
+      "yetki",
+      "yetkim",
+      "permission",
+      "permissions"
+    ],
+    "yavas": [
+      "yavasladi",
+      "yavasliyor",
+      "yavaslama",
+      "gecikiyor",
+      "slow"
+    ],
+    "derleme": [
+      "derlerken",
+      "derleyici",
+      "derlendiginde",
+      "build"
+    ],
+    "guncelleme": [
+      "guncellerken",
+      "guncellemeyi",
+      "yukseltme",
+      "update",
+      "upgrade"
+    ],
+    "wifi": [
+      "kablosuz",
+      "wireless"
+    ],
+    "veritabani": [
+      "database",
+      "veritabaninda",
+      "veritabanini",
+      "veritabanim"
+    ],
+    "cekirdek": [
+      "cekirdekte",
+      "cekirdegi",
+      "cekirdekli",
+      "cekirdeklerde",
+      "cekirdekler"
+    ],
+    "yedek": [
+      "yedeği",
+      "yedeğin",
+      "yedeğim",
+      "yedeğimi",
+      "yedeğimde",
+      "yedekleme",
+      "yedeklerim",
+      "backup"
+    ],
+    "dugum": [
+      "dugumu",
+      "node2d"
+    ],
+    "kutuphane": [
+      "kutuphanesinin",
+      "kutuphanesi",
+      "kutuphaneyi",
+      "library"
+    ],
+    "destek": [
+      "destegi",
+      "destegini",
+      "destekleyen"
+    ],
+    "disk": [
+      "diski",
+      "diskte",
+      "diskten",
+      "diskteki",
+      "diskimdeki"
+    ],
+    "etiket": [
+      "etiketini",
+      "etiketler",
+      "tag"
+    ],
+    "sayac": [
+      "sayacim",
+      "sayaci"
+    ],
+    "sinif": [
+      "siniftan",
+      "sinifin",
+      "class"
+    ],
+    "okunur": [
+      "okunabilir",
+      "okunuyor"
+    ],
+    "komut": [
+      "komutu",
+      "komutla"
+    ],
+    "resim": [
+      "resmi",
+      "resmin",
+      "resimde",
+      "resmini",
+      "gorsel",
+      "gorseli"
+    ],
+    "klavye": [
+      "keyboard"
+    ],
+    "sinir": [
+      "sinirini",
+      "sinirli",
+      "siniri"
+    ]
+  },
+  "typos": {
+    "ubunut": "ubuntu",
+    "ubutnu": "ubuntu",
+    "ubntu": "ubuntu",
+    "ubundu": "ubuntu",
+    "ubunutu": "ubuntu",
+    "ubuntuu": "ubuntu",
+    "ubutun": "ubuntu",
+    "linuks": "linux",
+    "linuz": "linux",
+    "lunix": "linux",
+    "phyton": "python",
+    "pyhton": "python",
+    "pyton": "python",
+    "pithon": "python",
+    "andriod": "android",
+    "andorid": "android",
+    "githup": "github",
+    "gitub": "github",
+    "githb": "github",
+    "githupda": "github",
+    "dockr": "docker",
+    "doker": "docker",
+    "dokcer": "docker",
+    "gdot": "godot",
+    "godott": "godot",
+    "godot4": "godot",
+    "godad": "godot",
+    "gardle": "gradle",
+    "gradel": "gradle",
+    "graddle": "gradle",
+    "sqllite": "sqlite",
+    "slqite": "sqlite",
+    "javasript": "javascript",
+    "javascipt": "javascript",
+    "ngnix": "nginx",
+    "ubunt": "ubuntu",
+    "sytemd": "systemd",
+    "systmd": "systemd",
+    "sistemclt": "systemctl",
+    "systmctl": "systemctl",
+    "csss": "css",
+    "htlm": "html",
+    "doamin": "domain",
+    "domian": "domain"
+  }
+}

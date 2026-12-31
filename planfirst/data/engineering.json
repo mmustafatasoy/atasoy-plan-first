@@ -1,0 +1,1404 @@
+[
+  {
+    "id": "git-diverged",
+    "terms": [
+      "git diverged",
+      "branches have diverged",
+      "git dallar ayrıştı",
+      "git dal farkı",
+      "git ahead behind"
+    ],
+    "title_tr": "Git dalları iki yönde ayrıştı",
+    "title_en": "Git branches have diverged",
+    "check_tr": "İlk sayı yalnız HEAD’de, ikincisi yalnız karşı daldaki commit’lerdir. Yerel uzak dal kaydı eski olabilir.",
+    "check_en": "The first count belongs only to HEAD and the second only to the comparison ref. A local tracking ref may be stale.",
+    "commands": [
+      "git rev-list --left-right --count HEAD...UPSTREAM"
+    ],
+    "verify_tr": "İki sayı da pozitifse geçmişler ayrışmış. Karşılaştırılan dalı doğrula.",
+    "verify_en": "Confirm the chosen refs. Two positive counts indicate divergence.",
+    "url": "https://git-scm.com/docs/git-rev-list"
+  },
+  {
+    "id": "git-root",
+    "terms": [
+      "git repository root",
+      "git depo kökü",
+      "git yanlış depo",
+      "git show-toplevel",
+      "git nested repo"
+    ],
+    "title_tr": "Git yanlış çalışma ağacını seçiyor",
+    "title_en": "Git resolves an unexpected worktree root",
+    "check_tr": "Sorunlu terminalde çıkan kök yolu editördeki klasörle karşılaştır. İç içe depolar farklı köklere sahip olabilir.",
+    "check_en": "Compare the reported root in the failing shell with the editor folder. Nested repositories may resolve differently.",
+    "commands": [
+      "git rev-parse --show-toplevel"
+    ],
+    "verify_tr": "Dosya ve terminal aynı hedef çalışma ağacında olmalı.",
+    "verify_en": "Confirm the terminal and file belong to the intended worktree.",
+    "url": "https://git-scm.com/docs/git-rev-parse"
+  },
+  {
+    "id": "git-reflog",
+    "terms": [
+      "git reflog",
+      "lost commit",
+      "git kayıp commit",
+      "git commit kayboldu",
+      "git reset sonrası"
+    ],
+    "title_tr": "Git geçmişinde commit kayıp",
+    "title_en": "Local commit disappeared after a branch move",
+    "check_tr": "Yerel HEAD hareketlerini en yeniden eskiye incele. Başka makinedeki hareketler bu günlükte bulunmayabilir.",
+    "check_en": "Inspect recent local HEAD changes newest first. Actions on another machine may be absent.",
+    "commands": [
+      "git reflog show -n 12 --format=%h HEAD"
+    ],
+    "verify_tr": "Aranan kısa kimliği bilinen commit ile eşleştir. Eşleşmeden dalı değiştirme.",
+    "verify_en": "Match the candidate against a known commit before changing any branch.",
+    "url": "https://git-scm.com/docs/git-reflog"
+  },
+  {
+    "id": "git-stash",
+    "terms": [
+      "git stash",
+      "stash show",
+      "stash missing file",
+      "stash dosya eksik",
+      "stash içeriği"
+    ],
+    "title_tr": "Stash kaydında eksik dosya",
+    "title_en": "Inspect a stash for a missing path",
+    "check_tr": "STASH yerine kaydın kimliğini kullan. Komut yalnızca o kayıtta saklanmış izlenmeyen dosyaları da gösterir.",
+    "check_en": "Use the relevant stash identifier. Untracked files appear only if the selected entry saved them.",
+    "commands": [
+      "git stash show --include-untracked --name-only STASH"
+    ],
+    "verify_tr": "Doğru kayıtta beklediğin yolu bul. Başka bir kaydın içeriğiyle karıştırma.",
+    "verify_en": "Verify the exact path belongs to the chosen stash entry.",
+    "url": "https://git-scm.com/docs/git-stash"
+  },
+  {
+    "id": "git-renames",
+    "terms": [
+      "git log follow",
+      "git rename history",
+      "git dosya geçmişi",
+      "git eski dosya adı",
+      "git log rename"
+    ],
+    "title_tr": "Dosya geçmişi ad değişikliğinde kesiliyor",
+    "title_en": "File history stops at a rename",
+    "check_tr": "Tek dosyanın güncel yolunu kullan. Ad değişimi benzerlikten çıkarılır, büyük düzenlemeler eşleşmeyi engelleyebilir.",
+    "check_en": "Use a single current file path. Rename detection relies on similarity and large edits can hide the match.",
+    "commands": [
+      "git log --follow -n 20 --format=%h --name-status -- FILE"
+    ],
+    "verify_tr": "İlgili ad değişimi ve önceki yol aynı geçmişte görünmeli.",
+    "verify_en": "Confirm the rename and earlier path appear in the same trace.",
+    "url": "https://git-scm.com/docs/git-log"
+  },
+  {
+    "id": "git-submodule",
+    "terms": [
+      "git submodule status",
+      "submodule not initialized",
+      "git alt modül",
+      "submodule boş",
+      "submodule commit mismatch"
+    ],
+    "title_tr": "Alt modül sürümü ana projeden farklı",
+    "title_en": "Submodule does not match the parent index",
+    "check_tr": "Satır başındaki eksi ilk kurulumun eksik, artı ise seçili commit’in indeks kaydından farklı olduğunu belirtir.",
+    "check_en": "A leading minus indicates an uninitialized checkout. A plus indicates a commit different from the index.",
+    "commands": [
+      "git submodule status"
+    ],
+    "verify_tr": "İlgili yolun commit’i ana indeksle eşleşmeli ve uyuşmazlık işareti kalmamalı.",
+    "verify_en": "Confirm the expected submodule commit with no mismatch marker.",
+    "url": "https://git-scm.com/docs/git-submodule"
+  },
+  {
+    "id": "git-worktree",
+    "terms": [
+      "git worktree",
+      "already checked out",
+      "branch in use",
+      "git dal kullanımda",
+      "git çalışma ağacı"
+    ],
+    "title_tr": "Git dalı başka çalışma ağacında açık",
+    "title_en": "Branch is checked out in another worktree",
+    "check_tr": "Her worktree satırının altındaki branch kaydına bak. Aynı deponun başka klasörü dalı kullanabilir.",
+    "check_en": "Pair each worktree path with its branch record. A second checkout may already own the branch.",
+    "commands": [
+      "git worktree list --porcelain"
+    ],
+    "verify_tr": "Hedef dalın hangi klasöre bağlı olduğunu yol ve dal adıyla doğrula.",
+    "verify_en": "Verify which checkout is attached to the requested branch.",
+    "url": "https://git-scm.com/docs/git-worktree"
+  },
+  {
+    "id": "git-attributes",
+    "terms": [
+      "git check-attr",
+      "gitattributes diff",
+      "git binary diff",
+      "git öznitelik",
+      "git metin ikili"
+    ],
+    "title_tr": "Git metin dosyasını ikili olarak gösteriyor",
+    "title_en": "Git renders a text file as binary",
+    "check_tr": "diff değeri unset ise yol için metin farkı kapalıdır. unspecified ise içerik algılamasını da incele.",
+    "check_en": "An unset diff attribute disables textual diffs for that path. If unspecified, inspect content detection too.",
+    "commands": [
+      "git check-attr diff -- FILE"
+    ],
+    "verify_tr": "Beklenen dosyada öznitelik kuralı ve fark görünümü aynı politikayı izlemeli.",
+    "verify_en": "Check that the effective attribute and diff view agree for this file.",
+    "url": "https://git-scm.com/docs/git-check-attr"
+  },
+  {
+    "id": "git-tag",
+    "terms": [
+      "git tag commit",
+      "git release tag",
+      "git etiket kimliği",
+      "git etiket yanlış",
+      "annotated tag commit"
+    ],
+    "title_tr": "Sürüm etiketi beklenmeyen commit’e gidiyor",
+    "title_en": "Release tag points to an unexpected commit",
+    "check_tr": "TAG yerine yerel etiket adını kullan. Açıklamalı etiketin kendi nesne kimliği hedef commit’ten farklı olabilir.",
+    "check_en": "Replace TAG with the local tag name. An annotated tag object can have a different ID from its target commit.",
+    "commands": [
+      "git rev-parse --verify 'refs/tags/TAG^{commit}'"
+    ],
+    "verify_tr": "Çözümlenen commit’i derleme kaydındaki kaynak kimliğiyle karşılaştır.",
+    "verify_en": "Match the resolved commit with the release build record.",
+    "url": "https://git-scm.com/docs/git-rev-parse"
+  },
+  {
+    "id": "git-sparse",
+    "terms": [
+      "git sparse-checkout",
+      "sparse checkout missing",
+      "git eksik klasör",
+      "git seyrek",
+      "git sparse list"
+    ],
+    "title_tr": "Git çalışma ağacında bazı dizinler eksik",
+    "title_en": "Tracked directories are absent from a sparse checkout",
+    "check_tr": "Etkin dizin veya desen seçimini eksik yolla karşılaştır. Seyrek seçim devre dışıysa başka neden ara.",
+    "check_en": "Compare selected directories or patterns against the missing path. If sparse mode is disabled, investigate another cause.",
+    "commands": [
+      "git sparse-checkout list"
+    ],
+    "verify_tr": "Eksik dizinin seçim kapsamında olup olmadığını belirle.",
+    "verify_en": "Establish whether the missing directory falls inside the selected subset.",
+    "url": "https://git-scm.com/docs/git-sparse-checkout"
+  },
+  {
+    "id": "pip-editable",
+    "terms": [
+      "pip editable",
+      "pip list -e",
+      "python düzenlenebilir",
+      "pip yerel kaynak",
+      "editable project location"
+    ],
+    "title_tr": "Python yerel paket düzenlemelerini görmüyor",
+    "title_en": "Edits to a local package have no effect",
+    "check_tr": "Düzenlenebilir kurulumun yolunu açık kaynak klasörüyle karşılaştır. Aynı projenin farklı kopyaları olabilir.",
+    "check_en": "Compare the editable project location against the open source tree. Several clones may exist.",
+    "commands": [
+      "python3 -B -m pip --disable-pip-version-check list --editable"
+    ],
+    "verify_tr": "Etkin ortamda proje yolu düzenlenen kopyayı göstermeli.",
+    "verify_en": "Confirm the active environment points to the edited checkout.",
+    "url": "https://pip.pypa.io/en/stable/cli/pip_list/"
+  },
+  {
+    "id": "pip-resolve",
+    "terms": [
+      "resolutionimpossible",
+      "pip resolver",
+      "pip çözümleme",
+      "pip sürümler uyuşmuyor",
+      "pip conflicting dependencies"
+    ],
+    "title_tr": "Pip kurulum için ortak sürüm bulamıyor",
+    "title_en": "Pip cannot resolve a compatible installation",
+    "check_tr": "Hata özetinde aynı bağımlılığa uygulanan sürüm aralıklarını kesiştir. Tam sürüme sabitlenen girdileri ayır.",
+    "check_en": "Intersect the ranges imposed on the same dependency in the error summary. Identify exact pins.",
+    "commands": [
+      "Editor · pip · ResolutionImpossible · The conflict is caused by"
+    ],
+    "verify_tr": "Seçilen sürüm, yürürlükteki tüm koşulları aynı anda karşılamalı.",
+    "verify_en": "The candidate must satisfy every applicable constraint at once.",
+    "url": "https://pip.pypa.io/en/stable/topics/dependency-resolution/"
+  },
+  {
+    "id": "pip-tags",
+    "terms": [
+      "unsupported wheel",
+      "not a supported wheel",
+      "pip platform etiketi",
+      "wheel uyumsuz",
+      "wheel abi"
+    ],
+    "title_tr": "Wheel hedef sistemle uyumsuz",
+    "title_en": "Wheel tags do not match the target",
+    "check_tr": "Wheel adının son üç alanını hedef yorumlayıcı, ABI ve platform özellikleriyle karşılaştır. Yalnızca dosya adına yeni ad vermek uyum sağlamaz.",
+    "check_en": "Compare the final three filename fields with the interpreter, ABI and platform. Renaming a file cannot make binaries compatible.",
+    "commands": [
+      "Editor · WHEEL_FILENAME · Python tag · ABI tag · Platform tag"
+    ],
+    "verify_tr": "Desteklenen etiket birleşimlerinden en az biri pakette yer almalı.",
+    "verify_en": "At least one tag combination must be supported by the target runtime.",
+    "url": "https://packaging.python.org/en/latest/specifications/platform-compatibility-tags/"
+  },
+  {
+    "id": "python-requires",
+    "terms": [
+      "requires-python",
+      "requires a different python",
+      "python sürüm sınırı",
+      "paket python sürümü",
+      "python version requirement"
+    ],
+    "title_tr": "Paket Python sürümünü reddediyor",
+    "title_en": "Package rejects the active Python version",
+    "check_tr": "Kurulacak sürümün bildirdiği alt ve üst sınırları yorumlayıcı sürümüyle karşılaştır. Derleyici ortamı farklı olabilir.",
+    "check_en": "Compare the release's declared bounds with the interpreter version. The build environment may differ.",
+    "commands": [
+      "python3 --version",
+      "Editor · pyproject.toml · project.requires-python"
+    ],
+    "verify_tr": "Kurulum yapan yorumlayıcı belirtilen aralıkta olmalı.",
+    "verify_en": "Verify the interpreter doing the installation lies within the supported range.",
+    "url": "https://packaging.python.org/en/latest/guides/writing-pyproject-toml/"
+  },
+  {
+    "id": "python-backend",
+    "terms": [
+      "backendunavailable",
+      "build-backend",
+      "python derleme arka ucu",
+      "pyproject build-system",
+      "python yapı bağımlılığı"
+    ],
+    "title_tr": "Python paketinin derleme arka ucu bulunamadı",
+    "title_en": "Python build backend cannot be loaded",
+    "check_tr": "Arka uç modülünü sağlayan dağıtımın derleme bağımlılıklarında bulunduğunu denetle. Uygulama bağımlılıkları ayrı yüklenebilir.",
+    "check_en": "Check whether build requirements provide the named backend module. Runtime dependencies can be installed separately.",
+    "commands": [
+      "Editor · pyproject.toml · build-system.requires · build-system.build-backend"
+    ],
+    "verify_tr": "Yalıtılmış derleme ortamı seçilen arka ucu yükleyebilmeli.",
+    "verify_en": "Verify the isolated build environment can load the selected backend.",
+    "url": "https://packaging.python.org/en/latest/guides/writing-pyproject-toml/"
+  },
+  {
+    "id": "python-extras",
+    "terms": [
+      "python extras",
+      "optional-dependencies",
+      "python isteğe bağlı",
+      "pip ek bağımlılık",
+      "does not provide the extra"
+    ],
+    "title_tr": "Python paketinin ek özelliği eksik",
+    "title_en": "A Python package extra is missing",
+    "check_tr": "İstenen ek grup adını o sürümün sunduğu anahtarlarla eşleştir. Temel kurulum tüm ekleri içermez.",
+    "check_en": "Match the requested extra against the keys offered by that release. A base install may omit optional features.",
+    "commands": [
+      "Editor · pyproject.toml · project.optional-dependencies"
+    ],
+    "verify_tr": "Tanımlı grup seçilmeli ve ilgili özelliğin bağımlılıkları bulunmalı.",
+    "verify_en": "Verify the selected group exists and its feature dependencies are available.",
+    "url": "https://packaging.python.org/en/latest/guides/writing-pyproject-toml/"
+  },
+  {
+    "id": "pytest-discovery",
+    "terms": [
+      "pytest no tests collected",
+      "pytest collected 0",
+      "pytest test bulmuyor",
+      "pytest testpaths",
+      "pytest keşif"
+    ],
+    "title_tr": "Pytest hiçbir test bulamadı",
+    "title_en": "Pytest collected no tests",
+    "check_tr": "Başlangıç diziniyle dosya ve fonksiyon kalıplarını karşılaştır. Varsayılan dosya adları test_ ile başlar veya _test.py ile biter.",
+    "check_en": "Compare the starting directory with filename and function patterns. Default test files match test_*.py or *_test.py.",
+    "commands": [
+      "Editor · pytest configuration · testpaths · python_files · python_functions"
+    ],
+    "verify_tr": "Toplama raporunda beklenen test düğümü görünmeli.",
+    "verify_en": "Confirm the expected test node appears in the collection report.",
+    "url": "https://docs.pytest.org/en/stable/explanation/goodpractices.html"
+  },
+  {
+    "id": "pytest-fixture",
+    "terms": [
+      "scopemismatch",
+      "pytest fixture scope",
+      "pytest kapsam",
+      "fixture ömrü",
+      "pytest shared state"
+    ],
+    "title_tr": "Pytest fixture ömrü bağımlılıkla uyuşmuyor",
+    "title_en": "Pytest fixture scopes conflict",
+    "check_tr": "Bağımlılık zincirini izle. Oturum boyu yaşayan fixture, yalnızca tek test süresince var olan bir fixture’a dayanamaz.",
+    "check_en": "Trace the dependency chain. A session fixture cannot depend on a fixture available only for one test function.",
+    "commands": [
+      "Editor · conftest.py · pytest.fixture · scope"
+    ],
+    "verify_tr": "Tüm bağımlılıklar onları kullanan fixture kadar uzun süre kullanılabilir olmalı.",
+    "verify_en": "Each dependency must remain available for the lifetime of its consumer.",
+    "url": "https://docs.pytest.org/en/stable/how-to/fixtures.html"
+  },
+  {
+    "id": "pytest-skip",
+    "terms": [
+      "pytest skipif",
+      "pytest skipped",
+      "pytest test atlanıyor",
+      "pytest atlanan test",
+      "pytest mark skip"
+    ],
+    "title_tr": "Pytest bir testi sessizce atlıyor",
+    "title_en": "A pytest case is skipped unexpectedly",
+    "check_tr": "Atlama nedenini gerçek platform ve sürüm bilgisiyle karşılaştır. Sınıfa veya modüle uygulanan işareti de incele.",
+    "check_en": "Compare the recorded reason with the actual platform and version. Check class and module marks too.",
+    "commands": [
+      "Editor · TEST_FILE · pytest.mark.skipif · reason"
+    ],
+    "verify_tr": "Desteklenen ortamda test çalışmalı, diğerinde atlama gerekçesi doğru olmalı.",
+    "verify_en": "The case should run where supported and show the intended reason elsewhere.",
+    "url": "https://docs.pytest.org/en/stable/how-to/skipping.html"
+  },
+  {
+    "id": "pytest-root",
+    "terms": [
+      "pytest rootdir",
+      "pytest configfile",
+      "pytest proje kökü",
+      "pytest ayar dosyası",
+      "pytest wrong root"
+    ],
+    "title_tr": "Pytest farklı yapılandırma dosyası seçiyor",
+    "title_en": "Pytest selects an unexpected configuration file",
+    "check_tr": "Rapor başlığındaki kökü ve seçili dosyayı test yollarıyla karşılaştır. rootdir tek başına Python içe aktarma yolunu değiştirmez.",
+    "check_en": "Compare the header's root and selected configuration with the requested test paths. Rootdir alone does not change Python imports.",
+    "commands": [
+      "Editor · pytest report · rootdir · configfile"
+    ],
+    "verify_tr": "Yerel ve CI raporları hedef proje dosyasını seçmeli.",
+    "verify_en": "Verify local and CI headers select the intended project configuration.",
+    "url": "https://docs.pytest.org/en/stable/reference/customize.html"
+  },
+  {
+    "id": "docker-ignore",
+    "terms": [
+      "dockerignore",
+      "docker copy failed",
+      "docker copy bulamıyor",
+      "docker context eksik",
+      "build context missing"
+    ],
+    "title_tr": "Docker COPY kaynak dosyayı bulamıyor",
+    "title_en": "Docker COPY cannot see a source file",
+    "check_tr": "Kaynak yolu derleme bağlamına göre çöz. Kullanılan Dockerfile’a özgü dışlama dosyasının önceliğini kontrol et.",
+    "check_en": "Resolve the source from the build context. Check whether a Dockerfile-specific ignore file overrides the root file.",
+    "commands": [
+      "Editor · Build context · .dockerignore · Dockerfile.dockerignore"
+    ],
+    "verify_tr": "Gerekli kaynak bağlam içinde ve etkin dışlama kurallarının dışında olmalı.",
+    "verify_en": "Confirm the source is inside the context and survives the effective ignore rules.",
+    "url": "https://docs.docker.com/build/building/context/"
+  },
+  {
+    "id": "docker-stage",
+    "terms": [
+      "docker target stage",
+      "docker çok aşamalı",
+      "docker aşama adı",
+      "target stage could not be found",
+      "docker multi-stage"
+    ],
+    "title_tr": "Docker yanlış derleme aşamasını hedefliyor",
+    "title_en": "Docker build selects the wrong stage",
+    "check_tr": "Hedef adını FROM satırlarındaki AS adlarıyla karşılaştır. Son aşama ile test aşaması farklı içerik taşıyabilir.",
+    "check_en": "Compare the target name with the aliases declared by FROM and AS. Final and test stages may contain different files.",
+    "commands": [
+      "Editor · Dockerfile · FROM · AS · --target"
+    ],
+    "verify_tr": "Seçilen aşama gerekli çıktıları üretmeli veya önceki aşamadan almalı.",
+    "verify_en": "The selected stage must produce the required artifacts or copy them from a prior stage.",
+    "url": "https://docs.docker.com/build/building/multi-stage/"
+  },
+  {
+    "id": "docker-exec",
+    "terms": [
+      "docker exec form",
+      "entrypoint variable",
+      "docker cmd değişken",
+      "docker değişken açılmıyor",
+      "entrypoint env"
+    ],
+    "title_tr": "ENTRYPOINT değişkeni düz metin olarak alıyor",
+    "title_en": "ENTRYPOINT receives a literal variable name",
+    "check_tr": "JSON dizisi biçiminde kabuk otomatik çalışmaz. Değişkeni kabuğun mu uygulamanın mı yorumlaması gerektiğini belirle.",
+    "check_en": "JSON exec form does not automatically invoke a shell. Determine whether expansion belongs to a shell or the application.",
+    "commands": [
+      "Editor · Dockerfile · ENTRYPOINT · CMD"
+    ],
+    "verify_tr": "Gizli olmayan örnek bir argüman hedef işleme beklenen değerle ulaşmalı.",
+    "verify_en": "Check that a nonsecret sample argument reaches the process as the expected value.",
+    "url": "https://docs.docker.com/reference/dockerfile/"
+  },
+  {
+    "id": "docker-buildarg",
+    "terms": [
+      "docker arg scope",
+      "docker build arg",
+      "docker arg boş",
+      "docker arg kapsamı",
+      "global build argument"
+    ],
+    "title_tr": "Docker ARG aşama içinde boş",
+    "title_en": "Global Docker ARG is unavailable inside a stage",
+    "check_tr": "İlk FROM öncesindeki ARG tanımını ve ilgili aşamanın onu tüketip tüketmediğini incele. Gizli değerleri kaydetme.",
+    "check_en": "Check whether the stage consumes the ARG declared before the first FROM. Avoid recording sensitive values.",
+    "commands": [
+      "Editor · Dockerfile · ARG · FROM · ARG"
+    ],
+    "verify_tr": "Hedef aşamada örnek sürüm argümanı doğru çözülmeli.",
+    "verify_en": "Confirm a sample version argument resolves inside the intended stage.",
+    "url": "https://docs.docker.com/build/building/variables/"
+  },
+  {
+    "id": "docker-workdir",
+    "terms": [
+      "workdirrelativepath",
+      "docker çalışma klasörü",
+      "docker relative workdir",
+      "docker göreli yol",
+      "workdir değişti"
+    ],
+    "title_tr": "Taban imaj değişince çalışma dizini kayıyor",
+    "title_en": "Base image update changes the working directory",
+    "check_tr": "İlk WORKDIR göreliyse başlangıç yolu taban imajdan gelebilir. Önceki mutlak dizini ve sonraki göreli parçaları sırayla izle.",
+    "check_en": "A relative first WORKDIR may depend on the base image. Trace the prior absolute directory and later relative components.",
+    "commands": [
+      "Editor · Dockerfile · FROM · WORKDIR"
+    ],
+    "verify_tr": "Çözümlenen dizin, uygulamanın beklediği dosyaların bulunduğu yol olmalı.",
+    "verify_en": "Verify the resulting directory is where the application expects its files.",
+    "url": "https://docs.docker.com/reference/build-checks/workdir-relative-path/"
+  },
+  {
+    "id": "compose-profiles",
+    "terms": [
+      "compose profiles",
+      "compose profil",
+      "compose servis eksik",
+      "compose service skipped",
+      "compose profile disabled"
+    ],
+    "title_tr": "Compose hizmeti seçili profilde yok",
+    "title_en": "Compose omits a service under the active profiles",
+    "check_tr": "Hizmetin profil adlarını etkin listeyle karşılaştır. Doğrudan adıyla istenen bir hizmetin davranışı farklı olabilir.",
+    "check_en": "Compare the service profiles with the active selection. Explicitly targeting a service can change activation behavior.",
+    "commands": [
+      "Editor · compose.yaml · services · SERVICE · profiles"
+    ],
+    "verify_tr": "Varsayılan ve isteğe bağlı hizmetler beklenen profil koşullarında görünmeli.",
+    "verify_en": "Confirm default and optional services match the intended profile selection.",
+    "url": "https://docs.docker.com/compose/how-tos/profiles/"
+  },
+  {
+    "id": "compose-path",
+    "terms": [
+      "compose override path",
+      "compose göreli yol",
+      "compose yanlış klasör",
+      "compose base file",
+      "compose bind mount"
+    ],
+    "title_tr": "Compose ek dosyası yanlış klasörü bağlıyor",
+    "title_en": "Compose override resolves the wrong host directory",
+    "check_tr": "Birleştirilen dosyalarda göreli yolları varsayılan olarak ilk -f dosyasına göre değerlendir. Proje dizini seçimini kontrol et.",
+    "check_en": "For merged files, resolve relative paths from the first -f file by default. Check for a project directory override.",
+    "commands": [
+      "Editor · Compose · -f · compose.override.yaml · volumes"
+    ],
+    "verify_tr": "Hedef ana makine klasörünün beklenen bağlama yoluyla aynı olduğunu doğrula.",
+    "verify_en": "Verify the resolved host folder matches the intended mount source.",
+    "url": "https://docs.docker.com/compose/how-tos/multiple-compose-files/merge/"
+  },
+  {
+    "id": "actions-cache",
+    "terms": [
+      "actions cache miss",
+      "github cache key",
+      "actions önbellek",
+      "restore-keys",
+      "cache-hit false"
+    ],
+    "title_tr": "Actions önbelleği tam eşleşme bulamıyor",
+    "title_en": "Actions cache misses an exact key",
+    "check_tr": "Birincil anahtarı ve geri dönüş sırasını incele. Kısmi geri yükleme tam eşleşme anlamına gelmez. Dal kapsamını da denetle.",
+    "check_en": "Inspect the primary key and fallback order. A partial restore is not an exact hit. Check branch scope too.",
+    "commands": [
+      "GitHub · Actions · Run · Job · actions/cache"
+    ],
+    "verify_tr": "Aynı kapsam, sürüm ve anahtardaki sonraki uygun çalıştırmada tam eşleşme görülmeli.",
+    "verify_en": "A subsequent eligible run with the same scope, version and key should report an exact hit.",
+    "url": "https://docs.github.com/en/actions/reference/workflows-and-actions/dependency-caching"
+  },
+  {
+    "id": "actions-matrix",
+    "terms": [
+      "actions matrix",
+      "matrix exclude",
+      "github iş matrisi",
+      "actions kombinasyon",
+      "matrix include"
+    ],
+    "title_tr": "Actions matrisinde beklenen iş yok",
+    "title_en": "An expected matrix job is missing",
+    "check_tr": "Eksenlerin birleşimlerini listele. Önce dışlananları, ardından eklenen veya güncellenen birleşimleri incele.",
+    "check_en": "Enumerate the axes, then account for excluded combinations and entries added or adjusted by include.",
+    "commands": [
+      "Editor · workflow YAML · strategy.matrix · exclude · include"
+    ],
+    "verify_tr": "Beklenen işletim sistemi ve sürüm çifti iş listesinde bir kez görünmeli.",
+    "verify_en": "Check the desired OS and version pair appears exactly once in the job list.",
+    "url": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/run-job-variations"
+  },
+  {
+    "id": "actions-cancel",
+    "terms": [
+      "cancel-in-progress",
+      "actions concurrency",
+      "actions run cancelled",
+      "actions otomatik iptal",
+      "github iş iptal"
+    ],
+    "title_tr": "Yeni commit önceki Actions çalışmasını iptal ediyor",
+    "title_en": "New commits cancel a running Actions job",
+    "check_tr": "İki çalıştırmanın grup ifadelerini karşılaştır. Aynı grupta çalışan işi iptal eden ayarı ve varsa koşulunu kontrol et.",
+    "check_en": "Compare the two group expressions. Check the cancellation setting and any condition applying to active runs in that group.",
+    "commands": [
+      "Editor · workflow YAML · concurrency.group · cancel-in-progress"
+    ],
+    "verify_tr": "Yalnızca aynı grupta kalması istenen işler birbirinin yerini almalı.",
+    "verify_en": "Verify independent jobs do not supersede each other across intended group boundaries.",
+    "url": "https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency"
+  },
+  {
+    "id": "node-format",
+    "terms": [
+      "require is not defined in es module scope",
+      "cannot use import statement outside a module",
+      "node esm commonjs",
+      "node modül biçimi",
+      "node mjs cjs"
+    ],
+    "title_tr": "Node aynı dosyayı farklı modül biçiminde açıyor",
+    "title_en": "Node loads code under the wrong module system",
+    "check_tr": ".mjs ESM, .cjs CommonJS belirtir. .js için en yakın paket türünü ve Node sürümünü kontrol et.",
+    "check_en": "An .mjs file uses ESM and .cjs uses CommonJS. For .js inspect the nearest package type and Node version.",
+    "commands": [
+      "Editor · FILE extension · nearest package.json · type"
+    ],
+    "verify_tr": "Dosya türü ve kullanılan içe aktarma biçimi aynı yükleyiciyle uyumlu olmalı.",
+    "verify_en": "Confirm the chosen loader supports the source file's module syntax.",
+    "url": "https://nodejs.org/api/packages.html"
+  },
+  {
+    "id": "node-exports",
+    "terms": [
+      "err_package_path_not_exported",
+      "node package exports",
+      "node alt yol",
+      "paket dışa aktarma",
+      "package subpath"
+    ],
+    "title_tr": "Node paket alt yolunu dışa açmıyor",
+    "title_en": "Package subpath is outside the exported API",
+    "check_tr": "İstenen alt yolu ve etkin import veya require koşulunu denetle. Paket içindeki her dosya dışarıdan erişilebilir olmayabilir.",
+    "check_en": "Compare the requested subpath with active import or require conditions. A file can exist without being public.",
+    "commands": [
+      "Editor · PACKAGE · package.json · exports"
+    ],
+    "verify_tr": "İçe aktarma, kurulu sürümün açıkça sunduğu bir girişe çözülmeli.",
+    "verify_en": "The import should resolve through an entry exposed by the installed version.",
+    "url": "https://nodejs.org/api/packages.html"
+  },
+  {
+    "id": "node-relative",
+    "terms": [
+      "node cannot find module",
+      "commonjs require path",
+      "node göreli yol",
+      "require dosya bulamıyor",
+      "node module_not_found"
+    ],
+    "title_tr": "CommonJS yerel modülü yanlış dizinde arıyor",
+    "title_en": "CommonJS cannot resolve a local module",
+    "check_tr": "Nokta ve eğik çizgiyle başlayan yolu çağıran dosyanın konumundan izle. Derlenmiş kopyanın dizini farklı olabilir.",
+    "check_en": "Resolve a dot-slash path from the requiring file. Its emitted copy may reside in another directory.",
+    "commands": [
+      "Editor · CALLER_FILE · require · relative path"
+    ],
+    "verify_tr": "Dağıtılan çağırıcıdan hedef dosyanın gerçek konumuna ulaşılmalı.",
+    "verify_en": "Check that the packaged caller resolves the actual target file.",
+    "url": "https://nodejs.org/api/modules.html"
+  },
+  {
+    "id": "npm-lock",
+    "terms": [
+      "npm ci out of sync",
+      "npm lock mismatch",
+      "npm kilit uyuşmazlığı",
+      "package-lock güncel değil",
+      "npm ci can only install"
+    ],
+    "title_tr": "npm ci paket kilidiyle uyuşmuyor",
+    "title_en": "npm ci rejects the lockfile",
+    "check_tr": "Hata listesindeki paketlerle bildirilen aralıkları karşılaştır. Kilidi üretirken kullanılan bağımlılık çözümleme ayarlarını da kontrol et.",
+    "check_en": "Compare the packages reported against declared ranges. Review dependency resolution flags used to create the lockfile.",
+    "commands": [
+      "Editor · package.json · dependencies · package-lock.json"
+    ],
+    "verify_tr": "Aynı yapılandırmada kilit girdileri tüm doğrudan gereksinimleri karşılamalı.",
+    "verify_en": "The locked dependencies should satisfy all direct requirements under the same settings.",
+    "url": "https://docs.npmjs.com/cli/v11/commands/npm-ci/"
+  },
+  {
+    "id": "npm-dev",
+    "terms": [
+      "npm omit dev",
+      "npm devdependencies missing",
+      "npm geliştirme paketleri",
+      "npm dev paketi yok",
+      "npm production dependencies"
+    ],
+    "title_tr": "Üretim kurulumunda geliştirme aracı yok",
+    "title_en": "Development tool missing after production install",
+    "check_tr": "Eksik araç devDependencies altındaysa kurulumun dev grubunu dışlayıp dışlamadığını kontrol et. Kilit dosyası fiziksel kurulum kanıtı değildir.",
+    "check_en": "Check whether the tool is a devDependency omitted by the install step. A lock entry alone does not establish a local install.",
+    "commands": [
+      "Editor · CI install step · npm · omit · include"
+    ],
+    "verify_tr": "Derleme aşamasında gerekli araç bulunmalı. Üretim içeriği hedeflenen kapsamda kalmalı.",
+    "verify_en": "Verify the build stage has the required tool and the runtime retains its intended scope.",
+    "url": "https://docs.npmjs.com/cli/v11/commands/npm-ci/"
+  },
+  {
+    "id": "npm-script",
+    "terms": [
+      "npm missing script",
+      "npm run script",
+      "npm betik bulunamadı",
+      "npm komut eksik",
+      "missing script build"
+    ],
+    "title_tr": "npm istenen betiği bulamıyor",
+    "title_en": "npm cannot find a requested script",
+    "check_tr": "Seçili paketin scripts anahtarlarını çağrılan adla karşılaştır. Monorepoda kök paketle alt paket farklı betikler sunabilir.",
+    "check_en": "Compare the invoked name with the selected package's scripts keys. A workspace and its root can define different scripts.",
+    "commands": [
+      "Editor · package.json · scripts"
+    ],
+    "verify_tr": "Beklenen paket, çağrılan anahtarı tam adıyla sunmalı.",
+    "verify_en": "Confirm the intended package declares that exact script key.",
+    "url": "https://docs.npmjs.com/cli/v11/commands/npm-run/"
+  },
+  {
+    "id": "npm-workspace",
+    "terms": [
+      "npm workspace",
+      "npm çalışma alanı",
+      "no workspaces found",
+      "npm alt paket",
+      "npm workspaces filter"
+    ],
+    "title_tr": "npm alt paketi çalışma alanında bulamıyor",
+    "title_en": "npm workspace selection misses a nested package",
+    "check_tr": "Kök çalışma alanı desenlerini paket konumuyla, seçici adı da alt paketin name alanıyla karşılaştır.",
+    "check_en": "Match the root workspace patterns against the package path and compare the selector with the nested package name.",
+    "commands": [
+      "Editor · root package.json · workspaces · PACKAGE/package.json · name"
+    ],
+    "verify_tr": "Seçici yalnızca hedef çalışma alanını belirlemeli.",
+    "verify_en": "Verify the selector identifies the intended workspace without selecting siblings.",
+    "url": "https://docs.npmjs.com/cli/v11/using-npm/workspaces/"
+  },
+  {
+    "id": "ts-null",
+    "terms": [
+      "strictnullchecks",
+      "ts18048",
+      "typescript possibly undefined",
+      "typescript boş değer",
+      "typescript null hatası"
+    ],
+    "title_tr": "TypeScript tanımsız olabilecek değeri işaretliyor",
+    "title_en": "TypeScript flags a possibly undefined value",
+    "check_tr": "Başarısız aramada dönen türü ve değeri kullanan kod yolunu incele. Sonucun bulunmadığı durumu da hesaba kat.",
+    "check_en": "Inspect the lookup's return type along the consuming path. Account for the case where no match exists.",
+    "commands": [
+      "Editor · TypeScript diagnostic · expression type · strictNullChecks"
+    ],
+    "verify_tr": "Hem bulunan hem bulunmayan kayıt senaryoları tür denetiminden geçmeli.",
+    "verify_en": "Confirm both matching and missing cases pass type checking.",
+    "url": "https://www.typescriptlang.org/tsconfig/strictNullChecks.html"
+  },
+  {
+    "id": "ts-paths",
+    "terms": [
+      "typescript paths",
+      "tsconfig paths",
+      "typescript takma ad",
+      "typescript alias",
+      "ts path alias"
+    ],
+    "title_tr": "TypeScript yol takma adı çalışırken bulunamıyor",
+    "title_en": "TypeScript alias fails at runtime",
+    "check_tr": "paths eşlemesi derlenen içe aktarma yolunu değiştirmez. Çıktıdaki adı çalışma ortamının veya paketleyicinin eşlemesiyle karşılaştır.",
+    "check_en": "Paths does not rewrite emitted imports. Compare the output specifier with the runtime or bundler mapping.",
+    "commands": [
+      "Editor · tsconfig.json · compilerOptions.paths · emitted import"
+    ],
+    "verify_tr": "Derlenen dosyanın kullandığı yol hedef ortamda çözülebilmeli.",
+    "verify_en": "Verify the deployed runtime resolves the emitted specifier.",
+    "url": "https://www.typescriptlang.org/tsconfig/paths.html"
+  },
+  {
+    "id": "ts-output",
+    "terms": [
+      "typescript outdir",
+      "tsconfig outdir",
+      "typescript çıktı dizini",
+      "typescript dist yolu",
+      "tsc output path"
+    ],
+    "title_tr": "TypeScript çıktısı beklenmeyen alt klasörde",
+    "title_en": "TypeScript emits files under an unexpected directory",
+    "check_tr": "Kaynak dosyanın köke göre yolunu çıktı klasörüne uygula. TypeScript kaynak dizin yapısını koruyabilir.",
+    "check_en": "Map the source path relative to its root into the output directory. TypeScript can preserve the source directory structure.",
+    "commands": [
+      "Editor · tsconfig.json · compilerOptions.outDir · rootDir"
+    ],
+    "verify_tr": "Paketin başlangıç yolu gerçek JavaScript çıktı konumuyla eşleşmeli.",
+    "verify_en": "Confirm the package entry path matches the emitted JavaScript location.",
+    "url": "https://www.typescriptlang.org/tsconfig/outDir.html"
+  },
+  {
+    "id": "sqlite-columns",
+    "terms": [
+      "sqlite no such column",
+      "sqlite sütun eksik",
+      "sqlite table_xinfo",
+      "sqlite generated column",
+      "sqlite gizli sütun"
+    ],
+    "title_tr": "SQLite sütun listesi eksik görünüyor",
+    "title_en": "SQLite column appears absent from schema inspection",
+    "check_tr": "Güvenilir bir kopyada sütun adını ve hidden alanını incele. table_info oluşturulan veya gizli sütunları atlayabilir.",
+    "check_en": "On a trusted snapshot check names and hidden flags. Basic table_info may omit generated or hidden columns.",
+    "commands": [
+      "sqlite3 -readonly -init /dev/null DATABASE 'PRAGMA table_xinfo(\"TABLE\")'"
+    ],
+    "verify_tr": "Beklenen sütunun adı ve türü seçilen tabloyla doğrulanmalı.",
+    "verify_en": "Verify the expected column name and kind in the selected table.",
+    "url": "https://sqlite.org/pragma.html"
+  },
+  {
+    "id": "sqlite-relations",
+    "terms": [
+      "sqlite foreign_key_list",
+      "sqlite ilişki tanımı",
+      "sqlite cascade kuralı",
+      "sqlite on delete",
+      "sqlite parent table"
+    ],
+    "title_tr": "SQLite ilişkisinin silme kuralı belirsiz",
+    "title_en": "Identify a SQLite relationship's delete rule",
+    "check_tr": "Güvenilir bir kopyada alt tablonun başvurduğu tabloyu ve on_delete değerini incele. Kuralı sınamak için kayıt silme.",
+    "check_en": "On a trusted copy inspect the child table's referenced table and on_delete action. Avoid testing by deleting records.",
+    "commands": [
+      "sqlite3 -readonly -init /dev/null DATABASE 'PRAGMA foreign_key_list(\"TABLE\")'"
+    ],
+    "verify_tr": "Doğru sütun çifti için tanımlı davranışı veri değiştirmeden doğrula.",
+    "verify_en": "Confirm the declared action for the intended column pair without changing data.",
+    "url": "https://sqlite.org/pragma.html"
+  },
+  {
+    "id": "sqlite-orphans",
+    "terms": [
+      "sqlite foreign_key_check",
+      "foreign key constraint failed",
+      "sqlite sahipsiz kayıt",
+      "sqlite yabancı anahtar ihlali",
+      "sqlite orphan"
+    ],
+    "title_tr": "SQLite kayıtları üst tabloyla eşleşmiyor",
+    "title_en": "Check a SQLite snapshot for orphaned rows",
+    "check_tr": "Güvenilir bir kopyada yalnızca hedef tabloyu kontrol et. Her sonuç bir ihlali bildirir. Kayıt kimliklerini paylaşma.",
+    "check_en": "Check only the affected table in a trusted snapshot. Each result indicates a violation. Keep row identifiers private.",
+    "commands": [
+      "sqlite3 -readonly -init /dev/null DATABASE 'PRAGMA foreign_key_check(\"TABLE\")'"
+    ],
+    "verify_tr": "Başarılı ve boş sonuç mevcut ihlal göstermemeli. Reddedilmiş yeni satır ayrıca incelenmeli.",
+    "verify_en": "A successful empty result indicates no stored violations there. Inspect rejected input separately.",
+    "url": "https://sqlite.org/pragma.html"
+  },
+  {
+    "id": "sqlite-version",
+    "terms": [
+      "sqlite user_version",
+      "sqlite migration version",
+      "sqlite geçiş sürümü",
+      "sqlite şema sürümü",
+      "sqlite migration mismatch"
+    ],
+    "title_tr": "SQLite uygulama şeması geride görünüyor",
+    "title_en": "SQLite application schema appears outdated",
+    "check_tr": "Uygulama user_version kullanıyorsa güvenilir kopyadan okunan sayıyı beklenen geçiş kaydıyla karşılaştır. Bu SQLite motor sürümü değildir.",
+    "check_en": "If the application uses user_version, compare the value on a trusted copy with its migration record. This number belongs to the application.",
+    "commands": [
+      "sqlite3 -readonly -init /dev/null DATABASE 'PRAGMA user_version'"
+    ],
+    "verify_tr": "Sürüm değeriyle gerçekten var olan şema öğeleri aynı geçişi göstermeli.",
+    "verify_en": "Verify the recorded version and actual schema objects agree with the same migration.",
+    "url": "https://sqlite.org/pragma.html"
+  },
+  {
+    "id": "sqlite-snapshot",
+    "terms": [
+      "sqlite wal",
+      "sqlite kopyada veri eksik",
+      "sqlite son kayıtlar yok",
+      "sqlite backup missing rows",
+      "sqlite wal file"
+    ],
+    "title_tr": "SQLite kopyasında son işlemler eksik",
+    "title_en": "Recent transactions missing from a copied SQLite database",
+    "check_tr": "WAL kullanan açık veritabanında ana dosyayı tek başına kopyalamak onaylanmış değişiklikleri kaçırabilir. Yan dosyaları silme.",
+    "check_en": "Copying only the main file from a live WAL database can omit committed changes. Preserve the original sidecars.",
+    "commands": [
+      "Editor · Backup manifest · DATABASE · DATABASE-wal"
+    ],
+    "verify_tr": "Tutarlı bir yedekte bilinen son işlemin varlığını kaynakla karşılaştır.",
+    "verify_en": "Check the latest known committed transaction against a consistent snapshot.",
+    "url": "https://www.sqlite.org/wal.html"
+  },
+  {
+    "id": "sqlite-query",
+    "terms": [
+      "sqlite explain query plan",
+      "sqlite full scan",
+      "sqlite tam tarama",
+      "sqlite plan search",
+      "sqlite query planner"
+    ],
+    "title_tr": "SQLite sorgusu geniş tarama yapıyor",
+    "title_en": "SQLite query plan indicates a broad scan",
+    "check_tr": "Mevcut plan raporunda SCAN tüm kayıtları ziyaret edebilir. SEARCH alt kümeyi okur. Küçük tabloda tarama uygun olabilir.",
+    "check_en": "In an existing plan SCAN can visit all entries while SEARCH narrows the subset. A scan can be appropriate for small tables.",
+    "commands": [
+      "Editor · EXPLAIN QUERY PLAN · detail · SCAN · SEARCH"
+    ],
+    "verify_tr": "İlgili tablo ve filtreyi doğrula. Performansı aynı verideki ölçümle değerlendir.",
+    "verify_en": "Identify the table and predicate, then assess timing on comparable data.",
+    "url": "https://www.sqlite.org/eqp.html"
+  },
+  {
+    "id": "sql-count",
+    "terms": [
+      "sql count null",
+      "postgres count",
+      "sql satır sayısı eksik",
+      "sql count farkı",
+      "postgresql count column"
+    ],
+    "title_tr": "SQL satır sayısı beklenenden az",
+    "title_en": "SQL count underreports rows containing nulls",
+    "check_tr": "PostgreSQL’de COUNT(sütun) yalnızca boş olmayan değerleri, COUNT(*) tüm giriş satırlarını sayar. Aynı filtreyi karşılaştır.",
+    "check_en": "In PostgreSQL COUNT(column) ignores null values while COUNT(*) counts input rows. Compare identical filters.",
+    "commands": [
+      "Editor · SQL · SELECT · COUNT · WHERE"
+    ],
+    "verify_tr": "Aynı veri kümesinde sayım farkı NULL içeren satırların sayısına eşit olmalı.",
+    "verify_en": "For the same input the difference should equal the number of rows with a null in that column.",
+    "url": "https://www.postgresql.org/docs/current/functions-aggregate.html"
+  },
+  {
+    "id": "sql-join",
+    "terms": [
+      "left join missing rows",
+      "left join where",
+      "sql sol birleştirme",
+      "left join satırlar kayıp",
+      "outer join filter"
+    ],
+    "title_tr": "JOIN sonrasında beklenmedik satır sayısı",
+    "title_en": "Unexpected row counts after a JOIN",
+    "check_tr": "Bir sol satır için sağdaki eşleşmeleri say. Birden çok eşleşme satırı çoğaltır. LEFT JOIN sonrasında sağ sütuna uygulanan WHERE koşulu, eşleşmeyen satırları eleyebilir.",
+    "check_en": "Count right-side matches per left row. Multiple matches multiply rows. A right-side WHERE filter following a LEFT JOIN can remove unmatched rows.",
+    "commands": [
+      "Editor · SQL · LEFT JOIN · ON · WHERE"
+    ],
+    "verify_tr": "Örnek veride sıfır, bir ve iki eşleşmeli anahtarları ayrı kontrol et. Satır sayısı ve eşleşmeyen satırlar beklediğin gibi mi?",
+    "verify_en": "Check keys with zero, one and two matches separately. Verify row counts and treatment of unmatched rows.",
+    "url": "https://www.postgresql.org/docs/current/queries-table-expressions.html"
+  },
+  {
+    "id": "sql-order",
+    "terms": [
+      "sql limit offset",
+      "sql sayfalama",
+      "postgres pagination",
+      "order by ties",
+      "sql sıra değişiyor"
+    ],
+    "title_tr": "Sabit veride SQL sayfaları tutarsız",
+    "title_en": "Query pagination is unstable on unchanged data",
+    "check_tr": "Sıralama sütunlarında eşitlik olup olmadığını incele. Tekil bir son sıralama anahtarı yoksa eşit satırların sırası değişebilir.",
+    "check_en": "Check for ties in the ordering columns. Without a unique final ordering key, tied rows may exchange places.",
+    "commands": [
+      "Editor · SQL · ORDER BY · LIMIT · OFFSET"
+    ],
+    "verify_tr": "Değişmeyen örnek veride ardışık sayfalar kayıt atlamamalı veya yinelememeli.",
+    "verify_en": "On unchanged test data adjacent pages should neither skip nor repeat records.",
+    "url": "https://www.postgresql.org/docs/current/queries-limit.html"
+  },
+  {
+    "id": "mysql-group",
+    "terms": [
+      "only_full_group_by",
+      "mysql error 1055",
+      "mysql group by hatası",
+      "mysql gruplama",
+      "not in group by clause"
+    ],
+    "title_tr": "MySQL gruplama sorgusunu reddediyor",
+    "title_en": "MySQL rejects an ambiguous grouped column",
+    "check_tr": "Toplama dışında kalan sütunun gruplama anahtarlarıyla tek bir değere belirlenip belirlenmediğini incele. Sunucu kipini değiştirme.",
+    "check_en": "Check whether the nonaggregated column is functionally dependent on the grouping keys. Leave server mode unchanged.",
+    "commands": [
+      "Editor · SQL · SELECT · GROUP BY · unique keys"
+    ],
+    "verify_tr": "Her grup seçilen her alan için tek, tanımlı bir sonuç sunmalı.",
+    "verify_en": "Each group should have one well-defined value for every selected expression.",
+    "url": "https://dev.mysql.com/doc/refman/8.4/en/group-by-handling.html"
+  },
+  {
+    "id": "rust-moved",
+    "terms": [
+      "e0382",
+      "use of moved value",
+      "rust taşınan değer",
+      "rust sahiplik devri",
+      "borrow of moved value"
+    ],
+    "title_tr": "Rust sahipliği devredilen değeri yeniden kullanıyor",
+    "title_en": "Rust value used after an ownership move",
+    "check_tr": "Tanıdaki ilk sahiplik devrini bul. Sonraki kullanımın değere sahip olması mı, geçici erişmesi mi gerektiğini belirle.",
+    "check_en": "Locate the first ownership transfer in the diagnostic. Decide whether the later use needs ownership or a temporary borrow.",
+    "commands": [
+      "rustc --explain E0382"
+    ],
+    "verify_tr": "Devirden sonra önceki sahip üzerinden erişim kalmamalı.",
+    "verify_en": "Verify no later access relies on the former owner after the move.",
+    "url": "https://doc.rust-lang.org/error_codes/E0382.html"
+  },
+  {
+    "id": "rust-borrow",
+    "terms": [
+      "e0502",
+      "cannot borrow as mutable",
+      "rust ödünç alma çakışması",
+      "rust değişken referans",
+      "mutable borrow conflict"
+    ],
+    "title_tr": "Rust okuma ve yazma erişimi çakışıyor",
+    "title_en": "Overlapping Rust borrows require incompatible access",
+    "check_tr": "İlk referansın son kullanımını ikinci ödünç alma noktasıyla karşılaştır. Okuma erişimi yazma isteği sırasında sürüyor olabilir.",
+    "check_en": "Compare the first reference's last use with the second borrow. Shared access may still be live when mutation is requested.",
+    "commands": [
+      "rustc --explain E0502"
+    ],
+    "verify_tr": "Aynı veriye uyumsuz erişim aralıklarının çakışmadığını doğrula.",
+    "verify_en": "Confirm incompatible borrows of the same data no longer overlap.",
+    "url": "https://doc.rust-lang.org/error_codes/E0502.html"
+  },
+  {
+    "id": "rust-lifetime",
+    "terms": [
+      "e0597",
+      "does not live long enough",
+      "rust ömür hatası",
+      "rust referans ömrü",
+      "borrowed value dropped"
+    ],
+    "title_tr": "Rust referansı bağlı olduğu değerden uzun yaşıyor",
+    "title_en": "Rust reference outlives its owner",
+    "check_tr": "Değerin kapsamdan çıktığı yeri, ödünç alınan referansın en son okunduğu yerle karşılaştır.",
+    "check_en": "Compare the point where the owned value leaves scope with the last read through the borrowed reference.",
+    "commands": [
+      "rustc --explain E0597"
+    ],
+    "verify_tr": "Sahip olunan değer son referans kullanımına kadar geçerli olmalı.",
+    "verify_en": "The owner must remain valid through the last use of the borrow.",
+    "url": "https://doc.rust-lang.org/error_codes/E0597.html"
+  },
+  {
+    "id": "rust-trait",
+    "terms": [
+      "e0277",
+      "trait bound is not satisfied",
+      "rust trait koşulu",
+      "rust trait eksik",
+      "rust trait bound"
+    ],
+    "title_tr": "Rust türü gereken trait koşulunu karşılamıyor",
+    "title_en": "Rust type does not meet a required trait bound",
+    "check_tr": "Hata mesajındaki somut türü ve gerekli trait’i ayır. Genel işlevin bildirdiği kısıtları çağrıyla karşılaştır.",
+    "check_en": "Identify the concrete type and required trait. Compare the generic function's declared bounds with the call site.",
+    "commands": [
+      "rustc --explain E0277"
+    ],
+    "verify_tr": "Kullanılan tür gerekli trait’i sağlamalı ve genel imza bu kullanımı desteklemeli.",
+    "verify_en": "Confirm both the actual type and generic contract support the required operation.",
+    "url": "https://doc.rust-lang.org/error_codes/E0277.html"
+  },
+  {
+    "id": "rust-type",
+    "terms": [
+      "e0308",
+      "rust mismatched types",
+      "rust tür uyuşmazlığı",
+      "rust beklenen tür",
+      "expected found rust"
+    ],
+    "title_tr": "Rust ifadesi beklenen türden farklı",
+    "title_en": "Rust expression has a mismatched type",
+    "check_tr": "Tanıdaki expected ve found alanlarını karşılaştır. Son ifadenin bir değer mi yoksa birim türü mü döndürdüğünü incele.",
+    "check_en": "Compare expected and found. Check whether the final expression returns a value or the unit type.",
+    "commands": [
+      "rustc --explain E0308"
+    ],
+    "verify_tr": "Her dönüş yolu bildirilen türle eşleşmeli.",
+    "verify_en": "All return paths should match the declared result type.",
+    "url": "https://doc.rust-lang.org/error_codes/E0308.html"
+  },
+  {
+    "id": "rust-infer",
+    "terms": [
+      "e0282",
+      "type annotations needed",
+      "rust tür çıkarımı",
+      "rust tür belirsiz",
+      "cannot infer type rust"
+    ],
+    "title_tr": "Rust genel türü çıkaramıyor",
+    "title_en": "Rust cannot infer a unique type",
+    "check_tr": "İlk belirsiz genel parametreyi bul. Boş koleksiyonun ileride hangi öğe türünü alacağı kullanımdan çıkarılabiliyor mu incele.",
+    "check_en": "Find the first unconstrained parameter. Check whether later uses determine the element type of an empty collection.",
+    "commands": [
+      "rustc --explain E0282"
+    ],
+    "verify_tr": "Tür çıkarımı yalnızca bir geçerli somut türe ulaşmalı.",
+    "verify_en": "Confirm inference leaves a single concrete type at the ambiguous expression.",
+    "url": "https://doc.rust-lang.org/error_codes/E0282.html"
+  },
+  {
+    "id": "go-module",
+    "terms": [
+      "go module path",
+      "go modül yolu",
+      "go import path",
+      "go mod path mismatch",
+      "module declares its path"
+    ],
+    "title_tr": "Go paketinin içe aktarma yolu uyuşmuyor",
+    "title_en": "Go import path disagrees with the module declaration",
+    "check_tr": "module bildirimine paket alt dizinini ekleyerek beklenen yolu bul. Ana sürüm son ekine de bak.",
+    "check_en": "Construct the expected path from the module directive and package subdirectory. Check the major version suffix too.",
+    "commands": [
+      "Editor · go.mod · module · package directory"
+    ],
+    "verify_tr": "İçe aktarma yolu modülün bildirdiği ad ve alt klasörle eşleşmeli.",
+    "verify_en": "Verify the import uses the declared module prefix and the intended subdirectory.",
+    "url": "https://go.dev/ref/mod"
+  },
+  {
+    "id": "go-workspace",
+    "terms": [
+      "go.work",
+      "go workspace",
+      "go çalışma alanı",
+      "go work use",
+      "go yerel modül"
+    ],
+    "title_tr": "Go başka yerel modülü kullanıyor",
+    "title_en": "Go workspace selects an unexpected local module",
+    "check_tr": "Etkin çalışma alanındaki use dizinlerini ve varsa replace hedeflerini açılan modülün go.mod dosyasıyla karşılaştır.",
+    "check_en": "Compare the active workspace's use directories and replace targets with the intended module's go.mod.",
+    "commands": [
+      "Editor · go.work · use · replace"
+    ],
+    "verify_tr": "Etkin çalışma alanı doğru yerel modül kopyasını seçmeli.",
+    "verify_en": "Verify the workspace selects the intended local module copy.",
+    "url": "https://go.dev/ref/mod"
+  },
+  {
+    "id": "go-tags",
+    "terms": [
+      "build constraints exclude all go files",
+      "go build tags",
+      "go derleme etiketi",
+      "go build constraint",
+      "go dosya dışlanıyor"
+    ],
+    "title_tr": "Go derleyicisi kaynak dosyasını dışlıyor",
+    "title_en": "Go build constraints exclude a source file",
+    "check_tr": "Dosyanın başındaki koşulu ve adındaki platform son ekini hedef sistem, mimari ve seçili etiketlerle karşılaştır.",
+    "check_en": "Compare the leading build expression and filename suffix with the target OS, architecture and selected tags.",
+    "commands": [
+      "Editor · FILE.go · //go:build · GOOS · GOARCH"
+    ],
+    "verify_tr": "İstenen hedefte seçilmesi gereken dosyalar tüm koşulları sağlamalı.",
+    "verify_en": "Verify each intended source file meets all target constraints.",
+    "url": "https://pkg.go.dev/cmd/go"
+  },
+  {
+    "id": "go-minimum",
+    "terms": [
+      "go.mod requires go",
+      "go toolchain",
+      "go sürüm gereksinimi",
+      "go sürümü eski",
+      "go minimum version"
+    ],
+    "title_tr": "Go araç zinciri proje için eski",
+    "title_en": "Go toolchain is too old for this project",
+    "check_tr": "go satırındaki asgari sürümü derleme günlüğündeki sürümle karşılaştır. toolchain satırı tercih edilen sürümü belirtebilir.",
+    "check_en": "Compare the minimum go directive with the version recorded in the build log. The toolchain line can specify a preferred version.",
+    "commands": [
+      "Editor · go.mod · go.work · go · toolchain"
+    ],
+    "verify_tr": "Gerçek derleyici, etkin modülün ve çalışma alanının alt sınırlarını karşılamalı.",
+    "verify_en": "The running toolchain must meet the active module and workspace minimums.",
+    "url": "https://go.dev/doc/toolchain"
+  },
+  {
+    "id": "cmake-cache",
+    "terms": [
+      "cmake_home_directory",
+      "cmake cache directory",
+      "cmake kaynak dizini",
+      "cmake eski klasör",
+      "cmakecache moved"
+    ],
+    "title_tr": "CMake önbelleği önceki proje yolunu gösteriyor",
+    "title_en": "CMake cache refers to an old source tree",
+    "check_tr": "İç önbellekteki kaynak yoluyla bugün açılan proje kökünü karşılaştır. Üretilen dosyayı elle değiştirme.",
+    "check_en": "Compare the cached source directory with the current project root. Leave generated cache files untouched.",
+    "commands": [
+      "Editor · BUILD_DIRECTORY/CMakeCache.txt · CMAKE_HOME_DIRECTORY"
+    ],
+    "verify_tr": "Kullanılan derleme ağacının doğru kaynak ağacına ait olduğunu doğrula.",
+    "verify_en": "Confirm the selected build tree belongs to the intended source directory.",
+    "url": "https://cmake.org/cmake/help/latest/variable/CMAKE_HOME_DIRECTORY.html"
+  },
+  {
+    "id": "cmake-config",
+    "terms": [
+      "cmake_build_type",
+      "cmake multi-config",
+      "cmake release debug",
+      "cmake yapılandırma türü",
+      "cmake debug seçiliyor"
+    ],
+    "title_tr": "CMake beklenen Release yerine Debug seçiyor",
+    "title_en": "CMake builds the wrong configuration",
+    "check_tr": "Çok yapılandırmalı oluşturucularda seçim derleme anında yapılır. CMAKE_BUILD_TYPE tek başına bu seçimi belirlemez.",
+    "check_en": "Multi-configuration generators choose the configuration at build time. CMAKE_BUILD_TYPE alone does not select it.",
+    "commands": [
+      "Editor · CMakeCache.txt · CMAKE_GENERATOR · CMAKE_CONFIGURATION_TYPES"
+    ],
+    "verify_tr": "Derleme günlüğü ve üretilen dosyanın klasörü hedef yapılandırmayı göstermeli.",
+    "verify_en": "Check the build log and artifact directory identify the intended configuration.",
+    "url": "https://cmake.org/cmake/help/latest/manual/cmake-buildsystem.7.html"
+  },
+  {
+    "id": "gcc-target",
+    "terms": [
+      "gcc dumpmachine",
+      "gcc target triple",
+      "gcc hedef mimari",
+      "çapraz derleyici hedefi",
+      "gcc wrong target"
+    ],
+    "title_tr": "GCC yanlış hedef için seçilmiş olabilir",
+    "title_en": "Inspect the default GCC target",
+    "check_tr": "Derlemede kullanılan GCC’nin hedef üçlüsünü beklenen platformla karşılaştır. Gerçek çağrıdaki mimari seçeneklerini de kontrol et.",
+    "check_en": "Compare the build compiler's target triple with the expected platform. Inspect architecture options on the actual invocation too.",
+    "commands": [
+      "gcc -dumpmachine"
+    ],
+    "verify_tr": "Seçilen derleyici ve çağrı seçenekleri birlikte hedef mimariye uygun olmalı.",
+    "verify_en": "Verify the compiler selection and invocation flags agree with the target architecture.",
+    "url": "https://gcc.gnu.org/onlinedocs/gcc/Developer-Options.html"
+  },
+  {
+    "id": "link-unresolved",
+    "terms": [
+      "undefined reference",
+      "unresolved external symbol",
+      "nm undefined-only",
+      "bağlayıcı simge",
+      "çözümlenemeyen sembol"
+    ],
+    "title_tr": "Bağlayıcı gerekli sembolü bulamıyor",
+    "title_en": "Linker reports an unresolved symbol",
+    "check_tr": "Nesnenin dışarıdan beklediği sembolü bağlantı hatasındaki imzayla eşleştir. Tek nesnede tanımsız sembol bulunması olağandır.",
+    "check_en": "Match the external dependency to the failing signature. An individual object can legitimately contain undefined symbols.",
+    "commands": [
+      "nm -C --undefined-only OBJECT_FILE"
+    ],
+    "verify_tr": "Son bağlantı girdilerinde bu imzayı sağlayan uyumlu bir tanım bulunmalı.",
+    "verify_en": "Confirm the final link inputs provide a compatible definition for that exact signature.",
+    "url": "https://sourceware.org/binutils/docs/binutils/nm.html"
+  },
+  {
+    "id": "archive-members",
+    "terms": [
+      "ar t archive",
+      "static archive members",
+      "statik kütüphane nesne",
+      "ar nesne listesi",
+      "missing object file archive"
+    ],
+    "title_tr": "Statik kitaplıkta nesne dosyası eksik",
+    "title_en": "A static library may lack an expected object",
+    "check_tr": "Arşiv üyelerini beklenen nesne adlarıyla karşılaştır. Bu liste yalnızca adları gösterir, sembol tanımlarını ayrıca incele.",
+    "check_en": "Compare archive members with the expected object names. This listing shows names, so inspect symbol definitions separately.",
+    "commands": [
+      "ar t ARCHIVE"
+    ],
+    "verify_tr": "Dağıtılan arşivde beklenen nesne yer almalı ve doğru arşiv seçilmiş olmalı.",
+    "verify_en": "Confirm the intended archive is selected and includes the required object member.",
+    "url": "https://sourceware.org/binutils/docs/binutils/ar-cmdline.html"
+  },
+  {
+    "id": "elf-needed",
+    "terms": [
+      "dt_needed",
+      "readelf dynamic",
+      "elf shared libraries",
+      "elf bağımlılık",
+      "paylaşımlı kitaplık eksik"
+    ],
+    "title_tr": "ELF dosyası hangi kitaplığı istiyor?",
+    "title_en": "Identify a binary's direct ELF dependencies",
+    "check_tr": "Dosyayı çalıştırmadan NEEDED kayıtlarını incele. Bu liste bağımlılıkların sistemde bulunacağını garanti etmez.",
+    "check_en": "Inspect NEEDED entries without launching the file. The list cannot establish whether the libraries are available at runtime.",
+    "commands": [
+      "readelf -d BINARY"
+    ],
+    "verify_tr": "Hata mesajındaki kitaplık adını doğrudan veya dolaylı bağımlılıkla eşleştir.",
+    "verify_en": "Trace the reported library name to a direct or transitive dependency.",
+    "url": "https://sourceware.org/binutils/docs/binutils/readelf.html"
+  },
+  {
+    "id": "java-bytecode",
+    "terms": [
+      "unsupportedclassversionerror",
+      "class file version",
+      "java bytecode sürümü",
+      "java sınıf sürümü",
+      "javap verbose"
+    ],
+    "title_tr": "Java çalışma zamanı sınıf biçimini desteklemiyor",
+    "title_en": "Java runtime rejects the class file version",
+    "check_tr": "Yerel sınıf dosyasındaki major version değerini hata mesajındaki desteklenen üst sınırla karşılaştır. Uygulamanın gerçek JVM’ini doğrula.",
+    "check_en": "Compare the class file major version with the supported maximum reported in the error. Confirm which JVM actually launches the app.",
+    "commands": [
+      "javap -verbose CLASS_FILE",
+      "java -version"
+    ],
+    "verify_tr": "Sınıf biçimi hedef çalışma zamanının desteklediği aralıkta olmalı.",
+    "verify_en": "Check the class format falls within the target runtime's supported range.",
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/specs/man/javap.html"
+  },
+  {
+    "id": "java-main",
+    "terms": [
+      "no main manifest attribute",
+      "jar main-class",
+      "jar giriş noktası",
+      "jar ana sınıf",
+      "jar manifest main"
+    ],
+    "title_tr": "JAR dosyasında başlangıç sınıfı bulunamıyor",
+    "title_en": "Executable JAR lacks an entry point",
+    "check_tr": "Dağıtılan arşivde Main-Class alanının paket adı dahil sınıfı gösterdiğini kontrol et. Kitaplık JAR’ları doğrudan çalıştırılmak için tasarlanmamış olabilir.",
+    "check_en": "Inspect Main-Class in the packaged manifest for a fully qualified class name. A library JAR may have no standalone entry point.",
+    "commands": [
+      "Editor · JAR · META-INF/MANIFEST.MF · Main-Class"
+    ],
+    "verify_tr": "Başlatılabilir arşiv bildirilen sınıfı ve uygun main yöntemini içermeli.",
+    "verify_en": "Verify the executable archive includes the named class and its required main method.",
+    "url": "https://docs.oracle.com/javase/tutorial/deployment/jar/appman.html"
+  },
+  {
+    "id": "maven-scope",
+    "terms": [
+      "maven dependency scope",
+      "maven provided",
+      "maven test scope",
+      "maven bağımlılık kapsamı",
+      "maven runtime missing"
+    ],
+    "title_tr": "Maven bağımlılığı yalnızca testlerde bulunuyor",
+    "title_en": "Maven dependency is visible only during tests",
+    "check_tr": "Etkin bağımlılığın test, provided veya runtime kapsamını incele. provided bağımlılığını hedef ortam sağlamak zorunda olabilir.",
+    "check_en": "Inspect the effective dependency scope. The runtime environment may need to supply a dependency marked provided.",
+    "commands": [
+      "Editor · pom.xml · dependencies · dependency · scope"
+    ],
+    "verify_tr": "Uygulamanın çalışma sınıf yolunda ya da hedef ortamda gerekli kitaplık sağlanmalı.",
+    "verify_en": "Confirm the runtime classpath or hosting environment supplies the required library.",
+    "url": "https://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html"
+  },
+  {
+    "id": "maven-tests",
+    "terms": [
+      "maven surefire",
+      "surefire no tests",
+      "maven test bulmuyor",
+      "maven test keşfi",
+      "tests run 0 maven"
+    ],
+    "title_tr": "Maven Surefire test sınıfını atlıyor",
+    "title_en": "Surefire misses a test class",
+    "check_tr": "Sınıf adını etkin kalıplarla karşılaştır. Özel seçim yoksa Test ile başlayan veya Test, Tests, TestCase ile biten standart Java dosya adlarını kontrol et.",
+    "check_en": "Compare the class filename with effective patterns. Defaults include Java names starting with Test or ending in Test, Tests or TestCase.",
+    "commands": [
+      "Editor · pom.xml · maven-surefire-plugin · includes · excludes"
+    ],
+    "verify_tr": "Surefire raporu ilgili sınıfı ve beklenen test sayısını göstermeli.",
+    "verify_en": "Confirm the Surefire report lists the intended class and case count.",
+    "url": "https://maven.apache.org/surefire/maven-surefire-plugin/examples/inclusion-exclusion.html"
+  }
+]

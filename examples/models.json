@@ -1,0 +1,5 @@
+[
+  {"id": "example-local", "tasks": ["lookup", "code"], "local": true, "context": 4096, "input_per_million": 0, "output_per_million": 0},
+  {"id": "example-general", "tasks": ["lookup", "code", "diagnose", "design"], "local": false, "context": 32000, "input_per_million": 1, "output_per_million": 3},
+  {"id": "example-long", "tasks": ["code", "diagnose", "design"], "local": false, "context": 100000, "input_per_million": 2, "output_per_million": 5}
+]

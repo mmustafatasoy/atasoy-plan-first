@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atasoy-plan-first"
+version = "0.5.0"
+description = "Plan before coding. Project analysis, guided diagnostics and retry checks for AI assistants."
+requires-python = ">=3.10"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.26,<2"]
+
+[project.scripts]
+planfirst = "planfirst.cli:main"
+
+[tool.setuptools]
+include-package-data = false
+packages = ["planfirst", "planfirst.data"]
+
+[tool.setuptools.package-data]
+"planfirst.data" = ["*.json"]
+"planfirst" = ["dashboard.html", "starters/studio/*.html", "starters/orchard/*.html", "starters/godot/*.godot", "starters/godot/*.gd", "starters/godot/*.tscn"]
